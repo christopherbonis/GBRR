@@ -12,8 +12,8 @@
    video       optional link; shows a "Watch the discovery video" button
    photos      YOUR photos of the find (shown large, under the details)
    gal         reference images from elsewhere; always give each a credit
-                 { "src": "images/file.jpg", "cap": "caption", "credit": "who made it" }
-   model       path to the 3D scan, e.g. "models/ox-shoe.glb"
+                 { "src": "file.jpg", "cap": "caption", "credit": "who made it" }
+   model       path to the 3D scan, e.g. "ox-shoe.glb"
    placeholder only for objects with no scan yet (names of stand-in shapes in museum.js)
    inches      real length of the object's LONGEST edge; the scan is scaled to match
    native      1 = scan is already correctly sized (used by the hubcap); leave out for new scans
@@ -36,44 +36,44 @@ window.CATALOGUE = [
     "video": "https://youtube.com/shorts/YiCC6mjXuG8",
     "photos": [
       {
-        "src": "images/ox-shoe-photo-1.jpg",
+        "src": "ox-shoe-photo-1.jpg",
         "cap": "The ox shoe as found: the spotted, corroded face",
         "credit": "Greater Boston Relic Recovery"
       },
       {
-        "src": "images/ox-shoe-photo-2.jpg",
+        "src": "ox-shoe-photo-2.jpg",
         "cap": "The ox shoe, reverse face, showing the raised rim and curved profile",
         "credit": "Greater Boston Relic Recovery"
       }
     ],
     "gal": [
       {
-        "src": "images/ox-shoe-ref-1.jpg",
+        "src": "ox-shoe-ref-1.jpg",
         "cap": "Painting of an ox held in a shoeing frame while a farrier works on its hooves",
         "credit": "The Living Rock Studios"
       },
       {
-        "src": "images/ox-shoe-ref-2.jpg",
+        "src": "ox-shoe-ref-2.jpg",
         "cap": "Corroded iron ox shoes, photographed with a centimeter scale",
         "credit": "National Museum of the American Indian"
       },
       {
-        "src": "images/ox-shoe-ref-3.jpg",
+        "src": "ox-shoe-ref-3.jpg",
         "cap": "A matched pair of ox shoes, one made for each side of the cloven hoof",
         "credit": "McClung Museum of Natural History & Culture"
       },
       {
-        "src": "images/ox-shoe-ref-4.jpg",
+        "src": "ox-shoe-ref-4.jpg",
         "cap": "Ox shoes being nailed onto a hoof",
         "credit": "Well Looka Here with Carmen Legge"
       },
       {
-        "src": "images/ox-shoe-ref-5.jpg",
+        "src": "ox-shoe-ref-5.jpg",
         "cap": "A pair of ox shoes mounted on a board beside a typed museum note",
         "credit": "The Portal to Texas History"
       }
     ],
-    "model": "models/ox-shoe.glb",
+    "model": "ox-shoe.glb",
     "inches": 4.5,
     "exp": 0.42,
     "x": -1.5,
@@ -92,39 +92,39 @@ window.CATALOGUE = [
     ],
     "photos": [
       {
-        "src": "images/hubcap-photo.jpg",
+        "src": "hubcap-photo.jpg",
         "cap": "The cap after cleaning, showing the stamped Ford script and “Made in U.S.A.”",
         "credit": "Greater Boston Relic Recovery"
       }
     ],
     "gal": [
       {
-        "src": "images/hubcap-ref-1.jpg",
+        "src": "hubcap-ref-1.jpg",
         "cap": "A Model T wheel hub fitted with a polished Ford hub cap",
         "credit": "Model T Ford Fix"
       },
       {
-        "src": "images/hubcap-ref-2.jpg",
+        "src": "hubcap-ref-2.jpg",
         "cap": "Four polished Model T hub caps bearing the Ford script",
         "credit": "Iron Trap Garage"
       },
       {
-        "src": "images/hubcap-ref-3.jpg",
+        "src": "hubcap-ref-3.jpg",
         "cap": "Illustrated parts plate of Model T wheels and hardware, including a Ford hub cap",
         "credit": "Model T Ford Fix"
       },
       {
-        "src": "images/hubcap-ref-4.jpg",
+        "src": "hubcap-ref-4.jpg",
         "cap": "A Model T touring car with a brass radiator",
         "credit": "Classic Auto Mall"
       },
       {
-        "src": "images/hubcap-ref-5.jpg",
+        "src": "hubcap-ref-5.jpg",
         "cap": "A period Ford brochure showing the Touring, Fordor Sedan, Runabout and Coupe",
         "credit": "MotorCities"
       }
     ],
-    "model": "models/model-t-hubcap.glb",
+    "model": "model-t-hubcap.glb",
     "native": 1,
     "exp": 0.45,
     "x": 0,
@@ -144,34 +144,34 @@ window.CATALOGUE = [
     ],
     "photos": [
       {
-        "src": "images/buckle-photo.jpg",
+        "src": "buckle-photo.jpg",
         "cap": "The surviving frame, with its fastening mechanism missing",
         "credit": "Greater Boston Relic Recovery"
       }
     ],
     "gal": [
       {
-        "src": "images/buckle-ref-1.jpg",
+        "src": "buckle-ref-1.jpg",
         "cap": "Diagram naming the parts of a shoe buckle: frame, chape, pin, tongue and spike",
         "credit": "Cloverfields Preservation Foundation"
       },
       {
-        "src": "images/buckle-ref-2.jpg",
+        "src": "buckle-ref-2.jpg",
         "cap": "A recovered rectangular shoe buckle retaining its chape, tongue and spikes",
         "credit": "RelicRiley"
       },
       {
-        "src": "images/buckle-ref-3.jpg",
+        "src": "buckle-ref-3.jpg",
         "cap": "A rectangular buckle with engraved decoration and its fastening intact, shown with two smaller recovered buckles",
         "credit": "ArchaicAxolotl"
       },
       {
-        "src": "images/buckle-ref-4.jpg",
+        "src": "buckle-ref-4.jpg",
         "cap": "A recovered buckle with a patterned border and surviving fastening parts",
         "credit": "Garrett Metal Detectors"
       },
       {
-        "src": "images/buckle-ref-5.jpg",
+        "src": "buckle-ref-5.jpg",
         "cap": "Leather shoes of the period style fitted with decorative buckles",
         "credit": "Crazy Crow"
       }
