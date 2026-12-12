@@ -136,10 +136,17 @@ const rim=new T.DirectionalLight(0xcdb690,.8);rim.position.set(-3,1.5,-2.5);iS.a
 let cur=null,mode='main',busy=false;
 const fd=$('fade'),pn=$('panel'),ui=[$('title'),$('hint')];
 const swap=fn=>{busy=true;fd.style.opacity=1;setTimeout(()=>{try{fn()}catch(err){console.error(err)}fd.style.opacity=0;setTimeout(()=>busy=false,320)},330)};
+/* close-up only: swap the light model for the full-detail scan once it has downloaded */
+function loadHi(a,g){const tag=$('detail');
+ const use=pv=>{if(cur&&cur.children[0]===g){g.remove(g.children[0]);g.add(pv.clone(true))}tag.style.opacity=0};
+ if(a.hi){use(a.hi);return}tag.style.opacity=1;
+ loader.load(a.modelHi,gl=>{const m=gl.scene;m.traverse(o=>{if(o.isMesh){const q=o.material;q.color.multiplyScalar(a.exp||.55);q.envMapIntensity=a.env??.35;q.roughness=1}});
+  const s=new T.Box3().setFromObject(m).getSize(new T.Vector3());m.scale.multiplyScalar(a.native?1:(a.inches?a.inches/5:(a.size||.5))/Math.max(s.x,s.y,s.z));
+  m.position.sub(new T.Box3().setFromObject(m).getCenter(new T.Vector3()));a.hi=grp(m);use(a.hi)},undefined,e=>{console.warn('Detail model failed',a.modelHi,e);tag.style.opacity=0})}
 function openA(a){if(busy)return;swap(()=>{
  if(cur)iS.remove(cur);const g=a.g.clone(true);g.position.set(0,0,0);g.rotation.set(0,0,0);g.updateMatrixWorld(true);
  const b=new T.Box3().setFromObject(g),c=b.getCenter(new T.Vector3()),s=b.getSize(new T.Vector3()).length();
- g.position.sub(c);cur=grp(g);cur.scale.setScalar(1.6/s);iS.add(cur);
+ g.position.sub(c);cur=grp(g);cur.scale.setScalar(1.6/s);iS.add(cur);if(a.modelHi&&loader)loadHi(a,g);
  iC.position.set(0,1.25,2.3);iCtl.target.set(0,0,0);iCtl.update();
  $('pNo').textContent='Cat. No. '+String(a.no).padStart(3,'0');$('pName').textContent=a.n;$('pPer').textContent=a.per||'—';$('pMat').textContent=a.mat||'—';$('pFound').textContent=a.f||'—';$('pCond').textContent=a.cond||'';$('pCondT').style.display=$('pCond').style.display=a.cond?'':'none';$('pSub').textContent=a.sub||'';const pd=$('pDesc');pd.textContent='';(Array.isArray(a.d)?a.d:(a.d||'').split('\n')).forEach(t=>{const e=document.createElement('span');e.textContent=t;pd.appendChild(e)});
  const gl=$('pGal');gl.textContent='';(a.gal||[]).forEach(g=>{const i=new Image();i.src=g.src;i.alt=g.cap;i.title=g.cap;i.onclick=()=>lbOpen(g);gl.appendChild(i)});$('pGalT').style.display=a.gal?'block':'none';pn.scrollTop=0;

@@ -14,6 +14,7 @@
    gal         reference images from elsewhere; always give each a credit
                  { "src": "file.jpg", "cap": "caption", "credit": "who made it" }
    model       path to the 3D scan, e.g. "ox-shoe.glb"
+   modelHi     optional full-detail scan; loaded only when someone opens the close-up
    placeholder only for objects with no scan yet (names of stand-in shapes in museum.js)
    inches      real length of the object's LONGEST edge; the scan is scaled to match
    native      1 = scan is already correctly sized (used by the hubcap); leave out for new scans
@@ -74,6 +75,7 @@ window.CATALOGUE = [
       }
     ],
     "model": "ox-shoe.glb",
+    "modelHi": "ox-shoe-hi.glb",
     "inches": 4.5,
     "exp": 0.42,
     "x": -1.5,
@@ -125,6 +127,7 @@ window.CATALOGUE = [
       }
     ],
     "model": "model-t-hubcap.glb",
+    "modelHi": "model-t-hubcap-hi.glb",
     "native": 1,
     "exp": 0.45,
     "x": 0,
