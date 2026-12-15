@@ -243,6 +243,28 @@ window.CATALOGUE = [
       }
     ],
     "video": "https://youtube.com/shorts/yEIQ5PHxqI8",
+    "gal": [
+      {
+        "src": "bell-ref-1.webp",
+        "cap": "Farmer John Shreiner and his Conestoga wagon with a team of horses, Lancaster County, Pennsylvania, c. 1910",
+        "credit": "Uncharted Lancaster (Uncharted_Lancaster_also)"
+      },
+      {
+        "src": "bell-ref-2.webp",
+        "cap": "A team of horses in harness beside a covered Conestoga-style wagon and a barn, in an undated historic photograph",
+        "credit": "Uncharted Lancaster (Uncharted_Lancaster_too)"
+      },
+      {
+        "src": "bell-ref-3.webp",
+        "cap": "A set of five harness bells on an iron frame, displayed with period harness and wagons; the partly visible tag appears to read A. Hersh, New Danville, late 1800s",
+        "credit": "Uncharted Lancaster (Uncharted_Lancaster_as_well)"
+      },
+      {
+        "src": "bell-ref-4.webp",
+        "cap": "A restored Conestoga wagon with its blue body, red running gear and canvas cover",
+        "credit": "Uncharted Lancaster (Uncharted_Lancaster)"
+      }
+    ],
     "d": [
       "Often called a Conestoga bell, this small harness bell was designed to be attached to the equipment of working horses. Bells of this type were commonly associated with the teams pulling freight wagons, where their ringing announced an approaching wagon along roads and trade routes. Similar bells, however, were also used with farm animals and other working harnesses, making it impossible to attribute this example to a particular vehicle or purpose. Its body appears to be made of tombac, a copper-zinc alloy, while the iron clapper that once produced its distinctive sound is missing, likely lost to corrosion.",
       "Found on an old farm property in Middleborough, Massachusetts, the bell recalls a time when horses were essential to agricultural and commercial life. Its familiar association with Conestoga wagons also evokes the traditions of the teamsters who drove them, including the popular expression \"I'll be there with bells on.\" Whether it accompanied a freight wagon or a local farm team, this small artifact represents the sounds and working animals of an earlier rural landscape."
@@ -276,6 +298,18 @@ window.CATALOGUE = [
     "mat": "Metal construction with plated exterior; precise alloy unconfirmed",
     "mfr": "Earl Service for Banks · Melrose, Massachusetts",
     "f": "Wellesley, Massachusetts · Found January 23, 2026",
+    "gal": [
+      {
+        "src": "bank-ref-1.jpg",
+        "cap": "342 Washington Street, built in 1928 for the Wellesley Trust Company and designed by Benjamin Proctor Jr., shown here in 1974 with its Norfolk County Trust Company signage",
+        "credit": "Wellesley Historical Society Photograph Collection, photograph by B. Bucknam (B._Bucknam_for_Wellesley_Historical_Society)"
+      },
+      {
+        "src": "bank-ref-2.webp",
+        "cap": "The Townsman, November 9, 1928: \"Trust Company's New Quarters Ready Dec. First,\" with the new building's vault reinforcement under construction",
+        "credit": "The Townsman, Wellesley, Mass., November 9, 1928 (Screenshot_2026-12-15_144137)"
+      }
+    ],
     "d": [
       "Bearing the name of the Wellesley Trust Company, this registering coin bank was manufactured by Earl Service for Banks of Melrose, Massachusetts. Designed to organize and record savings, it contained separate compartments for different coin denominations, with graduated markings that allowed the owner to calculate the accumulated value. Its numbered identification and distinctive mechanism reflect an era when banks encouraged personal saving through practical, institution-branded devices. The design was patented by Donald F. Earl in 1929, during a period when registering coin banks were popular household savings tools.",
       "Found near a pond in Wellesley, this small object recalls the history of local banking and the institution whose name it bears. Established in 1923, the Wellesley Trust Company initially operated from the DeFazio Block before moving into its purpose-built building at the corner of Washington Street and Abbott Road in 1928. It served the community for four decades before consolidating with Norfolk County Trust Company in 1963. This modest savings bank preserves a tangible connection to a once-independent Wellesley financial institution."
