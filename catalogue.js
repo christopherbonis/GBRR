@@ -242,6 +242,7 @@ window.CATALOGUE = [
         "credit": "Greater Boston Relic Recovery"
       }
     ],
+    "video": "https://youtube.com/shorts/yEIQ5PHxqI8",
     "d": [
       "Often called a Conestoga bell, this small harness bell was designed to be attached to the equipment of working horses. Bells of this type were commonly associated with the teams pulling freight wagons, where their ringing announced an approaching wagon along roads and trade routes. Similar bells, however, were also used with farm animals and other working harnesses, making it impossible to attribute this example to a particular vehicle or purpose. Its body appears to be made of tombac, a copper-zinc alloy, while the iron clapper that once produced its distinctive sound is missing, likely lost to corrosion.",
       "Found on an old farm property in Middleborough, Massachusetts, the bell recalls a time when horses were essential to agricultural and commercial life. Its familiar association with Conestoga wagons also evokes the traditions of the teamsters who drove them, including the popular expression \"I'll be there with bells on.\" Whether it accompanied a freight wagon or a local farm team, this small artifact represents the sounds and working animals of an earlier rural landscape."
@@ -289,6 +290,7 @@ window.CATALOGUE = [
         "credit": "Greater Boston Relic Recovery"
       }
     ],
+    "video": "https://www.youtube.com/shorts/R7ED36yA2T0",
     "model": "bank.glb",
     "modelHi": "bank-hi.glb",
     "inches": 3.5,
