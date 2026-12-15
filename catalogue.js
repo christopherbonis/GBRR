@@ -27,7 +27,7 @@ window.CATALOGUE = [
   {
     "n": "Ox Shoe",
     "sub": "A Relic of Wellesley's Farming Past",
-    "per": "19th century; possibly c. 1800–1860",
+    "per": "19th century, c. 1800–1860",
     "mat": "Iron, probably wrought",
     "f": "Wellesley, Massachusetts (then West Needham) · Found November 12, 2026",
     "d": [
@@ -101,12 +101,12 @@ window.CATALOGUE = [
   {
     "n": "Ford Model T Front Hubcap",
     "sub": "A Small Piece of the Automobile Age",
-    "per": "c. 1912–1916",
-    "mat": "Brass, likely",
+    "per": "Early 20th century, c. 1912–1916",
+    "mat": "Brass, probably",
     "f": "Weston, Massachusetts · Found June 3, 2025",
     "d": [
-      "Bearing the familiar Ford script and the words \"Made in U.S.A.,\" this hubcap is characteristic of the early Model T era. Its design belongs to a style introduced around 1912, when Ford began adding the American-made inscription beneath its signature. The cap was more than a decorative fitting: screwed onto the wheel hub, it helped keep dirt out and grease in, protecting the working components within. When discovered, it still contained its old grease, a remarkable surviving trace of its original purpose. That residue was subsequently cleaned away, revealing the stamped lettering and worn surface beneath.",
-      "Found in a small Weston park, the hubcap recalls a period when the automobile was beginning to reshape American life. Introduced in 1908, the Model T brought motoring within reach of an expanding public through mass production and steadily declining prices. Weston had recorded its first automobile in 1900, then still an expensive novelty. In the decades that followed, the automobile helped transform the town from its earlier rural and estate character toward the suburban community we recognize today."
+      "Bearing the familiar Ford script and the words \"Made in U.S.A.,\" this hubcap is characteristic of the early Model T era, in a style introduced around 1912. Screwed onto the wheel hub, it kept dirt out and grease in, and when discovered it still held its old grease, a remarkable trace of its original purpose. Cleaning has since revealed the stamped lettering and worn surface beneath.",
+      "Found in a small Weston park, the hubcap recalls a period when the automobile was beginning to reshape American life. Introduced in 1908, the Model T brought motoring within reach of a growing public. Weston recorded its first automobile in 1900, and in the decades that followed the car helped transform the town from a rural, estate community into the suburb we recognize today."
     ],
     "video": "https://youtube.com/shorts/7ABuh7Qv67s",
     "photos": [
@@ -163,11 +163,11 @@ window.CATALOGUE = [
     "n": "Colonial Shoe Buckle Frame",
     "sub": "A Familiar Fastener from Colonial New England",
     "per": "Mid-to-late 18th century, c. 1750–1800",
-    "mat": "Copper alloy, likely brass",
+    "mat": "Copper alloy, probably brass",
     "f": "Newton, Massachusetts · Found March 16, 2025",
     "d": [
       "Recovered from the woods of Newton, this curved metal frame once formed the decorative centerpiece of an eighteenth-century shoe buckle. Long before sewn-in laces became commonplace, detachable buckles secured the leather straps, or latchets, of everyday footwear. Worn by men, women, and children, they were both practical fasteners and expressions of personal fashion, ranging from simple everyday fittings to elaborate displays of wealth and status.",
-      "The surviving frame is made of copper alloy, probably brass, while its central fastening assembly is missing. This mechanism, known as the chape, included iron or steel components that held the moving tongue used to secure the shoe. Their loss has left only the frame and small attachment points behind. The buckle recalls a time when Newton was a collection of colonial villages, farms, and rural homesteads, and an ordinary article of dress was also a small expression of eighteenth-century style."
+      "The surviving frame is copper alloy, probably brass, and its central fastening assembly is missing. This mechanism, the chape, included iron or steel parts that held the tongue used to secure the shoe; only the frame and small attachment points remain. The buckle recalls a time when Newton was a collection of colonial villages and farms, and an ordinary article of dress was also an expression of style."
     ],
     "photos": [
       {
@@ -231,8 +231,8 @@ window.CATALOGUE = [
   {
     "n": "Conestoga-Style Harness Bell",
     "sub": "The Sound of an Earlier Rural Landscape",
-    "per": "19th century; possibly c. 1800–1900",
-    "mat": "Copper alloy, possibly tombac (unconfirmed); iron clapper, missing",
+    "per": "19th century, c. 1800–1900",
+    "mat": "Copper alloy, probably tombac",
     "f": "Middleborough, Massachusetts · Found November 4, 2025",
     "photos": [
       {
@@ -267,8 +267,8 @@ window.CATALOGUE = [
       }
     ],
     "d": [
-      "Often called a Conestoga bell, this small harness bell was designed to be attached to the equipment of working horses. Bells of this type were commonly associated with the teams pulling freight wagons, where their ringing announced an approaching wagon along roads and trade routes. Similar bells, however, were also used with farm animals and other working harnesses, making it impossible to attribute this example to a particular vehicle or purpose. Its body appears to be made of tombac, a copper-zinc alloy, while the iron clapper that once produced its distinctive sound is missing, likely lost to corrosion.",
-      "Found on an old farm property in Middleborough, Massachusetts, the bell recalls a time when horses were essential to agricultural and commercial life. Its familiar association with Conestoga wagons also evokes the traditions of the teamsters who drove them, including the popular expression \"I'll be there with bells on.\" Whether it accompanied a freight wagon or a local farm team, this small artifact represents the sounds and working animals of an earlier rural landscape."
+      "Often called a Conestoga bell, this small harness bell was made for the harness of working horses. Bells of this type were commonly associated with freight-wagon teams, whose ringing announced an approaching wagon, though similar bells also hung on farm animals, so its exact use is uncertain. Its body appears to be tombac, a copper-zinc alloy, while the iron clapper that once produced its sound is missing, likely lost to corrosion.",
+      "Found on an old farm property in Middleborough, Massachusetts, the bell recalls a time when horses were essential to agricultural and commercial life. Its association with Conestoga wagons also evokes the teamsters who drove them, and the expression \"I'll be there with bells on.\" Whether it accompanied a freight wagon or a local farm team, it represents the sounds and working animals of an earlier rural landscape."
     ],
     "flat": [
       {
@@ -295,8 +295,8 @@ window.CATALOGUE = [
   {
     "n": "Traveling Teller Coin Bank",
     "sub": "A Savings Habit Kept Under a Local Bank's Name",
-    "per": "1920s–1930s",
-    "mat": "Metal construction with plated exterior; precise alloy unconfirmed",
+    "per": "Early 20th century, c. 1920s–1930s",
+    "mat": "Plated metal, alloy unconfirmed",
     "mfr": "Earl Service for Banks · Melrose, Massachusetts",
     "f": "Wellesley, Massachusetts · Found January 23, 2026",
     "gal": [
@@ -312,8 +312,8 @@ window.CATALOGUE = [
       }
     ],
     "d": [
-      "Bearing the name of the Wellesley Trust Company, this registering coin bank was manufactured by Earl Service for Banks of Melrose, Massachusetts. Designed to organize and record savings, it contained separate compartments for different coin denominations, with graduated markings that allowed the owner to calculate the accumulated value. Its numbered identification and distinctive mechanism reflect an era when banks encouraged personal saving through practical, institution-branded devices. The design was patented by Donald F. Earl in 1929, during a period when registering coin banks were popular household savings tools.",
-      "Found near a pond in Wellesley, this small object recalls the history of local banking and the institution whose name it bears. Established in 1923, the Wellesley Trust Company initially operated from the DeFazio Block before moving into its purpose-built building at the corner of Washington Street and Abbott Road in 1928. It served the community for four decades before consolidating with Norfolk County Trust Company in 1963. This modest savings bank preserves a tangible connection to a once-independent Wellesley financial institution."
+      "Bearing the name of the Wellesley Trust Company, this registering coin bank was manufactured by Earl Service for Banks of Melrose, Massachusetts. Separate compartments for different coin denominations and graduated markings let the owner calculate the accumulated value. Patented by Donald F. Earl in 1929, it reflects an era when banks encouraged personal saving through practical, institution-branded devices.",
+      "Found near a pond in Wellesley, this small object recalls the history of local banking. Established in 1923, the Wellesley Trust Company operated from the DeFazio Block before moving into its purpose-built building at Washington Street and Abbott Road in 1928. It served the community for four decades before consolidating with Norfolk County Trust Company in 1963, and this bank preserves a tangible connection to that once-independent institution."
     ],
     "photos": [
       {
