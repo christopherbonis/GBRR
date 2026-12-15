@@ -205,6 +205,20 @@ window.CATALOGUE = [
       }
     ],
     "placeholder": "frame",
+    "flat": [
+      {
+        "src": "buckle-cleaned-front.webp",
+        "tag": "Front",
+        "cap": "The cleaned buckle frame, front face, showing the molded scrollwork",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "buckle-cleaned-back.webp",
+        "tag": "Back",
+        "cap": "The cleaned buckle frame, reverse face, showing the tooled finish",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
     "model": "buckle.glb",
     "inches": 1.75,
     "exp": 0.22,
