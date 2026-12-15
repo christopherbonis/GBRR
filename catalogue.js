@@ -175,11 +175,6 @@ window.CATALOGUE = [
         "full": 1,
         "cap": "The buckle frame as found, held up at the dig site",
         "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "buckle-photo.jpg",
-        "cap": "The surviving frame, with its fastening mechanism missing",
-        "credit": "Greater Boston Relic Recovery"
       }
     ],
     "gal": [
@@ -210,8 +205,12 @@ window.CATALOGUE = [
       }
     ],
     "placeholder": "frame",
+    "model": "buckle.glb",
+    "inches": 1.75,
+    "exp": 0.22,
     "x": 0.8,
     "ry": 0.2,
+    "tilt": 1.0,
     "back": 1
   },
   {
