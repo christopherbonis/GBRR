@@ -140,7 +140,6 @@ window.CATALOGUE = [
     "per": "Mid-to-late 18th century, c. 1750–1800",
     "mat": "Copper alloy, likely brass",
     "f": "Newton, Massachusetts",
-    "cond": "Incomplete; fastening mechanism missing",
     "d": [
       "Recovered from the woods of Newton, this curved metal frame once formed the decorative centerpiece of an eighteenth-century shoe buckle. Long before sewn-in laces became commonplace, detachable buckles secured the leather straps, or latchets, of everyday footwear. Worn by men, women, and children, they were both practical fasteners and expressions of personal fashion, ranging from simple everyday fittings to elaborate displays of wealth and status.",
       "The surviving frame is made of copper alloy, probably brass, while its central fastening assembly is missing. This mechanism, known as the chape, included iron or steel components that held the moving tongue used to secure the shoe. Their loss has left only the frame and small attachment points behind. The buckle recalls a time when Newton was a collection of colonial villages, farms, and rural homesteads, and an ordinary article of dress was also a small expression of eighteenth-century style."
