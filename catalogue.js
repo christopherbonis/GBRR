@@ -229,6 +229,7 @@ window.CATALOGUE = [
   },
   {
     "n": "Conestoga-Style Harness Bell",
+    "sub": "The Sound of an Earlier Rural Landscape",
     "per": "19th century; possibly c. 1800–1900",
     "mat": "Copper alloy, possibly tombac (unconfirmed); iron clapper, missing",
     "f": "Middleborough, Massachusetts · Found November 4, 2025",
@@ -252,10 +253,15 @@ window.CATALOGUE = [
   },
   {
     "n": "Traveling Teller Coin Bank",
-    "per": "",
-    "mat": "",
-    "f": "",
-    "d": [],
+    "sub": "A Savings Habit Kept Under a Local Bank's Name",
+    "per": "1920s–1930s",
+    "mat": "Metal construction with plated exterior; precise alloy unconfirmed",
+    "mfr": "Earl Service for Banks · Melrose, Massachusetts",
+    "f": "Wellesley, Massachusetts · Found January 23, 2026",
+    "d": [
+      "Bearing the name of the Wellesley Trust Company, this registering coin bank was manufactured by Earl Service for Banks of Melrose, Massachusetts. Designed to organize and record savings, it contained separate compartments for different coin denominations, with graduated markings that allowed the owner to calculate the accumulated value. Its numbered identification and distinctive mechanism reflect an era when banks encouraged personal saving through practical, institution-branded devices. The design was patented by Donald F. Earl in 1929, during a period when registering coin banks were popular household savings tools.",
+      "Found near a pond in Wellesley, this small object recalls the history of local banking and the institution whose name it bears. Established in 1923, the Wellesley Trust Company initially operated from the DeFazio Block before moving into its purpose-built building at the corner of Washington Street and Abbott Road in 1928. It served the community for four decades before consolidating with Norfolk County Trust Company in 1963. This modest savings bank preserves a tangible connection to a once-independent Wellesley financial institution."
+    ],
     "photos": [
       {
         "src": "bank-found.jpg",
