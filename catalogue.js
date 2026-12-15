@@ -285,7 +285,7 @@ window.CATALOGUE = [
     ],
     "model": "bank.glb",
     "modelHi": "bank-hi.glb",
-    "inches": 4,
+    "inches": 3.5,
     "exp": 0.3,
     "x": 1.75,
     "ry": 0,
