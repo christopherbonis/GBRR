@@ -256,6 +256,33 @@ window.CATALOGUE = [
     "mat": "",
     "f": "",
     "d": [],
+    "photos": [
+      {
+        "src": "bank-found.jpg",
+        "tag": "As found",
+        "full": 1,
+        "cap": "The bank's lid plate as found, still crusted with frost and soil",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "bank-cleaned-side.webp",
+        "tag": "Cleaned · side",
+        "cap": "The cleaned bank from the side, showing the coin slots and graduated scales for quarters, dimes, nickels and halves",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "bank-cleaned-top.webp",
+        "tag": "Cleaned · top",
+        "cap": "The cleaned lid plate, reading Wellesley Trust Company, Wellesley Hills, Mass.",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "bank-cleaned-open.webp",
+        "tag": "Cleaned · opened",
+        "cap": "The bank opened, with its base lifted off to show the coin tubes inside",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
     "model": "bank.glb",
     "modelHi": "bank-hi.glb",
     "inches": 4,
