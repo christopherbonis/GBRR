@@ -94,7 +94,7 @@ window.CATALOGUE = [
     "modelHi": "ox-shoe-hi.glb",
     "inches": 4.5,
     "exp": 0.42,
-    "x": -1.4,
+    "x": -1.7,
     "ry": 0,
     "back": 1
   },
@@ -154,7 +154,7 @@ window.CATALOGUE = [
     "modelHi": "model-t-hubcap-hi.glb",
     "native": 1,
     "exp": 0.45,
-    "x": -0.2,
+    "x": -0.8,
     "ry": 0,
     "back": 1
   },
@@ -208,7 +208,7 @@ window.CATALOGUE = [
     "model": "buckle.glb",
     "inches": 1.75,
     "exp": 0.22,
-    "x": 0.8,
+    "x": 0.0,
     "ry": 0.2,
     "tilt": 1.0,
     "back": 1
@@ -232,7 +232,21 @@ window.CATALOGUE = [
       "Found on an old farm property in Middleborough, Massachusetts, the bell recalls a time when horses were essential to agricultural and commercial life. Its familiar association with Conestoga wagons also evokes the traditions of the teamsters who drove them, including the popular expression \"I'll be there with bells on.\" Whether it accompanied a freight wagon or a local farm team, this small artifact represents the sounds and working animals of an earlier rural landscape."
     ],
     "placeholder": "bell",
-    "x": 1.67,
+    "x": 0.75,
+    "ry": 0,
+    "back": 1
+  },
+  {
+    "n": "Traveling Teller Coin Bank",
+    "per": "",
+    "mat": "",
+    "f": "",
+    "d": [],
+    "model": "bank.glb",
+    "modelHi": "bank-hi.glb",
+    "inches": 4,
+    "exp": 0.3,
+    "x": 1.75,
     "ry": 0,
     "back": 1
   }
