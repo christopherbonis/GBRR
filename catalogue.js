@@ -247,22 +247,22 @@ window.CATALOGUE = [
       {
         "src": "bell-ref-1.webp",
         "cap": "Farmer John Shreiner and his Conestoga wagon with a team of horses, Lancaster County, Pennsylvania, c. 1910",
-        "credit": "Uncharted Lancaster (Uncharted_Lancaster_also)"
+        "credit": "Uncharted Lancaster"
       },
       {
         "src": "bell-ref-2.webp",
         "cap": "A team of horses in harness beside a covered Conestoga-style wagon and a barn, in an undated historic photograph",
-        "credit": "Uncharted Lancaster (Uncharted_Lancaster_too)"
+        "credit": "Uncharted Lancaster"
       },
       {
         "src": "bell-ref-3.webp",
         "cap": "A set of five harness bells on an iron frame, displayed with period harness and wagons; the partly visible tag appears to read A. Hersh, New Danville, late 1800s",
-        "credit": "Uncharted Lancaster (Uncharted_Lancaster_as_well)"
+        "credit": "Uncharted Lancaster"
       },
       {
         "src": "bell-ref-4.webp",
         "cap": "A restored Conestoga wagon with its blue body, red running gear and canvas cover",
-        "credit": "Uncharted Lancaster (Uncharted_Lancaster)"
+        "credit": "Uncharted Lancaster"
       }
     ],
     "d": [
@@ -302,12 +302,12 @@ window.CATALOGUE = [
       {
         "src": "bank-ref-1.jpg",
         "cap": "342 Washington Street, built in 1928 for the Wellesley Trust Company and designed by Benjamin Proctor Jr., shown here in 1974 with its Norfolk County Trust Company signage",
-        "credit": "Wellesley Historical Society Photograph Collection, photograph by B. Bucknam (B._Bucknam_for_Wellesley_Historical_Society)"
+        "credit": "Wellesley Historical Society Photograph Collection, photograph by B. Bucknam"
       },
       {
         "src": "bank-ref-2.webp",
         "cap": "The Townsman, November 9, 1928: \"Trust Company's New Quarters Ready Dec. First,\" with the new building's vault reinforcement under construction",
-        "credit": "The Townsman, Wellesley, Mass., November 9, 1928 (Screenshot_2026-12-15_144137)"
+        "credit": "The Townsman, Wellesley, Mass., November 9, 1928"
       }
     ],
     "d": [

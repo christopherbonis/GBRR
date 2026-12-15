@@ -162,7 +162,7 @@ const lb=$('lb');
 const lbI=$('lbI');let lz=1,ltx=0,lty=0,lpt=new Map(),lmoved=0,lpd=0;
 function lbApply(){if(lz<=1.001){lz=1;ltx=lty=0}lbI.style.transform='translate('+ltx+'px,'+lty+'px) scale('+lz+')';lbI.style.cursor=lz>1?'grab':'zoom-in'}
 function lbZoomAt(nz,cx,cy){nz=Math.max(1,Math.min(8,nz));const r=lbI.getBoundingClientRect();const px=cx-(r.left+r.width/2),py=cy-(r.top+r.height/2),k=nz/lz;ltx-=px*(k-1);lty-=py*(k-1);lz=nz;lbApply()}
-function lbOpen(g){lz=1;ltx=lty=0;lbApply();lbI.src=g.src;const c=$('lbC');c.textContent=g.cap;const m=document.createElement('small');m.textContent='Source: '+g.credit+' · Scroll or pinch to zoom · Drag to move · Double-click to toggle';c.appendChild(m);lb.classList.add('on')}
+function lbOpen(g){lz=1;ltx=lty=0;lbApply();lbI.src=g.src;const c=$('lbC');c.textContent=g.cap;const m=document.createElement('small');m.textContent=g.credit?'Source: '+g.credit:'';c.appendChild(m);lb.classList.add('on')}
 lb.addEventListener('wheel',e=>{e.preventDefault();lbZoomAt(lz*Math.exp(-e.deltaY*0.0018),e.clientX,e.clientY)},{passive:false});
 lbI.addEventListener('pointerdown',e=>{e.stopPropagation();lbI.setPointerCapture(e.pointerId);lpt.set(e.pointerId,[e.clientX,e.clientY]);lmoved=0;lpd=0});
 lbI.addEventListener('pointermove',e=>{if(!lpt.has(e.pointerId))return;const p=lpt.get(e.pointerId);
