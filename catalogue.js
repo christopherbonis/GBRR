@@ -284,7 +284,7 @@ window.CATALOGUE = [
       }
     ],
     "model": "bell.glb",
-    "inches": 2.28,
+    "inches": 2.0,
     "exp": 0.38,
     "placeholder": "bell",
     "x": 0.75,
