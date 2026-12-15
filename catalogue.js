@@ -29,7 +29,7 @@ window.CATALOGUE = [
     "sub": "A Relic of Wellesley's Farming Past",
     "per": "19th century; possibly c. 1800–1860",
     "mat": "Iron, probably wrought",
-    "f": "Wellesley, Massachusetts (then West Needham) · Found November 19, 2026",
+    "f": "Wellesley, Massachusetts (then West Needham) · Found November 12, 2026",
     "d": [
       "Found just off a trail in what is now woodland, this heavily corroded ox shoe offers a glimpse of Wellesley's agricultural past. Before the landscape became familiar as today's patchwork of neighborhoods and forests, much of the area was working farmland. Oxen were indispensable to New England farmers, hauling timber, moving heavy loads, and dragging stones cleared from fields to build the stone walls that still cross the countryside.",
       "The shoe's deeply pitted surface and patches of surviving iron corrosion reflect its long burial in the ground. Cleaning has revealed more of its original shape and the features by which it was fitted to an ox's cloven hoof. It is a small but tangible reminder of the animals, labor, and everyday work that helped shape the landscape around us."
@@ -37,13 +37,29 @@ window.CATALOGUE = [
     "video": "https://youtube.com/shorts/YiCC6mjXuG8",
     "photos": [
       {
-        "src": "ox-shoe-photo-1.jpg",
-        "cap": "The ox shoe as found: the spotted, corroded face",
+        "src": "ox-shoe-found-1.jpg",
+        "tag": "As found",
+        "full": 1,
+        "cap": "The ox shoe fresh from the ground, front face, before cleaning",
         "credit": "Greater Boston Relic Recovery"
       },
       {
-        "src": "ox-shoe-photo-2.jpg",
-        "cap": "The ox shoe, reverse face, showing the raised rim and curved profile",
+        "src": "ox-shoe-cleaned-1.webp",
+        "tag": "Cleaned",
+        "cap": "The ox shoe after cleaning, front face",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "ox-shoe-found-2.jpg",
+        "tag": "As found",
+        "full": 1,
+        "cap": "The ox shoe fresh from the ground, reverse face, before cleaning",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "ox-shoe-cleaned-2.webp",
+        "tag": "Cleaned",
+        "cap": "The ox shoe after cleaning, reverse face, showing the raised rim and curved profile",
         "credit": "Greater Boston Relic Recovery"
       }
     ],
@@ -94,7 +110,15 @@ window.CATALOGUE = [
     ],
     "photos": [
       {
-        "src": "hubcap-photo.jpg",
+        "src": "hubcap-found.jpg",
+        "tag": "As found",
+        "full": 1,
+        "cap": "The hubcap fresh from the ground, with the Ford script still under the dirt",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "hubcap-cleaned.webp",
+        "tag": "Cleaned",
         "cap": "The cap after cleaning, showing the stamped Ford script and “Made in U.S.A.”",
         "credit": "Greater Boston Relic Recovery"
       }
