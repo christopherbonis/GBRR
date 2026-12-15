@@ -157,8 +157,20 @@ function openA(a){if(busy)return;swap(()=>{
  pn.classList.add('on');ui.forEach(e=>e.style.opacity=0);ctl.enabled=false;iCtl.enabled=true;mode='inspect';tip.style.opacity=0})}
 function closeA(){if(busy||mode!=='inspect')return;swap(()=>{pn.classList.remove('on');ui.forEach(e=>e.style.opacity=1);iCtl.enabled=false;ctl.enabled=true;mode='main'})}
 const lb=$('lb');
-function lbOpen(g){$('lbI').src=g.src;const c=$('lbC');c.textContent=g.cap;const m=document.createElement('small');m.textContent='Source: '+g.credit;c.appendChild(m);lb.classList.add('on')}
-lb.onclick=()=>lb.classList.remove('on');
+const lbI=$('lbI');let lz=1,ltx=0,lty=0,lpt=new Map(),lmoved=0,lpd=0;
+function lbApply(){if(lz<=1.001){lz=1;ltx=lty=0}lbI.style.transform='translate('+ltx+'px,'+lty+'px) scale('+lz+')';lbI.style.cursor=lz>1?'grab':'zoom-in'}
+function lbZoomAt(nz,cx,cy){nz=Math.max(1,Math.min(8,nz));const r=lbI.getBoundingClientRect();const px=cx-(r.left+r.width/2),py=cy-(r.top+r.height/2),k=nz/lz;ltx-=px*(k-1);lty-=py*(k-1);lz=nz;lbApply()}
+function lbOpen(g){lz=1;ltx=lty=0;lbApply();lbI.src=g.src;const c=$('lbC');c.textContent=g.cap;const m=document.createElement('small');m.textContent='Source: '+g.credit+' · Scroll or pinch to zoom · Drag to move · Double-click to toggle';c.appendChild(m);lb.classList.add('on')}
+lb.addEventListener('wheel',e=>{e.preventDefault();lbZoomAt(lz*Math.exp(-e.deltaY*0.0018),e.clientX,e.clientY)},{passive:false});
+lbI.addEventListener('pointerdown',e=>{e.stopPropagation();lbI.setPointerCapture(e.pointerId);lpt.set(e.pointerId,[e.clientX,e.clientY]);lmoved=0;lpd=0});
+lbI.addEventListener('pointermove',e=>{if(!lpt.has(e.pointerId))return;const p=lpt.get(e.pointerId);
+ if(lpt.size===2){const o=[...lpt.entries()].find(x=>x[0]!==e.pointerId)[1];const d0=Math.hypot(p[0]-o[0],p[1]-o[1]);const d1=Math.hypot(e.clientX-o[0],e.clientY-o[1]);if(d0>0)lbZoomAt(lz*d1/d0,(e.clientX+o[0])/2,(e.clientY+o[1])/2);lmoved=9}
+ else if(lz>1){ltx+=e.clientX-p[0];lty+=e.clientY-p[1];lbApply();lmoved+=Math.abs(e.clientX-p[0])+Math.abs(e.clientY-p[1])}
+ lpt.set(e.pointerId,[e.clientX,e.clientY])});
+const lbUp=e=>{lpt.delete(e.pointerId)};lbI.addEventListener('pointerup',lbUp);lbI.addEventListener('pointercancel',lbUp);
+lbI.addEventListener('click',e=>e.stopPropagation());
+lbI.addEventListener('dblclick',e=>{e.stopPropagation();lz>1?(lz=1,lbApply()):lbZoomAt(3,e.clientX,e.clientY)});
+lb.onclick=e=>{if(e.target===lbI)return;lb.classList.remove('on')};
 $('rst').onclick=()=>{if(cur){cur.quaternion.identity();iC.position.set(0,1.25,2.3);iCtl.target.set(0,0,0);iCtl.update()}};
 $('close').onclick=closeA;addEventListener('keydown',e=>{if(e.key==='Escape'){if(lb.classList.contains('on'))lb.classList.remove('on');else closeA()}});
 
