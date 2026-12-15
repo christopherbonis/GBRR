@@ -170,6 +170,13 @@ window.CATALOGUE = [
     ],
     "photos": [
       {
+        "src": "buckle-found.jpg",
+        "tag": "As found",
+        "full": 1,
+        "cap": "The buckle frame as found, held up at the dig site",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
         "src": "buckle-photo.jpg",
         "cap": "The surviving frame, with its fastening mechanism missing",
         "credit": "Greater Boston Relic Recovery"
@@ -212,6 +219,15 @@ window.CATALOGUE = [
     "per": "19th century; possibly c. 1800–1900",
     "mat": "Copper alloy, possibly tombac (unconfirmed); iron clapper, missing",
     "f": "Middleborough, Massachusetts · Found November 4, 2025",
+    "photos": [
+      {
+        "src": "bell-found.jpg",
+        "tag": "As found",
+        "full": 1,
+        "cap": "The bell as found, held in the hand just after recovery",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
     "d": [
       "Often called a Conestoga bell, this small harness bell was designed to be attached to the equipment of working horses. Bells of this type were commonly associated with the teams pulling freight wagons, where their ringing announced an approaching wagon along roads and trade routes. Similar bells, however, were also used with farm animals and other working harnesses, making it impossible to attribute this example to a particular vehicle or purpose. Its body appears to be made of tombac, a copper-zinc alloy, while the iron clapper that once produced its distinctive sound is missing, likely lost to corrosion.",
       "Found on an old farm property in Middleborough, Massachusetts, the bell recalls a time when horses were essential to agricultural and commercial life. Its familiar association with Conestoga wagons also evokes the traditions of the teamsters who drove them, including the popular expression \"I'll be there with bells on.\" Whether it accompanied a freight wagon or a local farm team, this small artifact represents the sounds and working animals of an earlier rural landscape."
