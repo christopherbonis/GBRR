@@ -78,7 +78,7 @@ window.CATALOGUE = [
     "modelHi": "ox-shoe-hi.glb",
     "inches": 4.5,
     "exp": 0.42,
-    "x": -1.5,
+    "x": -1.4,
     "ry": 0,
     "back": 1
   },
@@ -130,7 +130,7 @@ window.CATALOGUE = [
     "modelHi": "model-t-hubcap-hi.glb",
     "native": 1,
     "exp": 0.45,
-    "x": 0,
+    "x": -0.2,
     "ry": 0,
     "back": 1
   },
@@ -139,7 +139,7 @@ window.CATALOGUE = [
     "sub": "A Familiar Fastener from Colonial New England",
     "per": "Mid-to-late 18th century, c. 1750–1800",
     "mat": "Copper alloy, likely brass",
-    "f": "Newton, Massachusetts",
+    "f": "Newton, Massachusetts · Found March 16, 2025",
     "d": [
       "Recovered from the woods of Newton, this curved metal frame once formed the decorative centerpiece of an eighteenth-century shoe buckle. Long before sewn-in laces became commonplace, detachable buckles secured the leather straps, or latchets, of everyday footwear. Worn by men, women, and children, they were both practical fasteners and expressions of personal fashion, ranging from simple everyday fittings to elaborate displays of wealth and status.",
       "The surviving frame is made of copper alloy, probably brass, while its central fastening assembly is missing. This mechanism, known as the chape, included iron or steel components that held the moving tongue used to secure the shoe. Their loss has left only the frame and small attachment points behind. The buckle recalls a time when Newton was a collection of colonial villages, farms, and rural homesteads, and an ordinary article of dress was also a small expression of eighteenth-century style."
@@ -179,8 +179,22 @@ window.CATALOGUE = [
       }
     ],
     "placeholder": "frame",
-    "x": 1.5,
+    "x": 0.8,
     "ry": 0.2,
+    "back": 1
+  },
+  {
+    "n": "Conestoga-Style Harness Bell",
+    "per": "19th century; possibly c. 1800–1900",
+    "mat": "Copper alloy, possibly tombac (unconfirmed); iron clapper, missing",
+    "f": "Middleborough, Massachusetts · Found November 4, 2025",
+    "d": [
+      "Often called a Conestoga bell, this small harness bell was designed to be attached to the equipment of working horses. Bells of this type were commonly associated with the teams pulling freight wagons, where their ringing announced an approaching wagon along roads and trade routes. Similar bells, however, were also used with farm animals and other working harnesses, making it impossible to attribute this example to a particular vehicle or purpose. Its body appears to be made of tombac, a copper-zinc alloy, while the iron clapper that once produced its distinctive sound is missing, likely lost to corrosion.",
+      "Found on an old farm property in Middleborough, Massachusetts, the bell recalls a time when horses were essential to agricultural and commercial life. Its familiar association with Conestoga wagons also evokes the traditions of the teamsters who drove them, including the popular expression \"I'll be there with bells on.\" Whether it accompanied a freight wagon or a local farm team, this small artifact represents the sounds and working animals of an earlier rural landscape."
+    ],
+    "placeholder": "bell",
+    "x": 1.67,
+    "ry": 0,
     "back": 1
   }
 ];

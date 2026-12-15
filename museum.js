@@ -55,6 +55,8 @@ const B={
  balls:()=>grp(...[[-.1,.05,.095],[.1,.03,.09],[0,-.12,.092]].map(([x,z,r],i)=>{const s=mesh(new T.SphereGeometry(r,28,18),MT.lead,.006,10+i*2);s.position.set(x,r,z);return s})),
  oxshoe:()=>{const sh=new T.Shape();sh.moveTo(-.06,-.25);sh.bezierCurveTo(-.16,-.1,-.12,.15,.02,.27);sh.lineTo(.08,.25);sh.bezierCurveTo(-.02,.12,0,-.02,.1,-.1);sh.bezierCurveTo(.16,-.15,.17,-.22,.15,-.25);sh.lineTo(-.06,-.25);
   const mk=sx=>{const m=mesh(new T.ExtrudeGeometry(sh,{depth:.02,bevelEnabled:true,bevelSize:.006,bevelThickness:.005,curveSegments:28}),MT.iron,.004,9);m.rotation.x=-PI/2;m.scale.x=sx;m.position.x=sx*.12;return m};return grp(mk(1),mk(-1))},
+ bell:()=>{const p=[[.17,0],[.165,.03],[.15,.1],[.12,.2],[.09,.29],[.06,.35],[.04,.38],[0,.39],[0,.375],[.035,.365],[.055,.335],[.085,.27],[.115,.18],[.14,.1],[.153,.03],[.158,0]];
+  const b=mesh(lathe(p,48),MT.brass,.004,12);const l=mesh(new T.TorusGeometry(.04,.012,8,16),MT.brass,.002);l.position.y=.43;return grp(b,l)},
  frame:()=>{const pts=[[-.2,-.12],[-.08,-.16],[.08,-.14],[.2,-.1],[.22,0],[.2,.1],[.08,.15],[-.08,.13],[-.2,.1],[-.23,0]];const t=mesh(tube(pts.map(q=>[q[0],0,q[1]]),.024,true,80,10),MT.brass,.006,10);t.scale.y=.55;return grp(t)},
  flat:()=>{const s=mesh(new T.SphereGeometry(.12,36,22),MT.lead,.012,8);s.scale.set(1.25,.32,1);s.rotation.y=.5;return grp(s)},
  iron:()=>grp(mesh(tube([[-.3,0,0],[-.12,.03,.1],[.1,0,.12],[.3,.06,-.02]],.04,false,60,10),MT.iron,.012,9),(()=>{const e=mesh(new T.BoxGeometry(.14,.025,.12,8,2,8),MT.iron,.012,9);e.position.set(.33,.05,-.02);return e})()),
