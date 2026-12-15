@@ -108,6 +108,7 @@ window.CATALOGUE = [
       "Bearing the familiar Ford script and the words \"Made in U.S.A.,\" this hubcap is characteristic of the early Model T era. Its design belongs to a style introduced around 1912, when Ford began adding the American-made inscription beneath its signature. The cap was more than a decorative fitting: screwed onto the wheel hub, it helped keep dirt out and grease in, protecting the working components within. When discovered, it still contained its old grease, a remarkable surviving trace of its original purpose. That residue was subsequently cleaned away, revealing the stamped lettering and worn surface beneath.",
       "Found in a small Weston park, the hubcap recalls a period when the automobile was beginning to reshape American life. Introduced in 1908, the Model T brought motoring within reach of an expanding public through mass production and steadily declining prices. Weston had recorded its first automobile in 1900, then still an expensive novelty. In the decades that followed, the automobile helped transform the town from its earlier rural and estate character toward the suburban community we recognize today."
     ],
+    "video": "https://youtube.com/shorts/7ABuh7Qv67s",
     "photos": [
       {
         "src": "hubcap-found.jpg",
