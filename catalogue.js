@@ -158,7 +158,7 @@ window.CATALOGUE = [
     "exp": 0.42,
     "x": -0.55,
     "ry": 0,
-    "back": 1
+    
   },
   {
     "n": "General Electric Novalux Series Transformer Plate",
@@ -416,7 +416,7 @@ window.CATALOGUE = [
     ],
     "placeholder": "frame",
     "model": "lid.glb",
-    "inches": 2.5,
+    "inches": 2.25,
     "exp": 0.45,
     "x": 1.1,
     "lift": 1.0,
@@ -545,6 +545,6 @@ window.CATALOGUE = [
     "exp": 0.3,
     "x": 2.05,
     "ry": 0,
-    "back": 1
+    
   }
 ];

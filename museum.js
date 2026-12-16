@@ -116,10 +116,10 @@ function plaque(a){const c=document.createElement('canvas');c.width=704;c.height
  x.fillStyle='#1d1812';x.fillRect(0,0,352,128);x.strokeStyle='#b8964e';x.lineWidth=3;x.strokeRect(7,7,338,114);x.fillStyle='#f3ead4';x.textAlign='center';
  x.font='700 34px Georgia';x.fillText(String(a.no).padStart(2,'0'),176,48);let fs=30;do{x.font=`italic 600 ${fs--}px Georgia`}while(x.measureText(a.n).width>310&&fs>10);x.fillText(a.n,176,94);
  const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=8;
- const m=new T.Mesh(new T.PlaneGeometry(.44,.16),new T.MeshStandardMaterial({map:t,color:0xb4b4b4,roughness:1,metalness:0,envMapIntensity:.25}));m.rotation.x=-1.2;m.position.set(a.x,a.lv+.035,a.pz);m.receiveShadow=true;scene.add(m)}
+ const m=new T.Mesh(new T.PlaneGeometry(.44,.16),new T.MeshStandardMaterial({map:t,color:0xb4b4b4,roughness:1,metalness:0,envMapIntensity:.25}));if(a.lift!==undefined){m.rotation.x=-.05;m.position.set(a.x,a.lv-.12,a.z+.06)}else{m.rotation.x=-1.2;m.position.set(a.x,a.lv+.035,a.pz)}m.receiveShadow=true;scene.add(m)}
 const loader=T.GLTFLoader?new T.GLTFLoader():null;let pend=0;
 A.forEach((a,i)=>{a.no=i+1;
- if(a.back){a.lv=a.lift??.45;a.z=-.75;a.pz=-.38}else{const f=i-6;a.lv=0;a.x=-2.1+f*.4667;a.z=f%2?.8:.25;a.pz=a.z+.33;a.ry=a.ry??(f*.9%.6-.3);if(i<11){a.st=1;a.tilt=.38}}
+ if(a.back){a.lv=a.lift??.45;a.z=a.lift!==undefined?-1.07:-.75;a.pz=-.38}else{a.lv=0;a.z=a.z??.5;a.pz=a.z+.33;a.ry=a.ry??0}
  if(a.st){const p=new T.Mesh(new T.CylinderGeometry(.2,.22,.06,40),stand);p.position.set(a.x,a.lv+.03,a.z);p.castShadow=p.receiveShadow=true;scene.add(p)}
  const g=grp((B[a.placeholder]||B.balls)());if(a.model)g.children[0].visible=false;Object.defineProperty(g.userData,'a',{value:a,enumerable:false});a.g=g;place(g,a);scene.add(g);groups.push(g);plaque(a);loadModel(a)});
 
