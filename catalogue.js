@@ -95,7 +95,7 @@ window.CATALOGUE = [
     "modelHi": "ox-shoe-hi.glb",
     "inches": 4.5,
     "exp": 0.42,
-    "x": -1.7,
+    "x": -0.55,
     "ry": 0,
     "back": 1
   },
@@ -156,7 +156,7 @@ window.CATALOGUE = [
     "modelHi": "model-t-hubcap-hi.glb",
     "native": 1,
     "exp": 0.45,
-    "x": -0.8,
+    "x": 0.25,
     "ry": 0,
     "back": 1
   },
@@ -224,7 +224,7 @@ window.CATALOGUE = [
     "model": "buckle.glb",
     "inches": 1.75,
     "exp": 0.22,
-    "x": 0.0,
+    "x": 0.85,
     "ry": 0.2,
     "tilt": 1.0,
     "back": 1
@@ -289,7 +289,7 @@ window.CATALOGUE = [
     "inches": 2.0,
     "exp": 0.38,
     "placeholder": "bell",
-    "x": 0.75,
+    "x": 1.4,
     "ry": 0,
     "back": 1
   },
@@ -348,7 +348,7 @@ window.CATALOGUE = [
     "modelHi": "bank-hi.glb",
     "inches": 3.5,
     "exp": 0.3,
-    "x": 1.75,
+    "x": 2.05,
     "ry": 0,
     "back": 1
   },
@@ -356,7 +356,7 @@ window.CATALOGUE = [
     "n": "1972 Massachusetts Motorcycle License Plate",
     "sub": "An Echo of Massachusetts Motorcycling in the 1970s",
     "per": "Late 20th century, 1972",
-    "mat": "Aluminum, probably",
+    "mat": "Aluminum",
     "f": "Brookline, Massachusetts · Found March 18, 2026",
     "d": [
       "Issued by the Commonwealth of Massachusetts in 1972, this motorcycle registration plate carries raised red characters on a light background. The stacked W and X prefix, with an X as its second letter, fits the state's motorcycle series, while \"MASS 72\" marks the year of issue. Its embossed construction and four mounting slots reflect a practical design, and the red lettering remains clearly visible beneath the weathered finish.",
@@ -407,7 +407,7 @@ window.CATALOGUE = [
     "model": "plate.glb",
     "inches": 7,
     "exp": 0.4,
-    "x": -1.25,
+    "x": -1.75,
     "lift": 0.8,
     "ry": 0.18,
     "tilt": -0.12,
