@@ -158,7 +158,7 @@ window.CATALOGUE = [
     "exp": 0.42,
     "x": -0.55,
     "ry": 0,
-    
+    "back": 1
   },
   {
     "n": "General Electric Novalux Series Transformer Plate",
@@ -363,10 +363,10 @@ window.CATALOGUE = [
     "model": "buckle.glb",
     "inches": 1.75,
     "exp": 0.22,
-    "x": 0.85,
+    "x": 0.6,
     "ry": 0.2,
     "tilt": 1.0,
-    "back": 1
+    "z": 0.4
   },
   {
     "n": "Leigh Chemist Milk Glass Jar Lid",
@@ -418,11 +418,10 @@ window.CATALOGUE = [
     "model": "lid.glb",
     "inches": 2.25,
     "exp": 0.45,
-    "x": 1.1,
-    "lift": 1.0,
+    "x": 1.15,
     "ry": 0.1,
-    "tilt": -0.1,
-    "back": 1
+    "tilt": -0.9,
+    "z": 0.8
   },
   {
     "n": "Conestoga-Style Harness Bell",
@@ -484,9 +483,9 @@ window.CATALOGUE = [
     "inches": 2.0,
     "exp": 0.38,
     "placeholder": "bell",
-    "x": 1.4,
+    "x": 1.7,
     "ry": 0,
-    "back": 1
+    "z": 0.4
   },
   {
     "n": "Traveling Teller Coin Bank",
@@ -545,6 +544,6 @@ window.CATALOGUE = [
     "exp": 0.3,
     "x": 2.05,
     "ry": 0,
-    
+    "back": 1
   }
 ];
