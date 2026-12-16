@@ -557,6 +557,42 @@ window.CATALOGUE = [
       "Found in the woods of Wellesley, this early cartridge offers a glimpse into the area's sporting past. Shotgun cartridge remains turn up throughout Greater Boston's former hunting grounds, but most are far more recent. This pinfire example belongs to an earlier generation of ammunition, predating the widespread adoption of modern centerfire cartridges."
     ],
     "video": "https://www.youtube.com/shorts/R7EzYCW7DOI",
+    "photos": [
+      {
+        "src": "cartridge-found.jpg",
+        "tag": "As found",
+        "full": 1,
+        "cap": "The cartridge fresh from the ground, before cleaning",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
+    "gal": [
+      {
+        "src": "cartridge-ref-1.webp",
+        "cap": "Intact pinfire shotgun cartridges, showing the brass heads, projecting pins and paper cases",
+        "credit": "Horse Soldier"
+      },
+      {
+        "src": "cartridge-ref-2.webp",
+        "cap": "A pinfire cartridge seated in the breech of a double-barreled shotgun, its pin projecting upward",
+        "credit": "HL Publishing"
+      },
+      {
+        "src": "cartridge-ref-3.webp",
+        "cap": "A pinfire shotgun displayed with period cartridges, a cartridge box and a reloading tool",
+        "credit": "Aaron Newcomer"
+      },
+      {
+        "src": "cartridge-ref-4.webp",
+        "cap": "A box of Eley Bros. gas-tight pin-fire cartridge cases, London, with cases beside it",
+        "credit": "Aaron Newcomer"
+      },
+      {
+        "src": "cartridge-ref-5.webp",
+        "cap": "A 16-gauge Eley Bros., London pinfire head, stamped in the same style as this 12-bore",
+        "credit": "Aaron Newcomer"
+      }
+    ],
     "flat": [
       {
         "src": "cartridge-cleaned-front.webp",
