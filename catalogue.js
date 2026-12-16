@@ -26,6 +26,67 @@
    ========================================================================== */
 window.CATALOGUE = [
   {
+    "n": "1972 Massachusetts Motorcycle License Plate",
+    "sub": "An Echo of Massachusetts Motorcycling in the 1970s",
+    "per": "Late 20th century, 1972",
+    "mat": "Aluminum",
+    "f": "Brookline, Massachusetts · Found March 18, 2026",
+    "d": [
+      "Issued by the Commonwealth of Massachusetts in 1972, this motorcycle registration plate carries raised red characters on a light background. The stacked W and X prefix, with an X as its second letter, fits the state's motorcycle series, while \"MASS 72\" marks the year of issue. Its embossed construction and four mounting slots reflect a practical design, and the red lettering remains clearly visible beneath the weathered finish.",
+      "Found in the woods of Brookline, the plate is a small reminder of a time when motorcycles were becoming an increasingly familiar part of American life. In 1972, Massachusetts issued plates in a red-and-white design, with the registration number and year embossed on the plate itself. Once fastened to a motorcycle on the roads of the Commonwealth, this plate has outlasted the vehicle it identified."
+    ],
+    "gal": [
+      {
+        "src": "plate-ref-1.webp",
+        "cap": "Honda advertisement, “What’s your pleasure?”, showing the company’s 1972 Trail, Motosport, Super Sport and Scrambler motorcycles",
+        "credit": "Yamaha Mini Parts (eBay)"
+      },
+      {
+        "src": "plate-ref-2.webp",
+        "cap": "Honda’s “Your move. 1972.” poster, illustrating its full motorcycle lineup for the year",
+        "credit": "Yamaha Mini Parts (eBay)"
+      },
+      {
+        "src": "plate-ref-3.webp",
+        "cap": "A 1972 Honda CB450",
+        "credit": "Ionic Motorbike Auctions"
+      },
+      {
+        "src": "plate-ref-4.webp",
+        "cap": "A 1972 Honda SL350 Motosport",
+        "credit": "Motorcycle Classics"
+      },
+      {
+        "src": "plate-ref-5.webp",
+        "cap": "A 1972 Honda CB350 Four",
+        "credit": "Throttlestop"
+      }
+    ],
+    "placeholder": "frame",
+    "flat": [
+      {
+        "src": "plate-cleaned-front.webp",
+        "tag": "Front",
+        "cap": "The cleaned plate, front face, showing the raised red characters",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "plate-cleaned-back.webp",
+        "tag": "Back",
+        "cap": "The cleaned plate, reverse face, showing the embossed characters from behind",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
+    "model": "plate.glb",
+    "inches": 7,
+    "exp": 0.4,
+    "x": -1.75,
+    "lift": 0.8,
+    "ry": 0.18,
+    "tilt": -0.12,
+    "back": 1
+  },
+  {
     "n": "Ox Shoe",
     "sub": "A Relic of Wellesley's Farming Past",
     "per": "19th century, c. 1800–1860",
@@ -97,6 +158,84 @@ window.CATALOGUE = [
     "exp": 0.42,
     "x": -0.55,
     "ry": 0,
+    "back": 1
+  },
+  {
+    "n": "General Electric Novalux Series Transformer Plate",
+    "sub": "A Fragment of the Early Electric Streetlight Era",
+    "per": "Early 20th century, c. 1920–1935",
+    "mat": "Brass",
+    "f": "Wellesley, Massachusetts · Found July 5, 2026",
+    "d": [
+      "This identification plate belonged to a General Electric Novalux series transformer, equipment used in early ornamental street-lighting systems. In the early twentieth century, many municipal streetlights ran on high-voltage series circuits, which required transformers to isolate each fixture and adapt the current for its lamp. The plate records a 10,500-volt series circuit and a lamp rated at 6,000 to 10,000 lumens.",
+      "Discovered along Wellesley's Crosstown Trail, the plate has an interesting local connection. Ornamental lantern-style streetlights are documented along Washington Street near the Charles River as early as 1929, during the era this equipment was made. Wellesley's surviving tradition of decorative street lighting offers a reminder of this transformation in everyday infrastructure. Though only a small identification plate remains, it represents the electrical engineering behind the illuminated streets of an earlier generation."
+    ],
+    "video": "https://www.youtube.com/shorts/0vokocM8zBU",
+    "photos": [
+      {
+        "src": "transformer-found-dry.jpg",
+        "tag": "As found · dry",
+        "full": 1,
+        "cap": "The plate fresh from the ground while still dry, its lettering barely legible",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "transformer-found-wet.jpg",
+        "tag": "As found · wet",
+        "full": 1,
+        "cap": "The same plate once wet, revealing the lettering and the General Electric monogram",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
+    "gal": [
+      {
+        "src": "transformer-ref-1.webp",
+        "cap": "General Electric catalogue page showing Form 12 Novalux ornamental street-lighting units",
+        "credit": "Lighting Gallery"
+      },
+      {
+        "src": "transformer-ref-2.webp",
+        "cap": "General Electric catalogue page describing the Form 23A Novalux lantern unit",
+        "credit": "Lighting Gallery"
+      },
+      {
+        "src": "transformer-ref-3.webp",
+        "cap": "A restored vintage ornamental street lantern with textured glass panels",
+        "credit": "Bird Studio Inc. (Instagram)"
+      },
+      {
+        "src": "transformer-ref-4.webp",
+        "cap": "Two vintage ornamental street lanterns, one retaining its original green patina",
+        "credit": "Bird Studio Inc. (Instagram)"
+      },
+      {
+        "src": "transformer-ref-5.webp",
+        "cap": "Novalux lamps along Washington Street (Route 16) in Wellesley",
+        "credit": "Google Maps"
+      }
+    ],
+    "flat": [
+      {
+        "src": "transformer-cleaned-front.webp",
+        "tag": "Front",
+        "cap": "The cleaned plate, front face, reading Novalux Series Transformer and General Electric Co.",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "transformer-cleaned-back.webp",
+        "tag": "Back",
+        "cap": "The cleaned plate, reverse face",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
+    "placeholder": "frame",
+    "model": "transformer-plate.glb",
+    "inches": 3,
+    "exp": 0.45,
+    "x": -0.1,
+    "lift": 1.0,
+    "ry": 0.12,
+    "tilt": -0.1,
     "back": 1
   },
   {
@@ -350,67 +489,6 @@ window.CATALOGUE = [
     "exp": 0.3,
     "x": 2.05,
     "ry": 0,
-    "back": 1
-  },
-  {
-    "n": "1972 Massachusetts Motorcycle License Plate",
-    "sub": "An Echo of Massachusetts Motorcycling in the 1970s",
-    "per": "Late 20th century, 1972",
-    "mat": "Aluminum",
-    "f": "Brookline, Massachusetts · Found March 18, 2026",
-    "d": [
-      "Issued by the Commonwealth of Massachusetts in 1972, this motorcycle registration plate carries raised red characters on a light background. The stacked W and X prefix, with an X as its second letter, fits the state's motorcycle series, while \"MASS 72\" marks the year of issue. Its embossed construction and four mounting slots reflect a practical design, and the red lettering remains clearly visible beneath the weathered finish.",
-      "Found in the woods of Brookline, the plate is a small reminder of a time when motorcycles were becoming an increasingly familiar part of American life. In 1972, Massachusetts issued plates in a red-and-white design, with the registration number and year embossed on the plate itself. Once fastened to a motorcycle on the roads of the Commonwealth, this plate has outlasted the vehicle it identified."
-    ],
-    "gal": [
-      {
-        "src": "plate-ref-1.webp",
-        "cap": "Honda advertisement, “What’s your pleasure?”, showing the company’s 1972 Trail, Motosport, Super Sport and Scrambler motorcycles",
-        "credit": "Yamaha Mini Parts (eBay)"
-      },
-      {
-        "src": "plate-ref-2.webp",
-        "cap": "Honda’s “Your move. 1972.” poster, illustrating its full motorcycle lineup for the year",
-        "credit": "Yamaha Mini Parts (eBay)"
-      },
-      {
-        "src": "plate-ref-3.webp",
-        "cap": "A 1972 Honda CB450",
-        "credit": "Ionic Motorbike Auctions"
-      },
-      {
-        "src": "plate-ref-4.webp",
-        "cap": "A 1972 Honda SL350 Motosport",
-        "credit": "Motorcycle Classics"
-      },
-      {
-        "src": "plate-ref-5.webp",
-        "cap": "A 1972 Honda CB350 Four",
-        "credit": "Throttlestop"
-      }
-    ],
-    "placeholder": "frame",
-    "flat": [
-      {
-        "src": "plate-cleaned-front.webp",
-        "tag": "Front",
-        "cap": "The cleaned plate, front face, showing the raised red characters",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "plate-cleaned-back.webp",
-        "tag": "Back",
-        "cap": "The cleaned plate, reverse face, showing the embossed characters from behind",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "model": "plate.glb",
-    "inches": 7,
-    "exp": 0.4,
-    "x": -1.75,
-    "lift": 0.8,
-    "ry": 0.18,
-    "tilt": -0.12,
     "back": 1
   }
 ];
