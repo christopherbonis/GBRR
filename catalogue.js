@@ -369,6 +369,62 @@ window.CATALOGUE = [
     "back": 1
   },
   {
+    "n": "Leigh Chemist Milk Glass Jar Lid",
+    "sub": "A Glimpse into an Earlier Generation's Beauty Routine",
+    "per": "Early 20th century, c. 1920s–1940s",
+    "mat": "Tinplate, probably",
+    "f": "Weston, Massachusetts · Found November 25, 2026",
+    "d": [
+      "This embossed lid belonged to a milk glass cosmetic jar made for Leigh Chemist, a New York perfumer and toiletries company. Incorporated in 1915, the firm later operated a Fifth Avenue store, and its products included preparations for everyday skincare and grooming, likely including cold cream or vanishing cream, staples of early twentieth-century beauty routines. The lid still carries the company's name and flourished script logo.",
+      "Discovered beneath rocks in the woods of Weston, the lid preserves the company's identity long after the original jar disappeared. Leigh was later acquired by the Shulton Company in the mid-1940s, becoming part of a larger toiletries business. Though a small and unassuming household remnant, it offers a glimpse into the personal care products, commercial brands, and daily rituals of an earlier generation."
+    ],
+    "video": "https://www.youtube.com/shorts/4C51Vhz1-oM",
+    "photos": [
+      {
+        "src": "lid-found.jpg",
+        "tag": "As found",
+        "full": 1,
+        "cap": "The lid fresh from the ground, before cleaning",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
+    "gal": [
+      {
+        "src": "lid-ref-1.webp",
+        "cap": "A Leigh Chemist & Perfumer tin from New York, bearing the company's crest",
+        "credit": "Luxechicago (eBay)"
+      },
+      {
+        "src": "lid-ref-2.webp",
+        "cap": "A Leigh Chemist, New York, milk glass jar with its embossed metal lid",
+        "credit": "LlToyGame (Etsy)"
+      }
+    ],
+    "flat": [
+      {
+        "src": "lid-cleaned-front.webp",
+        "tag": "Front",
+        "cap": "The cleaned lid, outer face, embossed with the Leigh Chemist, New York name",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "lid-cleaned-back.webp",
+        "tag": "Back",
+        "cap": "The cleaned lid, inner face, showing the embossing in reverse",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
+    "placeholder": "frame",
+    "model": "lid.glb",
+    "inches": 2.5,
+    "exp": 0.45,
+    "x": 1.1,
+    "lift": 1.0,
+    "ry": 0.1,
+    "tilt": -0.1,
+    "back": 1
+  },
+  {
     "n": "Conestoga-Style Harness Bell",
     "sub": "The Sound of an Earlier Rural Landscape",
     "per": "19th century, c. 1800–1900",

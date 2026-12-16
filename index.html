@@ -27,7 +27,7 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 #panel.on{transform:none;opacity:1;pointer-events:auto}
 #panel .no{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:34px}
 #panel h2{font:500 36px/1.1 var(--serif);margin:10px 0 18px}
-#panel dl{margin:0;display:grid;grid-template-columns:128px 1fr;gap:9px 12px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:13px}
+#panel dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:9px 22px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:13px}
 #panel dt{color:var(--mute);font-size:10px;letter-spacing:.18em;text-transform:uppercase;padding-top:3px}
 #panel dd{margin:0}
 #panel p{font:400 17px/1.55 var(--serif);margin:18px 0}
@@ -39,8 +39,8 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 #pPhotos{display:none;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 4px}
 #pPhotos figure.ph{margin:0;background:radial-gradient(ellipse at 50% 45%,#1d1813,#0b0907 75%);border:1px solid var(--line);position:relative;transition:border-color .2s}#pPhotos figure.ph:hover{border-color:var(--gold)}
 #pPhotos img{width:100%;height:230px;object-fit:contain;padding:10px;box-sizing:border-box;cursor:zoom-in;display:block}
-#pPhotos figure.full img{padding:0;object-fit:cover}
-#pPhotos figure:only-child{grid-column:1/-1}#pPhotos figure:only-child img{height:300px}
+#pPhotos figure.full img{padding:0;height:auto;max-height:380px;object-fit:contain}
+#pPhotos figure:only-child{grid-column:1/-1}#pPhotos figure:only-child img{height:300px}#pPhotos figure.full:only-child img{height:auto;max-height:420px}
 #pPhotos figcaption{position:absolute;left:8px;bottom:6px;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);pointer-events:none}
 #pVid{display:none;margin:4px 0 6px;padding:11px 14px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-size:11px;letter-spacing:.18em;text-transform:uppercase;text-align:center}#pVid:hover,#pVid:focus-visible{background:rgba(201,164,95,.12)}
 #rst{all:unset;cursor:pointer;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);border:1px solid var(--line);padding:7px 11px;margin:6px 0 12px;display:inline-block}#rst:hover,#rst:focus-visible{color:var(--gold);border-color:var(--gold)}
