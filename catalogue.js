@@ -545,5 +545,45 @@ window.CATALOGUE = [
     "x": 2.05,
     "ry": 0,
     "back": 1
+  },
+  {
+    "n": "Eley Brothers 12-Bore Pinfire Shotgun Cartridge",
+    "sub": "A Victorian Shotshell from an Earlier Age of Hunting",
+    "per": "Mid-to-late 19th century, c. 1866–1874",
+    "mat": "Brass, probably",
+    "f": "Wellesley, Massachusetts · Found May 5, 2026",
+    "d": [
+      "This 12-bore pinfire shotgun cartridge was manufactured by Eley Brothers, one of Britain's leading ammunition makers. Pinfire cartridges were an important advance in firearms technology, allowing hunters to load self-contained ammunition into breech-loading shotguns. Unlike modern cartridges, a projecting metal pin was struck by the firearm's hammer to ignite the internal percussion cap. Eley was making pinfire shotshells by 1860, and this example's ELEY BROS LONDON head stamp is consistent with cartridges produced between 1866 and 1874.",
+      "Found in the woods of Wellesley, this early cartridge offers a glimpse into the area's sporting past. Shotgun cartridge remains turn up throughout Greater Boston's former hunting grounds, but most are far more recent. This pinfire example belongs to an earlier generation of ammunition, predating the widespread adoption of modern centerfire cartridges."
+    ],
+    "video": "https://www.youtube.com/shorts/R7EzYCW7DOI",
+    "flat": [
+      {
+        "src": "cartridge-cleaned-front.webp",
+        "tag": "Head",
+        "cap": "The cartridge head, stamped ELEY BROS LONDON around the gauge number 12",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "cartridge-cleaned-inside.webp",
+        "tag": "Interior",
+        "cap": "The open end, showing the remains of the wad inside the brass head",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "cartridge-cleaned-side.webp",
+        "tag": "Side",
+        "cap": "Side profile of the head, with the firing pin projecting from the top",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
+    "placeholder": "frame",
+    "model": "cartridge.glb",
+    "inches": 1.13,
+    "exp": 0.45,
+    "x": 2.15,
+    "ry": 0.1,
+    "tilt": -0.9,
+    "z": 0.5
   }
 ];
