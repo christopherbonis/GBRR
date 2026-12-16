@@ -22,6 +22,7 @@
    x           left/right position on the display shelf (-2 far left ... 2 far right)
    ry          small turn about the vertical axis, in radians (0 = square on)
    back        1 = on the raised back shelf
+   lift        optional height of a back-shelf object above the floor (default 0.45)
    ========================================================================== */
 window.CATALOGUE = [
   {
@@ -349,6 +350,67 @@ window.CATALOGUE = [
     "exp": 0.3,
     "x": 1.75,
     "ry": 0,
+    "back": 1
+  },
+  {
+    "n": "1972 Massachusetts Motorcycle License Plate",
+    "sub": "An Echo of Massachusetts Motorcycling in the 1970s",
+    "per": "Late 20th century, 1972",
+    "mat": "Aluminum, probably",
+    "f": "Brookline, Massachusetts · Found March 18, 2026",
+    "d": [
+      "Issued by the Commonwealth of Massachusetts in 1972, this motorcycle registration plate carries raised red characters on a light background. The stacked W and X prefix, with an X as its second letter, fits the state's motorcycle series, while \"MASS 72\" marks the year of issue. Its embossed construction and four mounting slots reflect a practical design, and the red lettering remains clearly visible beneath the weathered finish.",
+      "Found in the woods of Brookline, the plate is a small reminder of a time when motorcycles were becoming an increasingly familiar part of American life. In 1972, Massachusetts issued plates in a red-and-white design, with the registration number and year embossed on the plate itself. Once fastened to a motorcycle on the roads of the Commonwealth, this plate has outlasted the vehicle it identified."
+    ],
+    "gal": [
+      {
+        "src": "plate-ref-1.webp",
+        "cap": "Honda advertisement, “What’s your pleasure?”, showing the company’s 1972 Trail, Motosport, Super Sport and Scrambler motorcycles",
+        "credit": "Yamaha Mini Parts (eBay)"
+      },
+      {
+        "src": "plate-ref-2.webp",
+        "cap": "Honda’s “Your move. 1972.” poster, illustrating its full motorcycle lineup for the year",
+        "credit": "Yamaha Mini Parts (eBay)"
+      },
+      {
+        "src": "plate-ref-3.webp",
+        "cap": "A 1972 Honda CB450",
+        "credit": "Ionic Motorbike Auctions"
+      },
+      {
+        "src": "plate-ref-4.webp",
+        "cap": "A 1972 Honda SL350 Motosport",
+        "credit": "Motorcycle Classics"
+      },
+      {
+        "src": "plate-ref-5.webp",
+        "cap": "A 1972 Honda CB350 Four",
+        "credit": "Throttlestop"
+      }
+    ],
+    "placeholder": "frame",
+    "flat": [
+      {
+        "src": "plate-cleaned-front.webp",
+        "tag": "Front",
+        "cap": "The cleaned plate, front face, showing the raised red characters",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "plate-cleaned-back.webp",
+        "tag": "Back",
+        "cap": "The cleaned plate, reverse face, showing the embossed characters from behind",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
+    "model": "plate.glb",
+    "inches": 7,
+    "exp": 0.4,
+    "x": -1.25,
+    "lift": 0.8,
+    "ry": 0.18,
+    "tilt": -0.12,
     "back": 1
   }
 ];
