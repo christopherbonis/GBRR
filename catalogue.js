@@ -80,7 +80,7 @@ window.CATALOGUE = [
     "model": "plate.glb",
     "inches": 7,
     "exp": 0.4,
-    "x": -1.75,
+    "x": -1.9,
     "lift": 0.8,
     "ry": 0.18,
     "tilt": -0.12,
@@ -156,7 +156,7 @@ window.CATALOGUE = [
     "modelHi": "ox-shoe-hi.glb",
     "inches": 4.5,
     "exp": 0.42,
-    "x": -0.55,
+    "x": -1.0,
     "ry": 0,
     "back": 1
   },
@@ -232,7 +232,7 @@ window.CATALOGUE = [
     "model": "transformer-plate.glb",
     "inches": 3,
     "exp": 0.45,
-    "x": -0.1,
+    "x": -0.15,
     "lift": 1.0,
     "ry": 0.12,
     "tilt": -0.1,
@@ -295,7 +295,66 @@ window.CATALOGUE = [
     "modelHi": "model-t-hubcap-hi.glb",
     "native": 1,
     "exp": 0.45,
-    "x": 0.25,
+    "x": 0.6,
+    "ry": 0,
+    "back": 1
+  },
+  {
+    "n": "Traveling Teller Coin Bank",
+    "sub": "A Savings Habit Kept Under a Local Bank's Name",
+    "per": "Early 20th century, c. 1920s–1930s",
+    "mat": "Plated metal, alloy unconfirmed",
+    "mfr": "Earl Service for Banks · Melrose, Massachusetts",
+    "f": "Wellesley, Massachusetts · Found January 23, 2026",
+    "gal": [
+      {
+        "src": "bank-ref-1.jpg",
+        "cap": "342 Washington Street, built in 1928 for the Wellesley Trust Company and designed by Benjamin Proctor Jr., shown here in 1974 with its Norfolk County Trust Company signage",
+        "credit": "Wellesley Historical Society Photograph Collection, photograph by B. Bucknam"
+      },
+      {
+        "src": "bank-ref-2.webp",
+        "cap": "The Townsman, November 9, 1928: \"Trust Company's New Quarters Ready Dec. First,\" with the new building's vault reinforcement under construction",
+        "credit": "The Townsman, Wellesley, Mass., November 9, 1928"
+      }
+    ],
+    "d": [
+      "Bearing the name of the Wellesley Trust Company, this registering coin bank was manufactured by Earl Service for Banks of Melrose, Massachusetts. Separate compartments for different coin denominations and graduated markings let the owner calculate the accumulated value. Patented by Donald F. Earl in 1929, it reflects an era when banks encouraged personal saving through practical, institution-branded devices.",
+      "Found near a pond in Wellesley, this small object recalls the history of local banking. Established in 1923, the Wellesley Trust Company operated from the DeFazio Block before moving into its purpose-built building at Washington Street and Abbott Road in 1928. It served the community for four decades before consolidating with Norfolk County Trust Company in 1963, and this bank preserves a tangible connection to that once-independent institution."
+    ],
+    "photos": [
+      {
+        "src": "bank-found.jpg",
+        "tag": "As found",
+        "full": 1,
+        "cap": "The bank's lid plate as found, still crusted with frost and soil",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "bank-cleaned-side.webp",
+        "tag": "Cleaned · side",
+        "cap": "The cleaned bank from the side, showing the coin slots and graduated scales for quarters, dimes, nickels and halves",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "bank-cleaned-top.webp",
+        "tag": "Cleaned · top",
+        "cap": "The cleaned lid plate, reading Wellesley Trust Company, Wellesley Hills, Mass.",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "bank-cleaned-open.webp",
+        "tag": "Cleaned · opened",
+        "cap": "The bank opened, with its base lifted off to show the coin tubes inside",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
+    "video": "https://www.youtube.com/shorts/R7ED36yA2T0",
+    "model": "bank.glb",
+    "modelHi": "bank-hi.glb",
+    "inches": 3.5,
+    "exp": 0.3,
+    "x": 1.65,
     "ry": 0,
     "back": 1
   },
@@ -363,7 +422,7 @@ window.CATALOGUE = [
     "model": "buckle.glb",
     "inches": 1.75,
     "exp": 0.22,
-    "x": 0.4,
+    "x": -1.7,
     "ry": 0.2,
     "tilt": 1.0,
     "z": 0.4
@@ -418,10 +477,10 @@ window.CATALOGUE = [
     "model": "lid.glb",
     "inches": 2.25,
     "exp": 0.45,
-    "x": 0.9,
+    "x": -0.75,
     "ry": 0.1,
     "tilt": -0.9,
-    "z": 0.8
+    "z": 0.4
   },
   {
     "n": "Conestoga-Style Harness Bell",
@@ -483,68 +542,75 @@ window.CATALOGUE = [
     "inches": 2.0,
     "exp": 0.38,
     "placeholder": "bell",
-    "x": 1.4,
+    "x": 0.2,
     "ry": 0,
     "z": 0.4
   },
   {
-    "n": "Traveling Teller Coin Bank",
-    "sub": "A Savings Habit Kept Under a Local Bank's Name",
-    "per": "Early 20th century, c. 1920s–1930s",
-    "mat": "Plated metal, alloy unconfirmed",
-    "mfr": "Earl Service for Banks · Melrose, Massachusetts",
-    "f": "Wellesley, Massachusetts · Found January 23, 2026",
-    "gal": [
-      {
-        "src": "bank-ref-1.jpg",
-        "cap": "342 Washington Street, built in 1928 for the Wellesley Trust Company and designed by Benjamin Proctor Jr., shown here in 1974 with its Norfolk County Trust Company signage",
-        "credit": "Wellesley Historical Society Photograph Collection, photograph by B. Bucknam"
-      },
-      {
-        "src": "bank-ref-2.webp",
-        "cap": "The Townsman, November 9, 1928: \"Trust Company's New Quarters Ready Dec. First,\" with the new building's vault reinforcement under construction",
-        "credit": "The Townsman, Wellesley, Mass., November 9, 1928"
-      }
-    ],
+    "n": "Wilson No. 3 Wooden Golf Club Sole Plate",
+    "sub": "A Remnant of Mid-Century Wooden Golf Clubs",
+    "per": "Mid-20th century, c. 1950–1979",
+    "mat": "Brass, probably",
+    "f": "Sherborn, Massachusetts · Found November 22, 2026",
     "d": [
-      "Bearing the name of the Wellesley Trust Company, this registering coin bank was manufactured by Earl Service for Banks of Melrose, Massachusetts. Separate compartments for different coin denominations and graduated markings let the owner calculate the accumulated value. Patented by Donald F. Earl in 1929, it reflects an era when banks encouraged personal saving through practical, institution-branded devices.",
-      "Found near a pond in Wellesley, this small object recalls the history of local banking. Established in 1923, the Wellesley Trust Company operated from the DeFazio Block before moving into its purpose-built building at Washington Street and Abbott Road in 1928. It served the community for four decades before consolidating with Norfolk County Trust Company in 1963, and this bank preserves a tangible connection to that once-independent institution."
+      "This brass sole plate belonged to a Wilson No. 3 wooden golf club, traditionally known as a three-wood. Screwed to the underside of the wooden clubhead, the butterfly-shaped plate protected the wood from repeated contact with the ground. Wilson Sporting Goods was a leading American golf equipment manufacturer, producing wooden clubs with metal sole plates throughout the mid-twentieth century. The unusual \"SALVAGE\" stamp may have marked factory-rejected or discounted stock, though its precise meaning remains uncertain.",
+      "Discovered along the aqueduct in Sherborn, the plate is a small remnant of an earlier sporting landscape. Wooden-headed clubs were once commonplace on American golf courses, before metal woods transformed the game. Though the wooden head and shaft have disappeared, this surviving piece preserves the manufacturer's name and a glimpse of the equipment used by an earlier generation of golfers."
     ],
+    "video": "https://youtube.com/shorts/3_I6jNDmh-I",
     "photos": [
       {
-        "src": "bank-found.jpg",
+        "src": "golf-plate-found.jpg",
         "tag": "As found",
         "full": 1,
-        "cap": "The bank's lid plate as found, still crusted with frost and soil",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "bank-cleaned-side.webp",
-        "tag": "Cleaned · side",
-        "cap": "The cleaned bank from the side, showing the coin slots and graduated scales for quarters, dimes, nickels and halves",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "bank-cleaned-top.webp",
-        "tag": "Cleaned · top",
-        "cap": "The cleaned lid plate, reading Wellesley Trust Company, Wellesley Hills, Mass.",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "bank-cleaned-open.webp",
-        "tag": "Cleaned · opened",
-        "cap": "The bank opened, with its base lifted off to show the coin tubes inside",
+        "cap": "The sole plate fresh from the ground, before cleaning",
         "credit": "Greater Boston Relic Recovery"
       }
     ],
-    "video": "https://www.youtube.com/shorts/R7ED36yA2T0",
-    "model": "bank.glb",
-    "modelHi": "bank-hi.glb",
-    "inches": 3.5,
-    "exp": 0.3,
-    "x": 1.62,
-    "ry": 0,
-    "back": 1
+    "gal": [
+      {
+        "src": "golf-plate-ref-1.webp",
+        "cap": "Wilson 4300 woods, a No. 1 and a No. 3, with sole plates stamped in the same style",
+        "credit": "PicClick"
+      },
+      {
+        "src": "golf-plate-ref-2.webp",
+        "cap": "The face of a vintage wooden club head, showing its grooved red insert",
+        "credit": "North East Treasure Hunters (eBay)"
+      },
+      {
+        "src": "golf-plate-ref-3.webp",
+        "cap": "Wilson Nos. 5, 3 and 1 woods, their metal sole plates held on by four screws",
+        "credit": "North East Treasure Hunters (eBay)"
+      },
+      {
+        "src": "golf-plate-ref-4.webp",
+        "cap": "A Wilson No. 3 wood with its four-screw sole plate, stamped with the Wilson name and club number",
+        "credit": "Play It Again Sports"
+      }
+    ],
+    "flat": [
+      {
+        "src": "golf-plate-cleaned-front.webp",
+        "tag": "Front",
+        "cap": "The sole plate's stamped face, with the Wilson name, a number, the club number 3 and the word SALVAGE",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "golf-plate-cleaned-back.webp",
+        "tag": "Back",
+        "cap": "The reverse face, plain apart from a patch of corrosion",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
+    "placeholder": "frame",
+    "model": "golf-plate.glb",
+    "real": 2.5,
+    "inches": 2.62,
+    "exp": 0.45,
+    "x": 1.25,
+    "ry": 0.1,
+    "tilt": -0.9,
+    "z": 0.4
   },
   {
     "n": "Eley Brothers 12-Bore Pinfire Shotgun Cartridge",
@@ -618,76 +684,10 @@ window.CATALOGUE = [
     "real": 1.07,
     "inches": 1.13,
     "exp": 0.45,
-    "x": 1.85,
+    "x": -1.2,
     "ry": 0.1,
     "tilt": -0.9,
-    "z": 0.8
-  },
-  {
-    "n": "Wilson No. 3 Wooden Golf Club Sole Plate",
-    "sub": "A Remnant of Mid-Century Wooden Golf Clubs",
-    "per": "Mid-20th century, c. 1950–1979",
-    "mat": "Brass, probably",
-    "f": "Sherborn, Massachusetts · Found November 22, 2026",
-    "d": [
-      "This brass sole plate belonged to a Wilson No. 3 wooden golf club, traditionally known as a three-wood. Screwed to the underside of the wooden clubhead, the butterfly-shaped plate protected the wood from repeated contact with the ground. Wilson Sporting Goods was a leading American golf equipment manufacturer, producing wooden clubs with metal sole plates throughout the mid-twentieth century. The unusual \"SALVAGE\" stamp may have marked factory-rejected or discounted stock, though its precise meaning remains uncertain.",
-      "Discovered along the aqueduct in Sherborn, the plate is a small remnant of an earlier sporting landscape. Wooden-headed clubs were once commonplace on American golf courses, before metal woods transformed the game. Though the wooden head and shaft have disappeared, this surviving piece preserves the manufacturer's name and a glimpse of the equipment used by an earlier generation of golfers."
-    ],
-    "video": "https://youtube.com/shorts/3_I6jNDmh-I",
-    "photos": [
-      {
-        "src": "golf-plate-found.jpg",
-        "tag": "As found",
-        "full": 1,
-        "cap": "The sole plate fresh from the ground, before cleaning",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "gal": [
-      {
-        "src": "golf-plate-ref-1.webp",
-        "cap": "Wilson 4300 woods, a No. 1 and a No. 3, with sole plates stamped in the same style",
-        "credit": "PicClick"
-      },
-      {
-        "src": "golf-plate-ref-2.webp",
-        "cap": "The face of a vintage wooden club head, showing its grooved red insert",
-        "credit": "North East Treasure Hunters (eBay)"
-      },
-      {
-        "src": "golf-plate-ref-3.webp",
-        "cap": "Wilson Nos. 5, 3 and 1 woods, their metal sole plates held on by four screws",
-        "credit": "North East Treasure Hunters (eBay)"
-      },
-      {
-        "src": "golf-plate-ref-4.webp",
-        "cap": "A Wilson No. 3 wood with its four-screw sole plate, stamped with the Wilson name and club number",
-        "credit": "Play It Again Sports"
-      }
-    ],
-    "flat": [
-      {
-        "src": "golf-plate-cleaned-front.webp",
-        "tag": "Front",
-        "cap": "The sole plate's stamped face, with the Wilson name, a number, the club number 3 and the word SALVAGE",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "golf-plate-cleaned-back.webp",
-        "tag": "Back",
-        "cap": "The reverse face, plain apart from a patch of corrosion",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "placeholder": "frame",
-    "model": "golf-plate.glb",
-    "real": 2.5,
-    "inches": 2.62,
-    "exp": 0.45,
-    "x": 2.2,
-    "ry": 0.1,
-    "tilt": -0.9,
-    "z": 0.4
+    "z": 0.75
   },
   {
     "n": "Parasol Runner",
@@ -710,31 +710,31 @@ window.CATALOGUE = [
       }
     ],
     "gal": [
-          {
-                "src": "parasol-runner-ref-1.webp",
-                "cap": "A lace parasol opened to show its ribs and stretchers meeting at the central shaft",
-                "credit": "Adventures in Dance"
-          },
-          {
-                "src": "parasol-runner-ref-2.webp",
-                "cap": "A page of parasols and umbrellas from an 1890 Bloomingdale Brothers price list",
-                "credit": "Click Americana"
-          },
-          {
-                "src": "parasol-runner-ref-3.webp",
-                "cap": "A woman sheltering beneath a parasol in a late 19th-century painting",
-                "credit": "John Singer Sargent"
-          },
-          {
-                "src": "parasol-runner-ref-4.webp",
-                "cap": "An Edwardian studio portrait with a lace parasol",
-                "credit": "Arlene McKnight (Pinterest)"
-          },
-          {
-                "src": "parasol-runner-ref-5.webp",
-                "cap": "A woman shading herself with a parasol on a country path in the early 1900s",
-                "credit": "Elisa Braden (Facebook)"
-          }
+      {
+        "src": "parasol-runner-ref-1.webp",
+        "cap": "A lace parasol opened to show its ribs and stretchers meeting at the central shaft",
+        "credit": "Adventures in Dance"
+      },
+      {
+        "src": "parasol-runner-ref-2.webp",
+        "cap": "A page of parasols and umbrellas from an 1890 Bloomingdale Brothers price list",
+        "credit": "Click Americana"
+      },
+      {
+        "src": "parasol-runner-ref-3.webp",
+        "cap": "A woman sheltering beneath a parasol in a late 19th-century painting",
+        "credit": "John Singer Sargent"
+      },
+      {
+        "src": "parasol-runner-ref-4.webp",
+        "cap": "An Edwardian studio portrait with a lace parasol",
+        "credit": "Arlene McKnight (Pinterest)"
+      },
+      {
+        "src": "parasol-runner-ref-5.webp",
+        "cap": "A woman shading herself with a parasol on a country path in the early 1900s",
+        "credit": "Elisa Braden (Facebook)"
+      }
     ],
     "flat": [
       {
@@ -755,9 +755,9 @@ window.CATALOGUE = [
     "real": 0.75,
     "inches": 0.77,
     "exp": 0.45,
-    "x": 2.3,
+    "x": 0.7,
     "ry": 0.1,
     "tilt": -0.9,
-    "z": 0.9
+    "z": 0.75
   }
 ];
