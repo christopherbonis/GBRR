@@ -363,7 +363,7 @@ window.CATALOGUE = [
     "model": "buckle.glb",
     "inches": 1.75,
     "exp": 0.22,
-    "x": 0.6,
+    "x": 0.4,
     "ry": 0.2,
     "tilt": 1.0,
     "z": 0.4
@@ -418,7 +418,7 @@ window.CATALOGUE = [
     "model": "lid.glb",
     "inches": 2.25,
     "exp": 0.45,
-    "x": 1.15,
+    "x": 0.9,
     "ry": 0.1,
     "tilt": -0.9,
     "z": 0.8
@@ -483,7 +483,7 @@ window.CATALOGUE = [
     "inches": 2.0,
     "exp": 0.38,
     "placeholder": "bell",
-    "x": 1.7,
+    "x": 1.4,
     "ry": 0,
     "z": 0.4
   },
@@ -542,7 +542,7 @@ window.CATALOGUE = [
     "modelHi": "bank-hi.glb",
     "inches": 3.5,
     "exp": 0.3,
-    "x": 2.05,
+    "x": 1.62,
     "ry": 0,
     "back": 1
   },
@@ -617,9 +617,74 @@ window.CATALOGUE = [
     "model": "cartridge.glb",
     "inches": 1.13,
     "exp": 0.45,
-    "x": 2.15,
+    "x": 1.85,
     "ry": 0.1,
     "tilt": -0.9,
-    "z": 0.5
+    "z": 0.8
+  },
+  {
+    "n": "Wilson No. 3 Wooden Golf Club Sole Plate",
+    "sub": "A Remnant of Mid-Century Wooden Golf Clubs",
+    "per": "Mid-20th century, c. 1950–1979",
+    "mat": "Brass, probably",
+    "f": "Sherborn, Massachusetts · Found November 22, 2026",
+    "d": [
+      "This brass sole plate belonged to a Wilson No. 3 wooden golf club, traditionally known as a three-wood. Screwed to the underside of the wooden clubhead, the butterfly-shaped plate protected the wood from repeated contact with the ground. Wilson Sporting Goods was a leading American golf equipment manufacturer, producing wooden clubs with metal sole plates throughout the mid-twentieth century. The unusual \"SALVAGE\" stamp may have marked factory-rejected or discounted stock, though its precise meaning remains uncertain.",
+      "Discovered along the aqueduct in Sherborn, the plate is a small remnant of an earlier sporting landscape. Wooden-headed clubs were once commonplace on American golf courses, before metal woods transformed the game. Though the wooden head and shaft have disappeared, this surviving piece preserves the manufacturer's name and a glimpse of the equipment used by an earlier generation of golfers."
+    ],
+    "video": "https://youtube.com/shorts/3_I6jNDmh-I",
+    "photos": [
+      {
+        "src": "golf-plate-found.jpg",
+        "tag": "As found",
+        "full": 1,
+        "cap": "The sole plate fresh from the ground, before cleaning",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
+    "gal": [
+      {
+        "src": "golf-plate-ref-1.webp",
+        "cap": "Wilson 4300 woods, a No. 1 and a No. 3, with sole plates stamped in the same style",
+        "credit": "PicClick"
+      },
+      {
+        "src": "golf-plate-ref-2.webp",
+        "cap": "The face of a vintage wooden club head, showing its grooved red insert",
+        "credit": "North East Treasure Hunters (eBay)"
+      },
+      {
+        "src": "golf-plate-ref-3.webp",
+        "cap": "Wilson Nos. 5, 3 and 1 woods, their metal sole plates held on by four screws",
+        "credit": "North East Treasure Hunters (eBay)"
+      },
+      {
+        "src": "golf-plate-ref-4.webp",
+        "cap": "A Wilson No. 3 wood with its four-screw sole plate, stamped with the Wilson name and club number",
+        "credit": "Play It Again Sports"
+      }
+    ],
+    "flat": [
+      {
+        "src": "golf-plate-cleaned-front.webp",
+        "tag": "Front",
+        "cap": "The sole plate's stamped face, with the Wilson name, a number, the club number 3 and the word SALVAGE",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "golf-plate-cleaned-back.webp",
+        "tag": "Back",
+        "cap": "The reverse face, plain apart from a patch of corrosion",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
+    "placeholder": "frame",
+    "model": "golf-plate.glb",
+    "inches": 3.4,
+    "exp": 0.45,
+    "x": 2.2,
+    "ry": 0.1,
+    "tilt": -0.9,
+    "z": 0.4
   }
 ];
