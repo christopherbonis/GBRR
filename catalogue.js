@@ -178,13 +178,6 @@ window.CATALOGUE = [
         "full": 1,
         "cap": "The blade fresh from the ground, before cleaning",
         "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "disston-saw-medallion.jpg",
-        "tag": "Medallion",
-        "full": 1,
-        "cap": "The brass H. Disston & Sons medallion, with its keystone and scales, and the neighboring screws",
-        "credit": "Greater Boston Relic Recovery"
       }
     ],
     "gal": [
@@ -217,6 +210,12 @@ window.CATALOGUE = [
         "credit": "Greater Boston Relic Recovery"
       },
       {
+        "src": "disston-saw-cleaned-medallion.webp",
+        "tag": "Medallion",
+        "cap": "A close view of the medallion side, showing the H. Disston & Sons medallion and the heads of the screws",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
         "src": "disston-saw-cleaned-back.webp",
         "tag": "Back",
         "cap": "The reverse face, showing the screw heads along the handle end",
@@ -225,12 +224,12 @@ window.CATALOGUE = [
     ],
     "placeholder": "frame",
     "model": "disston-saw.glb",
-    "real": 20,
-    "inches": 20,
+    "real": 19,
+    "inches": 19,
     "exp": 0.45,
     "x": 0.35,
     "back": 1,
-    "lift": 0.97
+    "lift": 1.05
   },
   {
     "n": "Ford Model T Front Hubcap",

@@ -75,11 +75,11 @@ const A=window.CATALOGUE;
 
 /* ---------- main scene ---------- */
 const scene=new T.Scene();scene.background=new T.Color(0x070605);scene.fog=new T.FogExp2(0x070605,.045);scene.environment=ENV;
-const cam=new T.PerspectiveCamera(38,1,.1,100);cam.position.set(0,1.6,innerWidth<innerHeight?10:6.8);
-const ctl=new T.OrbitControls(cam,R.domElement);ctl.target.set(0,.6,0);ctl.enableDamping=true;ctl.dampingFactor=.07;ctl.minDistance=1.6;ctl.maxDistance=12;ctl.maxPolarAngle=PI*.53;
+const cam=new T.PerspectiveCamera(38,1,.1,100);cam.position.set(0,1.85,innerWidth<innerHeight?11:8.0);
+const ctl=new T.OrbitControls(cam,R.domElement);ctl.target.set(0,.85,0);ctl.enableDamping=true;ctl.dampingFactor=.07;ctl.minDistance=1.6;ctl.maxDistance=12;ctl.maxPolarAngle=PI*.53;
 const lo=new T.Vector3(-3,0,-2),hi=new T.Vector3(3,2.2,2);ctl.addEventListener('change',()=>ctl.target.clamp(lo,hi));
 
-const W=5,D=2.6,H=2.1;
+const W=5,D=2.6,H=2.6;
 const wc=document.createElement('canvas');wc.width=wc.height=512;const wx=wc.getContext('2d');wx.fillStyle='#35210f';wx.fillRect(0,0,512,512);
 for(let i=0;i<260;i++){wx.strokeStyle=`rgba(${Math.random()<.5?'10,5,0':'120,80,40'},${.05+Math.random()*.12})`;wx.lineWidth=1+Math.random()*3;wx.beginPath();const y=Math.random()*512,ph=Math.random()*6,am=2+Math.random()*6;for(let x=0;x<=512;x+=16)wx.lineTo(x,y+Math.sin(x*.02+ph)*am);wx.stroke()}
 const wt=new T.CanvasTexture(wc);wt.encoding=T.sRGBEncoding;wt.wrapS=wt.wrapT=T.RepeatWrapping;
