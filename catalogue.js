@@ -680,7 +680,7 @@ window.CATALOGUE = [
     ],
     "placeholder": "frame",
     "model": "golf-plate.glb",
-    "inches": 3.4,
+    "inches": 2.62,
     "exp": 0.45,
     "x": 2.2,
     "ry": 0.1,
