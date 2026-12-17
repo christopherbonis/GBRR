@@ -80,7 +80,7 @@ window.CATALOGUE = [
     "model": "plate.glb",
     "inches": 7,
     "exp": 0.4,
-    "x": -1.9,
+    "x": -2.35,
     "lift": 0.72,
     "ry": 0.18,
     "tilt": -0.12,
@@ -156,7 +156,7 @@ window.CATALOGUE = [
     "modelHi": "ox-shoe-hi.glb",
     "inches": 4.5,
     "exp": 0.42,
-    "x": -1.0,
+    "x": -1.3,
     "ry": 0,
     "back": 1
   },
@@ -221,10 +221,10 @@ window.CATALOGUE = [
     "real": 18,
     "inches": 18,
     "exp": 0.45,
-    "x": 0.35,
+    "x": 0.0,
     "back": 1,
     "lift": 1.05,
-    "pdy": 0.45
+    "pdy": 0.36
   },
   {
     "n": "Ford Model T Front Hubcap",
@@ -283,7 +283,7 @@ window.CATALOGUE = [
     "modelHi": "model-t-hubcap-hi.glb",
     "native": 1,
     "exp": 0.45,
-    "x": 0.4,
+    "x": 0.6,
     "ry": 0,
     "back": 1
   },
@@ -342,7 +342,7 @@ window.CATALOGUE = [
     "modelHi": "bank-hi.glb",
     "inches": 3.5,
     "exp": 0.3,
-    "x": 1.1,
+    "x": 1.55,
     "ry": 0,
     "back": 1
   },
@@ -418,8 +418,8 @@ window.CATALOGUE = [
     "model": "transformer-plate.glb",
     "inches": 3,
     "exp": 0.45,
-    "x": 2.05,
-    "lift": 0.58,
+    "x": 2.5,
+    "lift": 0.85,
     "ry": 0.12,
     "tilt": -0.1,
     "back": 1
@@ -488,7 +488,7 @@ window.CATALOGUE = [
     "model": "buckle.glb",
     "inches": 1.75,
     "exp": 0.22,
-    "x": -1.7,
+    "x": -2.3,
     "ry": 0.2,
     "tilt": 1.0,
     "z": 0.4
@@ -543,7 +543,7 @@ window.CATALOGUE = [
     "model": "lid.glb",
     "inches": 2.25,
     "exp": 0.45,
-    "x": -0.75,
+    "x": -1.1,
     "ry": 0.1,
     "tilt": -0.9,
     "z": 0.4
@@ -608,7 +608,7 @@ window.CATALOGUE = [
     "inches": 2.0,
     "exp": 0.38,
     "placeholder": "bell",
-    "x": 0.2,
+    "x": 0.3,
     "ry": 0,
     "z": 0.4
   },
@@ -673,7 +673,7 @@ window.CATALOGUE = [
     "real": 2.5,
     "inches": 2.62,
     "exp": 0.45,
-    "x": 1.25,
+    "x": 1.65,
     "ry": 0.1,
     "tilt": -0.9,
     "z": 0.4
@@ -750,7 +750,7 @@ window.CATALOGUE = [
     "real": 1.07,
     "inches": 1.13,
     "exp": 0.45,
-    "x": -1.2,
+    "x": -1.6,
     "ry": 0.1,
     "tilt": -0.9,
     "z": 0.75
@@ -821,7 +821,7 @@ window.CATALOGUE = [
     "real": 0.75,
     "inches": 0.77,
     "exp": 0.45,
-    "x": 0.7,
+    "x": 0.9,
     "ry": 0.1,
     "tilt": -0.9,
     "z": 0.75

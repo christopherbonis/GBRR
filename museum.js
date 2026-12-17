@@ -75,11 +75,11 @@ const A=window.CATALOGUE;
 
 /* ---------- main scene ---------- */
 const scene=new T.Scene();scene.background=new T.Color(0x070605);scene.fog=new T.FogExp2(0x070605,.045);scene.environment=ENV;
-const cam=new T.PerspectiveCamera(38,1,.1,100);cam.position.set(0,1.85,innerWidth<innerHeight?11:8.0);
-const ctl=new T.OrbitControls(cam,R.domElement);ctl.target.set(0,.85,0);ctl.enableDamping=true;ctl.dampingFactor=.07;ctl.minDistance=1.6;ctl.maxDistance=12;ctl.maxPolarAngle=PI*.53;
+const cam=new T.PerspectiveCamera(38,1,.1,100);cam.position.set(0,1.9,innerWidth<innerHeight?13:8.5);
+const ctl=new T.OrbitControls(cam,R.domElement);ctl.target.set(0,.95,0);ctl.enableDamping=true;ctl.dampingFactor=.07;ctl.minDistance=1.6;ctl.maxDistance=12;ctl.maxPolarAngle=PI*.53;
 const lo=new T.Vector3(-3,0,-2),hi=new T.Vector3(3,2.2,2);ctl.addEventListener('change',()=>ctl.target.clamp(lo,hi));
 
-const W=5,D=2.6,H=2.6;
+const W=6.2,D=2.6,H=2.6;
 const wc=document.createElement('canvas');wc.width=wc.height=512;const wx=wc.getContext('2d');wx.fillStyle='#35210f';wx.fillRect(0,0,512,512);
 for(let i=0;i<260;i++){wx.strokeStyle=`rgba(${Math.random()<.5?'10,5,0':'120,80,40'},${.05+Math.random()*.12})`;wx.lineWidth=1+Math.random()*3;wx.beginPath();const y=Math.random()*512,ph=Math.random()*6,am=2+Math.random()*6;for(let x=0;x<=512;x+=16)wx.lineTo(x,y+Math.sin(x*.02+ph)*am);wx.stroke()}
 const wt=new T.CanvasTexture(wc);wt.encoding=T.sRGBEncoding;wt.wrapS=wt.wrapT=T.RepeatWrapping;
@@ -100,12 +100,12 @@ pane(W,H,0,H/2,D/2);pane(D,H,-W/2,H/2,0,PI/2);pane(D,H,W/2,H/2,0,PI/2);pane(W,D,
 const room=new T.Mesh(new T.CircleGeometry(16,64),new T.MeshStandardMaterial({color:0x0b0908,roughness:.5,metalness:.1}));room.rotation.x=-PI/2;room.position.y=-.9;room.receiveShadow=true;scene.add(room);
 
 scene.add(new T.HemisphereLight(0xffe6c0,0x1a120a,.4));
-[-1.7,0,1.7].forEach(x=>{const s=new T.SpotLight(0xffd8a0,1.5,0,.55,.7);s.position.set(x,4.2,1.4);s.target.position.set(x,0,-.1);s.castShadow=true;s.shadow.mapSize.set(1024,1024);s.shadow.bias=-.0004;scene.add(s,s.target)});
+[-2.3,0,2.3].forEach(x=>{const s=new T.SpotLight(0xffd8a0,1.5,0,.55,.7);s.position.set(x,4.2,1.4);s.target.position.set(x,0,-.1);s.castShadow=true;s.shadow.mapSize.set(1024,1024);s.shadow.bias=-.0004;scene.add(s,s.target)});
 
 /* concealed LED strips, wall wash and soft fill, like a real vitrine */
 const led=new T.MeshBasicMaterial({color:new T.Color(0xffe2b0).multiplyScalar(2.2)});
 [1,-1].forEach(sz=>{const o=new T.Mesh(new T.BoxGeometry(W-.3,.012,.035),led);o.position.set(0,H-.07,sz*(D/2-.1));scene.add(o)});
-[-1.25,1.25].forEach(x=>{const s=new T.SpotLight(0xffd6a0,1,0,.95,.9);s.position.set(x,H-.1,D/2-.12);s.target.position.set(x,.9,-D/2);scene.add(s,s.target)});
+[-1.6,1.6].forEach(x=>{const s=new T.SpotLight(0xffd6a0,1,0,.95,.9);s.position.set(x,H-.1,D/2-.12);s.target.position.set(x,.9,-D/2);scene.add(s,s.target)});
 const fill=new T.PointLight(0xffd9aa,.6,5);fill.position.set(0,H-.2,.3);scene.add(fill);
 
 /* ---------- place artifacts, plinths, plaques ---------- */
@@ -116,7 +116,7 @@ function plaque(a){const c=document.createElement('canvas');c.width=704;c.height
  x.fillStyle='#1d1812';x.fillRect(0,0,352,128);x.strokeStyle='#b8964e';x.lineWidth=3;x.strokeRect(7,7,338,114);x.fillStyle='#f3ead4';x.textAlign='center';
  x.font='700 34px Georgia';x.fillText(String(a.no).padStart(2,'0'),176,48);let fs=30;do{x.font=`italic 600 ${fs--}px Georgia`}while(x.measureText(a.n).width>310&&fs>10);x.fillText(a.n,176,94);
  const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=8;
- const m=new T.Mesh(new T.PlaneGeometry(.44,.16),new T.MeshStandardMaterial({map:t,color:0xb4b4b4,roughness:1,metalness:0,envMapIntensity:.25}));if(a.lift!==undefined){m.rotation.x=-.05;m.position.set(a.x+(a.pdx||0),a.lv-.12+(a.pdy||0),a.z+.06)}else{m.rotation.x=-1.2;m.position.set(a.x,a.lv+.035,a.pz)}m.receiveShadow=true;scene.add(m)}
+ const m=new T.Mesh(new T.PlaneGeometry(.44,.16),new T.MeshStandardMaterial({map:t,color:(a.back&&a.lift===undefined?0x8a8a8a:0xb4b4b4),roughness:1,metalness:0,envMapIntensity:.25}));if(a.lift!==undefined){m.rotation.x=-.05;m.position.set(a.x+(a.pdx||0),a.lv-.12+(a.pdy||0),a.z+.06)}else{m.rotation.x=-1.2;m.position.set(a.x,a.lv+.035,a.pz)}m.receiveShadow=true;scene.add(m)}
 const loader=T.GLTFLoader?new T.GLTFLoader():null;let pend=0;
 A.forEach((a,i)=>{a.no=i+1;
  if(a.back){a.lv=a.lift??.45;a.z=a.lift!==undefined?-1.07:-.75;a.pz=-.38}else{a.lv=0;a.z=a.z??.5;a.pz=a.z+.33;a.ry=a.ry??0}
