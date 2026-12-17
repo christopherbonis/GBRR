@@ -163,11 +163,11 @@ window.CATALOGUE = [
   {
     "n": "Disston & Sons Handsaw Blade",
     "sub": "A Surviving Blade from a Famous Philadelphia Sawmaker",
-    "per": "Late 19th century, c. 1878–1888",
+    "per": "Late 19th century, c. 1871–1875",
     "mat": "Steel",
     "f": "Wellesley, Massachusetts · Found October 27, 2026",
     "d": [
-      "This heavily worn blade belonged to a handsaw made by H. Disston & Sons, one of America's leading sawmakers. Its medallion, with a star on either side of the keystone, and its brass screws match Disston hardware of roughly 1878 to 1888, when the Philadelphia firm was expanding under the Disston family. The blade was filed with about five points per inch in a coarse rip pattern, designed for cutting along the grain of wood. Its rounded tip suggests it was altered or repaired during its working life.",
+      "This heavily worn blade belonged to a handsaw made by H. Disston & Sons, one of America's leading sawmakers. Its medallion and brass screws identify it as a product of approximately 1871 to 1875, when the Philadelphia firm was expanding under the Disston family. The blade was filed with about five points per inch in a coarse rip pattern, designed for cutting along the grain of wood. Its rounded tip suggests it was altered or repaired during its working life.",
       "Found in the woods of Wellesley, near the former Boulder Brook Farm, this blade may have spent its final working years doing demanding jobs around the area's agricultural properties. The handle is gone and the steel has surrendered to decades in the soil, leaving behind a reminder of the tools that helped build and maintain an earlier rural landscape."
     ],
     "video": "https://youtube.com/shorts/W1z50gZKJa8",
@@ -193,7 +193,7 @@ window.CATALOGUE = [
       },
       {
         "src": "disston-saw-ref-3.webp",
-        "cap": "Disston medallions of 1878–88, with a star on either side of the keystone",
+        "cap": "Later Disston medallions, from 1878 to 1888, shown for comparison",
         "credit": "Disstonian Institute"
       },
       {
@@ -214,12 +214,6 @@ window.CATALOGUE = [
         "tag": "Medallion",
         "cap": "A close view of the medallion side, showing the H. Disston & Sons medallion and the heads of the screws",
         "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "disston-saw-cleaned-back.webp",
-        "tag": "Back",
-        "cap": "The reverse face, showing the screw heads along the handle end",
-        "credit": "Greater Boston Relic Recovery"
       }
     ],
     "placeholder": "frame",
@@ -229,7 +223,8 @@ window.CATALOGUE = [
     "exp": 0.45,
     "x": 0.35,
     "back": 1,
-    "lift": 1.05
+    "lift": 1.05,
+    "pdy": 0.45
   },
   {
     "n": "Ford Model T Front Hubcap",
