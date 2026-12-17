@@ -81,7 +81,7 @@ window.CATALOGUE = [
     "inches": 7,
     "exp": 0.4,
     "x": -1.9,
-    "lift": 0.8,
+    "lift": 0.72,
     "ry": 0.18,
     "tilt": -0.12,
     "back": 1
@@ -161,6 +161,198 @@ window.CATALOGUE = [
     "back": 1
   },
   {
+    "n": "Disston & Sons Handsaw Blade",
+    "sub": "A Surviving Blade from a Famous Philadelphia Sawmaker",
+    "per": "Late 19th century, c. 1878–1888",
+    "mat": "Steel",
+    "f": "Wellesley, Massachusetts · Found October 27, 2026",
+    "d": [
+      "This heavily worn blade belonged to a handsaw made by H. Disston & Sons, one of America's leading sawmakers. Its medallion, with a star on either side of the keystone, and its brass screws match Disston hardware of roughly 1878 to 1888, when the Philadelphia firm was expanding under the Disston family. The blade was filed with about five points per inch in a coarse rip pattern, designed for cutting along the grain of wood. Its rounded tip suggests it was altered or repaired during its working life.",
+      "Found in the woods of Wellesley, near the former Boulder Brook Farm, this blade may have spent its final working years doing demanding jobs around the area's agricultural properties. The handle is gone and the steel has surrendered to decades in the soil, leaving behind a reminder of the tools that helped build and maintain an earlier rural landscape."
+    ],
+    "video": "https://youtube.com/shorts/W1z50gZKJa8",
+    "photos": [
+      {
+        "src": "disston-saw-found.jpg",
+        "tag": "As found",
+        "full": 1,
+        "cap": "The blade fresh from the ground, before cleaning",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "disston-saw-medallion.jpg",
+        "tag": "Medallion",
+        "full": 1,
+        "cap": "The brass H. Disston & Sons medallion, with its keystone and scales, and the neighboring screws",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
+    "gal": [
+      {
+        "src": "disston-saw-ref-1.webp",
+        "cap": "An aerial view of the Disston saw works in Philadelphia",
+        "credit": "Tacony Historical Society"
+      },
+      {
+        "src": "disston-saw-ref-2.webp",
+        "cap": "Henry Disston (1819–1878), founder of the company",
+        "credit": "Disstonian Institute"
+      },
+      {
+        "src": "disston-saw-ref-3.webp",
+        "cap": "Disston medallions of 1878–88, with a star on either side of the keystone",
+        "credit": "Disstonian Institute"
+      },
+      {
+        "src": "disston-saw-ref-4.webp",
+        "cap": "A complete Disston No. 7 handsaw from the early 1870s, with its wooden handle and brass hardware",
+        "credit": "Disstonian Institute"
+      }
+    ],
+    "flat": [
+      {
+        "src": "disston-saw-cleaned-front.webp",
+        "tag": "Front",
+        "cap": "The medallion side, with its brass medallion and three screws near the handle end",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "disston-saw-cleaned-back.webp",
+        "tag": "Back",
+        "cap": "The reverse face, showing the screw heads along the handle end",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
+    "placeholder": "frame",
+    "model": "disston-saw.glb",
+    "real": 20,
+    "inches": 20,
+    "exp": 0.45,
+    "x": 0.35,
+    "back": 1,
+    "lift": 0.97
+  },
+  {
+    "n": "Ford Model T Front Hubcap",
+    "sub": "A Small Piece of the Automobile Age",
+    "per": "Early 20th century, c. 1912–1916",
+    "mat": "Brass, probably",
+    "f": "Weston, Massachusetts · Found June 3, 2025",
+    "d": [
+      "Bearing the familiar Ford script and the words \"Made in U.S.A.,\" this hubcap is characteristic of the early Model T era, in a style introduced around 1912. Screwed onto the wheel hub, it kept dirt out and grease in, and when discovered it still held its old grease, a remarkable trace of its original purpose. Cleaning has since revealed the stamped lettering and worn surface beneath.",
+      "Found in a small Weston park, the hubcap recalls a period when the automobile was beginning to reshape American life. Introduced in 1908, the Model T brought motoring within reach of a growing public. Weston recorded its first automobile in 1900, and in the decades that followed the car helped transform the town from a rural, estate community into the suburb we recognize today."
+    ],
+    "video": "https://youtube.com/shorts/7ABuh7Qv67s",
+    "photos": [
+      {
+        "src": "hubcap-found.jpg",
+        "tag": "As found",
+        "full": 1,
+        "cap": "The hubcap fresh from the ground, with the Ford script still under the dirt",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "hubcap-cleaned.webp",
+        "tag": "Cleaned",
+        "cap": "The cap after cleaning, showing the stamped Ford script and “Made in U.S.A.”",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
+    "gal": [
+      {
+        "src": "hubcap-ref-1.jpg",
+        "cap": "A Model T wheel hub fitted with a polished Ford hub cap",
+        "credit": "Model T Ford Fix"
+      },
+      {
+        "src": "hubcap-ref-2.jpg",
+        "cap": "Four polished Model T hub caps bearing the Ford script",
+        "credit": "Iron Trap Garage"
+      },
+      {
+        "src": "hubcap-ref-3.jpg",
+        "cap": "Illustrated parts plate of Model T wheels and hardware, including a Ford hub cap",
+        "credit": "Model T Ford Fix"
+      },
+      {
+        "src": "hubcap-ref-4.jpg",
+        "cap": "A Model T touring car with a brass radiator",
+        "credit": "Classic Auto Mall"
+      },
+      {
+        "src": "hubcap-ref-5.jpg",
+        "cap": "A period Ford brochure showing the Touring, Fordor Sedan, Runabout and Coupe",
+        "credit": "MotorCities"
+      }
+    ],
+    "model": "model-t-hubcap.glb",
+    "modelHi": "model-t-hubcap-hi.glb",
+    "native": 1,
+    "exp": 0.45,
+    "x": 0.4,
+    "ry": 0,
+    "back": 1
+  },
+  {
+    "n": "Traveling Teller Coin Bank",
+    "sub": "A Savings Habit Kept Under a Local Bank's Name",
+    "per": "Early 20th century, c. 1920s–1930s",
+    "mat": "Plated metal, alloy unconfirmed",
+    "mfr": "Earl Service for Banks · Melrose, Massachusetts",
+    "f": "Wellesley, Massachusetts · Found January 23, 2026",
+    "gal": [
+      {
+        "src": "bank-ref-1.jpg",
+        "cap": "342 Washington Street, built in 1928 for the Wellesley Trust Company and designed by Benjamin Proctor Jr., shown here in 1974 with its Norfolk County Trust Company signage",
+        "credit": "Wellesley Historical Society Photograph Collection, photograph by B. Bucknam"
+      },
+      {
+        "src": "bank-ref-2.webp",
+        "cap": "The Townsman, November 9, 1928: \"Trust Company's New Quarters Ready Dec. First,\" with the new building's vault reinforcement under construction",
+        "credit": "The Townsman, Wellesley, Mass., November 9, 1928"
+      }
+    ],
+    "d": [
+      "Bearing the name of the Wellesley Trust Company, this registering coin bank was manufactured by Earl Service for Banks of Melrose, Massachusetts. Separate compartments for different coin denominations and graduated markings let the owner calculate the accumulated value. Patented by Donald F. Earl in 1929, it reflects an era when banks encouraged personal saving through practical, institution-branded devices.",
+      "Found near a pond in Wellesley, this small object recalls the history of local banking. Established in 1923, the Wellesley Trust Company operated from the DeFazio Block before moving into its purpose-built building at Washington Street and Abbott Road in 1928. It served the community for four decades before consolidating with Norfolk County Trust Company in 1963, and this bank preserves a tangible connection to that once-independent institution."
+    ],
+    "photos": [
+      {
+        "src": "bank-found.jpg",
+        "tag": "As found",
+        "full": 1,
+        "cap": "The bank's lid plate as found, still crusted with frost and soil",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "bank-cleaned-side.webp",
+        "tag": "Cleaned · side",
+        "cap": "The cleaned bank from the side, showing the coin slots and graduated scales for quarters, dimes, nickels and halves",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "bank-cleaned-top.webp",
+        "tag": "Cleaned · top",
+        "cap": "The cleaned lid plate, reading Wellesley Trust Company, Wellesley Hills, Mass.",
+        "credit": "Greater Boston Relic Recovery"
+      },
+      {
+        "src": "bank-cleaned-open.webp",
+        "tag": "Cleaned · opened",
+        "cap": "The bank opened, with its base lifted off to show the coin tubes inside",
+        "credit": "Greater Boston Relic Recovery"
+      }
+    ],
+    "video": "https://www.youtube.com/shorts/R7ED36yA2T0",
+    "model": "bank.glb",
+    "modelHi": "bank-hi.glb",
+    "inches": 3.5,
+    "exp": 0.3,
+    "x": 1.1,
+    "ry": 0,
+    "back": 1
+  },
+  {
     "n": "General Electric Novalux Series Transformer Plate",
     "sub": "A Fragment of the Early Electric Streetlight Era",
     "per": "Early 20th century, c. 1920–1935",
@@ -232,130 +424,10 @@ window.CATALOGUE = [
     "model": "transformer-plate.glb",
     "inches": 3,
     "exp": 0.45,
-    "x": -0.15,
-    "lift": 1.0,
+    "x": 2.05,
+    "lift": 0.58,
     "ry": 0.12,
     "tilt": -0.1,
-    "back": 1
-  },
-  {
-    "n": "Ford Model T Front Hubcap",
-    "sub": "A Small Piece of the Automobile Age",
-    "per": "Early 20th century, c. 1912–1916",
-    "mat": "Brass, probably",
-    "f": "Weston, Massachusetts · Found June 3, 2025",
-    "d": [
-      "Bearing the familiar Ford script and the words \"Made in U.S.A.,\" this hubcap is characteristic of the early Model T era, in a style introduced around 1912. Screwed onto the wheel hub, it kept dirt out and grease in, and when discovered it still held its old grease, a remarkable trace of its original purpose. Cleaning has since revealed the stamped lettering and worn surface beneath.",
-      "Found in a small Weston park, the hubcap recalls a period when the automobile was beginning to reshape American life. Introduced in 1908, the Model T brought motoring within reach of a growing public. Weston recorded its first automobile in 1900, and in the decades that followed the car helped transform the town from a rural, estate community into the suburb we recognize today."
-    ],
-    "video": "https://youtube.com/shorts/7ABuh7Qv67s",
-    "photos": [
-      {
-        "src": "hubcap-found.jpg",
-        "tag": "As found",
-        "full": 1,
-        "cap": "The hubcap fresh from the ground, with the Ford script still under the dirt",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "hubcap-cleaned.webp",
-        "tag": "Cleaned",
-        "cap": "The cap after cleaning, showing the stamped Ford script and “Made in U.S.A.”",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "gal": [
-      {
-        "src": "hubcap-ref-1.jpg",
-        "cap": "A Model T wheel hub fitted with a polished Ford hub cap",
-        "credit": "Model T Ford Fix"
-      },
-      {
-        "src": "hubcap-ref-2.jpg",
-        "cap": "Four polished Model T hub caps bearing the Ford script",
-        "credit": "Iron Trap Garage"
-      },
-      {
-        "src": "hubcap-ref-3.jpg",
-        "cap": "Illustrated parts plate of Model T wheels and hardware, including a Ford hub cap",
-        "credit": "Model T Ford Fix"
-      },
-      {
-        "src": "hubcap-ref-4.jpg",
-        "cap": "A Model T touring car with a brass radiator",
-        "credit": "Classic Auto Mall"
-      },
-      {
-        "src": "hubcap-ref-5.jpg",
-        "cap": "A period Ford brochure showing the Touring, Fordor Sedan, Runabout and Coupe",
-        "credit": "MotorCities"
-      }
-    ],
-    "model": "model-t-hubcap.glb",
-    "modelHi": "model-t-hubcap-hi.glb",
-    "native": 1,
-    "exp": 0.45,
-    "x": 0.6,
-    "ry": 0,
-    "back": 1
-  },
-  {
-    "n": "Traveling Teller Coin Bank",
-    "sub": "A Savings Habit Kept Under a Local Bank's Name",
-    "per": "Early 20th century, c. 1920s–1930s",
-    "mat": "Plated metal, alloy unconfirmed",
-    "mfr": "Earl Service for Banks · Melrose, Massachusetts",
-    "f": "Wellesley, Massachusetts · Found January 23, 2026",
-    "gal": [
-      {
-        "src": "bank-ref-1.jpg",
-        "cap": "342 Washington Street, built in 1928 for the Wellesley Trust Company and designed by Benjamin Proctor Jr., shown here in 1974 with its Norfolk County Trust Company signage",
-        "credit": "Wellesley Historical Society Photograph Collection, photograph by B. Bucknam"
-      },
-      {
-        "src": "bank-ref-2.webp",
-        "cap": "The Townsman, November 9, 1928: \"Trust Company's New Quarters Ready Dec. First,\" with the new building's vault reinforcement under construction",
-        "credit": "The Townsman, Wellesley, Mass., November 9, 1928"
-      }
-    ],
-    "d": [
-      "Bearing the name of the Wellesley Trust Company, this registering coin bank was manufactured by Earl Service for Banks of Melrose, Massachusetts. Separate compartments for different coin denominations and graduated markings let the owner calculate the accumulated value. Patented by Donald F. Earl in 1929, it reflects an era when banks encouraged personal saving through practical, institution-branded devices.",
-      "Found near a pond in Wellesley, this small object recalls the history of local banking. Established in 1923, the Wellesley Trust Company operated from the DeFazio Block before moving into its purpose-built building at Washington Street and Abbott Road in 1928. It served the community for four decades before consolidating with Norfolk County Trust Company in 1963, and this bank preserves a tangible connection to that once-independent institution."
-    ],
-    "photos": [
-      {
-        "src": "bank-found.jpg",
-        "tag": "As found",
-        "full": 1,
-        "cap": "The bank's lid plate as found, still crusted with frost and soil",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "bank-cleaned-side.webp",
-        "tag": "Cleaned · side",
-        "cap": "The cleaned bank from the side, showing the coin slots and graduated scales for quarters, dimes, nickels and halves",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "bank-cleaned-top.webp",
-        "tag": "Cleaned · top",
-        "cap": "The cleaned lid plate, reading Wellesley Trust Company, Wellesley Hills, Mass.",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "bank-cleaned-open.webp",
-        "tag": "Cleaned · opened",
-        "cap": "The bank opened, with its base lifted off to show the coin tubes inside",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "video": "https://www.youtube.com/shorts/R7ED36yA2T0",
-    "model": "bank.glb",
-    "modelHi": "bank-hi.glb",
-    "inches": 3.5,
-    "exp": 0.3,
-    "x": 1.65,
-    "ry": 0,
     "back": 1
   },
   {
