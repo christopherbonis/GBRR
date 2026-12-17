@@ -135,7 +135,7 @@ iCtl.enabled=false;iCtl.enableRotate=false;iCtl.enableDamping=true;iCtl.dampingF
 iS.add(new T.HemisphereLight(0xffe6c0,0x5a4a3a,.6));
 const key=new T.DirectionalLight(0xffd8a0,1.5);key.position.set(1.5,2,1);const fil=new T.DirectionalLight(0xffe2bc,.9);fil.position.set(-2,-1,1);iC.add(key,fil);iS.add(iC); /* lights ride on the camera, so whichever side you turn toward you stays evenly lit */
 const rim=new T.DirectionalLight(0xcdb690,.8);rim.position.set(-3,1.5,-2.5);iS.add(rim);
-let cur=null,mode='main',busy=false;
+let cur=null,mode='main',busy=false;let curA=null,scM=0;
 const fd=$('fade'),pn=$('panel'),ui=[$('title'),$('hint')];
 const swap=fn=>{busy=true;fd.style.opacity=1;setTimeout(()=>{try{fn()}catch(err){console.error(err)}fd.style.opacity=0;setTimeout(()=>busy=false,320)},330)};
 /* close-up only: swap the light model for the full-detail scan once it has downloaded */
@@ -148,16 +148,45 @@ function loadHi(a,g){const tag=$('detail');
 function openA(a){if(busy)return;swap(()=>{
  if(cur)iS.remove(cur);const g=a.g.clone(true);g.position.set(0,0,0);g.rotation.set(0,0,0);g.updateMatrixWorld(true);
  const b=new T.Box3().setFromObject(g),c=b.getCenter(new T.Vector3()),s=b.getSize(new T.Vector3()).length();
- g.position.sub(c);cur=a.flat?grp():grp(g);cur.scale.setScalar(1.6/s);iS.add(cur);if(a.modelHi&&loader&&!a.flat)loadHi(a,g);
+ g.position.sub(c);cur=a.flat?grp():grp(g);cur.scale.setScalar(1.6/s);iS.add(cur);curA=a;a.upi=1.6/(5*s);document.body.classList.add('insp');syncScale();if(a.modelHi&&loader&&!a.flat)loadHi(a,g);
  const fl=$('flat');fl.textContent='';fl.classList.toggle('on',!!a.flat);setFull(false);pn.classList.toggle('flat',!!a.flat);$('rst').style.display=a.flat?'none':'';
- (a.flat||[]).forEach((g,_k,L)=>{const f=document.createElement('figure');const i=new Image();i.src=g.src;i.alt=g.cap;i.title=g.cap;i.onclick=()=>lbOpen(g,L);f.appendChild(i);if(g.tag){const t=document.createElement('figcaption');t.textContent=g.tag;f.appendChild(t)}fl.appendChild(f)});
+ (a.flat||[]).forEach((g,_k,L)=>{const f=document.createElement('figure');const i=new Image();i.onload=()=>{alphaBox(i);flatScale()};i.src=g.src;i.alt=g.cap;i.title=g.cap;i.onclick=()=>lbOpen(g,L);f.appendChild(i);if(g.tag){const t=document.createElement('figcaption');t.textContent=g.tag;f.appendChild(t)}fl.appendChild(f)});
  iC.position.set(0,1.25,2.3);iCtl.target.set(0,0,0);iCtl.update();
  $('pNo').textContent='Cat. No. '+String(a.no).padStart(3,'0');$('pName').textContent=a.n;$('pPer').textContent=a.per||'—';$('pMat').textContent=a.mat||'—';$('pFound').textContent=a.f||'—';$('pCond').textContent=a.cond||'';$('pMfr').textContent=a.mfr||'';$('pMfrT').style.display=$('pMfr').style.display=a.mfr?'':'none';$('pCondT').style.display=$('pCond').style.display=a.cond?'':'none';$('pSub').textContent=a.sub||'';const pd=$('pDesc');pd.textContent='';(Array.isArray(a.d)?a.d:(a.d||'').split('\n')).forEach(t=>{const e=document.createElement('span');e.textContent=t;pd.appendChild(e)});
  const gl=$('pGal');gl.textContent='';(a.gal||[]).forEach((g,_k,L)=>{const i=new Image();i.src=g.src;i.alt=g.cap;i.title=g.cap;i.onclick=()=>lbOpen(g,L);gl.appendChild(i)});$('pGalT').style.display=a.gal?'block':'none';pn.scrollTop=0;
  const ph=$('pPhotos');ph.textContent='';(a.photos||[]).forEach((g,_k,L)=>{const f=document.createElement('figure');f.className='ph'+(g.full?' full':'');const i=new Image();i.src=g.src;i.alt=g.cap;i.title=g.cap;i.onclick=()=>lbOpen(g,L);f.appendChild(i);if(g.tag){const t=document.createElement('figcaption');t.textContent=g.tag;f.appendChild(t)}ph.appendChild(f)});ph.style.display=a.photos?'grid':'none';
  const v=$('pVid');if(a.video){v.href=a.video;v.style.display='block'}else v.style.display='none';
  pn.classList.add('on');ui.forEach(e=>e.style.opacity=0);ctl.enabled=false;iCtl.enabled=true;mode='inspect';tip.style.opacity=0})}
-function closeA(){if(busy||mode!=='inspect')return;swap(()=>{$('flat').classList.remove('on');setFull(false);pn.classList.remove('on');ui.forEach(e=>e.style.opacity=1);iCtl.enabled=false;ctl.enabled=true;mode='main'})}
+
+/* ---------- scale reference (ruler / coin) ---------- */
+const NICE=[.125,.25,.5,1,2,3,4,5,6,8,10,12],QTR=.955,SCL=['Scale: off','Scale: ruler','Scale: coin'];
+const pickL=(ppi,maxPx)=>{let L=NICE[0];NICE.forEach(n=>{if(n*ppi<=maxPx)L=n});return L};
+const fmtIn=v=>String(+v.toFixed(3)).replace(/^0\./,'.');
+function fillRuler(e,L,ppi){e.textContent='';e.style.width=L*ppi+'px';const m=L<=2?.125:.25,M=L<=2?.5:1;
+ for(let v=0;v<=L+1e-6;v+=m){const t=document.createElement('i');const mj=Math.abs(v/M-Math.round(v/M))<1e-6;t.className=mj?'mj':'mn';t.style.left=v*ppi+'px';e.appendChild(t);
+  if(mj){const l=document.createElement('b');l.style.left=v*ppi+'px';l.textContent=fmtIn(v)+(Math.abs(v-L)<1e-6?' in':'');e.appendChild(l)}}}
+function mkCoin(ppi){const w=document.createElement('div');w.className='coinw';const c=document.createElement('div');c.className='coin';c.style.width=c.style.height=QTR*ppi+'px';c.innerHTML='<span>25¢</span>';const l=document.createElement('div');l.className='coinl';l.textContent='US quarter · .955 in';w.append(c,l);return w}
+function alphaBox(img){try{const k=Math.min(1,400/Math.max(img.naturalWidth,img.naturalHeight)),w=Math.max(1,Math.round(img.naturalWidth*k)),h=Math.max(1,Math.round(img.naturalHeight*k));
+ const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.drawImage(img,0,0,w,h);const d=x.getImageData(0,0,w,h).data;let x0=w,x1=-1,y0=h,y1=-1;
+ for(let j=0;j<h;j++)for(let i=0;i<w;i++)if(d[(j*w+i)*4+3]>60){if(i<x0)x0=i;if(i>x1)x1=i;if(j<y0)y0=j;if(j>y1)y1=j}
+ if(x1>=0)img._bb={w:(x1-x0+1)/k,h:(y1-y0+1)/k}}catch(e){}}
+function flatScale(){const fl=$('flat');fl.querySelectorAll('.fsc').forEach(n=>n.remove());if(!scM||!curA||!curA.flat)return;const size=curA.real||curA.inches;if(!size)return;
+ fl.querySelectorAll('figure').forEach(f=>{const i=f.querySelector('img');if(!i||!i.naturalWidth)return;const r=i.getBoundingClientRect();if(!r.width)return;
+  const bb=i._bb||{w:i.naturalWidth,h:i.naturalHeight},ppi=Math.max(bb.w,bb.h)*(r.width/i.naturalWidth)/size;if(!isFinite(ppi)||ppi<=0)return;
+  const box=document.createElement('div');box.className='fsc';
+  if(scM===1){const L=pickL(ppi,r.width),e=document.createElement('div');e.className='ruler';fillRuler(e,L,ppi);box.appendChild(e)}else box.appendChild(mkCoin(ppi));
+  i.after(box)})}
+let l3=0,p3=0;const r3=document.createElement('div');r3.className='ruler';
+function upd3(){const w=$('sc3');if(!scM||!curA||curA.flat||!curA.upi||document.body.classList.contains('sheetfull')){if(w.style.display!=='none')w.style.display='none';return}
+ const d=iC.position.distanceTo(iCtl.target),ppi=(innerHeight/2)/(Math.tan(iC.fov*Math.PI/360)*d)*curA.upi;if(!isFinite(ppi)||ppi<=0)return;
+ w.style.display='block';const area=innerWidth>800?innerWidth-Math.min(Math.max(380,innerWidth/3),640)-60:innerWidth-60;
+ if(scM===1){const L=pickL(ppi,Math.min(340,area*.7));if(w.dataset.m!=='1'){w.textContent='';w.appendChild(r3);w.dataset.m='1';l3=0}
+  if(L!==l3||Math.abs(ppi-p3)>.25){fillRuler(r3,L,ppi);l3=L;p3=ppi}}
+ else{if(w.dataset.m!=='2'){w.textContent='';w.dataset.m='2'}const c=w.firstChild;if(!c||!c.classList||!c.classList.contains('coinw')){w.textContent='';w.appendChild(mkCoin(ppi))}else{const o=c.firstChild;o.style.width=o.style.height=QTR*ppi+'px'}}}
+function syncScale(){const b=$('scBtn');b.textContent=SCL[scM];b.classList.toggle('on',!!scM);$('sc3').dataset.m='';flatScale()}
+$('scBtn').onclick=()=>{scM=(scM+1)%3;syncScale()};
+addEventListener('resize',()=>{if(mode==='inspect')flatScale()});
+function closeA(){if(busy||mode!=='inspect')return;swap(()=>{document.body.classList.remove('insp');$('sc3').style.display='none';$('flat').classList.remove('on');setFull(false);pn.classList.remove('on');ui.forEach(e=>e.style.opacity=1);iCtl.enabled=false;ctl.enabled=true;mode='main'})}
 const lb=$('lb');
 const lbI=$('lbI');let lz=1,ltx=0,lty=0,lpt=new Map(),lmoved=0,lpd=0;
 function lbApply(){if(lz<=1.001){lz=1;ltx=lty=0}lbI.style.transform='translate('+ltx+'px,'+lty+'px) scale('+lz+')';lbI.style.cursor=lz>1?'grab':'zoom-in'}
@@ -218,10 +247,10 @@ addEventListener('wheel',e=>{if(e.target!==R.domElement)return;e.preventDefault(
 function rs(){const w=innerWidth,h=innerHeight;R.setSize(w,h);cam.aspect=iC.aspect=w/h;cam.updateProjectionMatrix();
  if(w>800)iC.setViewOffset(w,h,w*.16,0,w,h);else iC.setViewOffset(w,h,0,h*.14,w,h);iC.updateProjectionMatrix()}
 addEventListener('resize',rs);rs();
-R.setAnimationLoop(()=>{if(mode==='inspect'){iCtl.update();R.render(iS,iC)}else{ctl.update();R.render(scene,cam)}});
+R.setAnimationLoop(()=>{if(mode==='inspect'){iCtl.update();upd3();R.render(iS,iC)}else{ctl.update();R.render(scene,cam)}});
 /* mobile bottom sheet: swipe the label up to read full-screen, down to return to the object */
 const mq=matchMedia('(max-width:800px)');
-function setFull(v){pn.classList.toggle('full',!!v);$('flat').classList.toggle('off',!!v);if(!v)pn.scrollTop=0}
+function setFull(v){document.body.classList.toggle('sheetfull',!!v);pn.classList.toggle('full',!!v);$('flat').classList.toggle('off',!!v);if(!v)pn.scrollTop=0}
 (function(){const g=$('grab');let y0=null,t0=0;
  g.addEventListener('click',()=>{if(mq.matches)setFull(!pn.classList.contains('full'))});
  pn.addEventListener('touchstart',e=>{y0=e.touches[0].clientY;t0=pn.scrollTop},{passive:true});
