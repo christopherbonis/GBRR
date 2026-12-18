@@ -6,6 +6,7 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="leaflet.css">
 <style>
 :root{color-scheme:dark;--bg:#070605;--ink:#e9dfcb;--mute:#a09580;--line:rgba(214,190,140,.25);--gold:#c9a45f;--serif:"Cormorant Garamond",Georgia,serif;--sans:Inter,system-ui,sans-serif}
 html,body{height:100%;margin:0;background:var(--bg);overflow:hidden;color:var(--ink);font-family:var(--sans)}
@@ -54,6 +55,17 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 #lb .lbn{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:48px;height:72px;background:rgba(5,4,3,.55);border:1px solid var(--line);color:var(--ink,#e8dcc4);font:300 38px/1 var(--serif);cursor:pointer}#lbP{left:14px}#lbX{right:14px}#lb .lbn:hover{background:rgba(40,30,20,.85)}#lbK{position:absolute;top:16px;left:50%;transform:translateX(-50%);z-index:3;font:300 11px var(--sans);letter-spacing:.16em;color:var(--mute)}#lbC{font:italic 17px var(--serif);text-align:center;max-width:70ch}#lbC small{display:block;font:300 11px var(--sans);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-top:6px}
 #grab{display:none}#flat.off{display:none!important}
 @media(max-width:800px){#panel{top:auto;width:100%;height:46%;max-height:none;background:rgba(8,6,4,.94);padding-top:70px;overflow:hidden;border-radius:16px 16px 0 0;transition:.5s,height .35s}#panel.full{height:94%;overflow:auto;background:rgba(8,6,4,.98)}#grab{display:block;position:sticky;top:0;z-index:4;height:28px;margin:-70px -34px 42px;background:rgba(8,6,4,.98);border-radius:16px 16px 0 0;cursor:pointer;touch-action:none}#grab i{position:absolute;left:50%;top:10px;width:44px;height:5px;margin-left:-22px;border-radius:3px;background:var(--mute);opacity:.7}#flat{right:0;bottom:46%;padding:84px 4vw 2vh;gap:4vw}#flat img{max-height:30vh}#panel h2{font-size:28px}#title h1{font-size:23px}}
+#mapBtn{all:unset;cursor:pointer;position:fixed;top:22px;right:26px;z-index:6;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);background:rgba(10,8,6,.7);border:1px solid var(--line);padding:9px 16px;transition:opacity .4s}#mapBtn:hover{border-color:var(--gold);color:var(--gold)}#mapBtn.off{opacity:0;pointer-events:none}
+#mapV{position:fixed;inset:0;z-index:12;background:#0b0907;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .35s,visibility 0s .35s}#mapV.on{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .35s}#map{position:absolute;inset:0;background:#0b0907}
+#mapBar{position:absolute;top:0;left:0;right:0;z-index:1000;display:flex;justify-content:space-between;align-items:flex-start;padding:20px 26px;pointer-events:none;background:linear-gradient(rgba(8,6,4,.85),transparent)}#mapBar>*{pointer-events:auto}
+#mapBack,#mapSty button{all:unset;cursor:pointer;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);background:rgba(10,8,6,.75);border:1px solid var(--line);padding:9px 14px}#mapBack:hover,#mapSty button:hover,#mapSty button.on{border-color:var(--gold);color:var(--gold)}#mapSty{display:flex;gap:6px}
+#mapTitle{text-align:center;position:absolute;left:50%;transform:translateX(-50%);pointer-events:none}#mapTitle small{display:block;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}#mapTitle b{font:300 24px var(--serif);color:var(--ink)}
+#mapNote{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:1000;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);background:rgba(10,8,6,.7);padding:6px 12px;pointer-events:none;white-space:nowrap}
+.rp{position:relative;width:34px;height:44px}.rp i{position:absolute;left:3px;top:0;width:28px;height:28px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#c9a45f;border:2px solid #2a1f12;box-shadow:0 3px 8px rgba(0,0,0,.6);transform-origin:50% 50%}.rp b{position:absolute;left:3px;top:3px;width:28px;height:28px;line-height:28px;text-align:center;font:600 13px var(--sans,sans-serif);color:#1b1309}.rp:hover i{background:#e3c382}
+.leaflet-container{font-family:var(--sans,sans-serif)}.leaflet-popup-content-wrapper{background:#120e0a;color:var(--ink);border:1px solid var(--gold);border-radius:2px}.leaflet-popup-tip{background:#120e0a;border:1px solid var(--gold)}.leaflet-popup-content{margin:14px 16px;min-width:230px}.leaflet-container a.leaflet-popup-close-button{color:var(--mute)}
+.mt{font:300 20px var(--serif);color:var(--gold);margin-bottom:8px;letter-spacing:.04em}.mi{display:flex;gap:10px;align-items:center;padding:6px 4px;cursor:pointer;border-top:1px solid var(--line)}.mi:hover{background:rgba(201,164,95,.12)}.mi img{width:44px;height:44px;object-fit:cover;border:1px solid var(--line);flex:none}.mi span{font:400 14px/1.25 var(--serif)}.mi small{display:block;font:400 9px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-top:3px}
+.leaflet-control-zoom a{background:#120e0a!important;color:var(--ink)!important;border-color:var(--line)!important}.leaflet-control-attribution{background:rgba(10,8,6,.7)!important;color:var(--mute)!important}.leaflet-control-attribution a{color:var(--gold)!important}
+@media(max-width:800px){#mapTitle{display:none}#mapBar{padding:14px}#mapNote{white-space:normal;text-align:center;width:80%}}
 </style></head><body>
 <div id="vig"></div>
 <div id="title"><small>Greater Boston Relic Recovery</small><h1>Virtual Relic Display</h1><p>Recovered 2024 to 2026 in Massachusetts</p></div>
@@ -66,9 +78,13 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 <div id="lb"><button id="lbP" class="lbn" aria-label="Previous">&#8249;</button><button id="lbX" class="lbn" aria-label="Next">&#8250;</button><img id="lbI" alt=""><div id="lbC"></div><div id="lbK"></div></div>
 <div id="loading"><div class="lw"><div>Loading the collection…</div><div id="loadBar"><i id="loadFill"></i></div><div id="loadPct">0%</div></div></div>
 <div id="flat"></div><div id="detail">Loading full detail…</div>
+<button id="mapBtn">Map view</button>
+<div id="mapV"><div id="map"></div><div id="mapBar"><button id="mapBack">← Back to display</button><div id="mapTitle"><small>Greater Boston Relic Recovery</small><b>Where the relics were found</b></div><div id="mapSty"><button data-s="dark" class="on">Dark</button><button data-s="street">Streets</button><button data-s="sat">Satellite</button></div></div><div id="mapNote">Pins mark the centre of each town, not the exact find spot</div></div>
 <div id="fade"></div>
 <script src="three.min.js"></script>
 <script src="OrbitControls.js"></script>
 <script src="GLTFLoader.js"></script>
 <script src="catalogue.js"></script>
-<script src="museum.js"></script></body></html>
+<script src="museum.js"></script>
+<script src="leaflet.js"></script>
+<script src="map.js"></script></body></html>
