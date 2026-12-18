@@ -957,8 +957,8 @@ window.CATALOGUE = [
    "Found in the woods of Newton, the earphone is a small reminder of early radio, when hearing a broadcast meant wearing headphones. A period Tower advertisement priced the Scientific at $2.95, roughly $56 in today's money. \"Navy Type\" appears to be a model name rather than a record of naval use. Only this single earphone case was recovered."
   ],
   "model": "earphone.glb",
-  "inches": 1.9,
-  "real": 1.9,
+  "inches": 1.8,
+  "real": 1.75,
   "tilt": 0.5,
   "ry": 0,
   "tray": 1,
@@ -988,6 +988,69 @@ window.CATALOGUE = [
     "src": "earphone-ref-5.webp",
     "cap": "A full Tower advertisement pairing the Scientific headphones with the Eiffel Tower, headed \"The World's Greatest Headset Value\" and describing \"polished aluminum cases\"",
     "credit": "Radiomuseum"
+   }
+  ]
+ },
+ {
+  "n": "F. W. Farley Maple Hill Farm Brass Tag",
+  "sub": "A Brass Tag from a Waltham Dairy Farm",
+  "per": "Early 20th century, c. 1900–1930",
+  "mat": "Brass, probably",
+  "f": "Newton, Massachusetts · Found July 5, 2026",
+  "photos": [
+   {
+    "src": "farley-tag-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The tag as found, held in the hand just after recovery",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "d": [
+   "This stamped brass tag reads \"F. W. Farley, Maple Hill Farm,\" naming Frederick W. Farley, a Waltham farmer listed on Lincoln Street in a 1905 directory at age 46. A photograph of a Maple Hill Farm Dairy milk truck, lettered for milk and cream with the telephone number Waltham 1222, shows that the farm also sold dairy products. A tag like this was most likely fixed to a farm cart or milk wagon to name its owner, though its exact use is uncertain.",
+   "Found along a former rail yard in Newton, several miles from the farm, the tag raises the question of how it traveled. Rail lines served both Waltham and Newton, but the route this tag took is unknown. It survives as a small, personal record of a family farm that once worked the land of north Waltham."
+  ],
+  "flat": [
+   {
+    "src": "farley-tag-cleaned-front.webp",
+    "tag": "Front",
+    "cap": "The front of the tag, stamped \"F. W. Farley, Maple Hill Farm\" with traces of red paint",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "farley-tag-cleaned-back.webp",
+    "tag": "Back",
+    "cap": "The back of the tag, with soil still bonded to the brass",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "model": "farley-tag.glb",
+  "inches": 2.0,
+  "real": 2.0,
+  "tilt": -1.3,
+  "ry": 0,
+  "tray": 1,
+  "exp": 0.3,
+  "gal": [
+   {
+    "src": "farley-tag-ref-1.webp",
+    "cap": "The dairy barn and silo at Maple Hill Farm",
+    "credit": "UMass Boston"
+   },
+   {
+    "src": "farley-tag-ref-2.webp",
+    "cap": "A Maple Hill Farm Dairy milk truck, lettered for milk and cream, with the telephone number Waltham 1222",
+    "credit": "SKURFAN Postcards (eBay)"
+   },
+   {
+    "src": "farley-tag-ref-3.webp",
+    "cap": "A 1905 listing of Lincoln Street residents, with Frederick W. Farley, age 46, farmer, highlighted",
+    "credit": "Internet Archive"
+   },
+   {
+    "src": "farley-tag-ref-4.webp",
+    "cap": "The house at 701 Lincoln Street in Waltham, the former Maple Hill Farm, as seen today from Smith Street",
+    "credit": "Google Maps"
    }
   ]
  }
