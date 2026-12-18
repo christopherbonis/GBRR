@@ -22,7 +22,18 @@
    x           left/right position on the display shelf (-2 far left ... 2 far right)
    ry          small turn about the vertical axis, in radians (0 = square on)
    back        1 = on the raised back shelf
-   lift        optional height of a back-shelf object above the floor (default 0.45)
+   lift        optional height of a back-shelf object above the floor (default 0.45);
+               with back:1 it hangs the object on the back wall at that height
+   z           depth of a floor object (default 0.5; smaller = further back, 0.15 = front row)
+   tray        1 = put it on the small-relics tray at the front; x and z are set automatically,
+               in catalogue order, so leave x/z out. Clicking the tray brings the tray up close.
+   tilt        lean the object about the left/right axis, in radians (negative lays a flat object
+               face up toward the viewer; about -0.9 is typical for flat items)
+   pdx, pdy    optional nudge of the nameplate (left/right, up/down) if it overlaps the object
+   real        optional: the object's true measured length, for your records (the page ignores it)
+   flat        for objects with no usable 3D scan: a list of cleaned cutout images that replace the 3D
+               model in the close-up. Each: { "src": "file.webp", "tag": "Front", "cap": "...", "credit": "..." }
+   photos      in photos, "full": 1 shows the whole uncropped photo when clicked (use for as-found photos)
    ========================================================================== */
 window.CATALOGUE = [
  {
@@ -648,7 +659,7 @@ window.CATALOGUE = [
    }
   ],
   "model": "bell.glb",
-  "inches": 2.0,
+  "inches": 1.85,
   "exp": 0.38,
   "placeholder": "bell",
   "x": 1.2,
@@ -866,5 +877,64 @@ window.CATALOGUE = [
   "ry": 0.1,
   "tilt": -0.9,
   "tray": 1
+ },
+ {
+  "n": "Dr. Robinson's Rx No. 333 Prophylactic Tin",
+  "sub": "A Pharmacy Tin from an Era of Careful Wording",
+  "per": "Early to mid 20th century, c. 1920s–1940s",
+  "mat": "Lithographed tinplate, probably",
+  "f": "Arlington, Massachusetts · Found September 29, 2025",
+  "photos": [
+   {
+    "src": "tin-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The tin as found, held in the hand just after recovery",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "video": "https://youtube.com/shorts/B50kUPurRkU",
+  "d": [
+   "This small tin once held Dr. Robinson's Rx #333 rubber prophylactics, a condom brand of the Wilson-Robinson Company of Boston. Under the Comstock Act of 1873, federal law restricted the distribution of contraceptives, so makers sold condoms as protection against disease, a use the courts accepted. Tins like this one follow that script, labeled \"Sold for Prevention of Disease\" and reminding buyers that \"the druggist is a guardian of your health.\"",
+   "Found in the woods of Arlington, the tin retains much of its lithographed border and blue \"Seal of Quality\" emblem beneath the soil. Its exact date is uncertain, but it preserves a quiet, rarely recorded side of early twentieth-century life, when even an everyday product was sold with careful words and a respectable appearance."
+  ],
+  "flat": [
+   {
+    "src": "tin-cleaned-back.webp",
+    "tag": "Back",
+    "cap": "The back of the tin, showing the lithographed border and \"Seal of Quality\" emblem",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "tin-cleaned-open.webp",
+    "tag": "Open",
+    "cap": "The tin opened, showing the inside of both halves and the hinge",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "model": "tin.glb",
+  "inches": 2.0,
+  "real": 2.0,
+  "tilt": -1.3,
+  "ry": 0.1,
+  "tray": 1,
+  "exp": 0.3,
+  "gal": [
+   {
+    "src": "tin-ref-1.webp",
+    "cap": "The front of a similar tin, reading \"Rubber Prophylactics, Sold for Prevention of Disease\" above the maker's name, Wilson-Robinson Co., Inc., Boston, Mass.",
+    "credit": "ruthu-4813 (eBay)"
+   },
+   {
+    "src": "tin-ref-2.webp",
+    "cap": "The back of a similar tin, with the same \"Caution\" message and \"Seal of Quality\" emblem, and the words \"Sold Exclusively by Druggists\"",
+    "credit": "ruthu-4813 (eBay)"
+   },
+   {
+    "src": "tin-ref-3.webp",
+    "cap": "A similar tin opened to show its original contents",
+    "credit": "ruthu-4813 (eBay)"
+   }
+  ]
  }
 ];
