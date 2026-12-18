@@ -936,5 +936,59 @@ window.CATALOGUE = [
     "credit": "ruthu-4813 (eBay)"
    }
   ]
+ },
+ {
+  "n": "Tower \"Scientific\" Navy Type Earphone",
+  "sub": "A Boston-Made Radio Earphone from the 1920s",
+  "per": "Early 20th century, c. 1925",
+  "mat": "Aluminum, probably",
+  "f": "Newton, Massachusetts · Found November 19, 2025",
+  "photos": [
+   {
+    "src": "earphone-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The earphone back as found, held in the hand just after recovery",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "d": [
+   "This is the metal back of a single earphone from a pair of Tower \"Scientific\" headphones, made by the Tower Mfg. Corp. of Boston and stamped \"Navy Type.\" Inside a case like this, a permanent magnet and a coil of fine wire sat close behind a thin iron diaphragm. Signal current from the radio flowed through the coil and made the diaphragm vibrate, so the earphone needed no power of its own, which suited the crystal sets of the day.",
+   "Found in the woods of Newton, the earphone is a small reminder of early radio, when hearing a broadcast meant wearing headphones. A period Tower advertisement priced the Scientific at $2.95, roughly $56 in today's money. \"Navy Type\" appears to be a model name rather than a record of naval use. Only this single earphone case was recovered."
+  ],
+  "model": "earphone.glb",
+  "inches": 1.9,
+  "real": 1.9,
+  "tilt": 0.5,
+  "ry": 0,
+  "tray": 1,
+  "exp": 0.42,
+  "gal": [
+   {
+    "src": "earphone-ref-1.webp",
+    "cap": "A Tower advertisement for the Scientific headphones at $2.95",
+    "credit": "Radiomuseum"
+   },
+   {
+    "src": "earphone-ref-2.webp",
+    "cap": "A complete pair of Tower Scientific Navy Type headphones, showing the stamped metal backs",
+    "credit": "flyinghobo (eBay)"
+   },
+   {
+    "src": "earphone-ref-3.webp",
+    "cap": "The back of a similar earphone, showing the Tower mark, \"Scientific\" script and two rivets",
+    "credit": "flyinghobo (eBay)"
+   },
+   {
+    "src": "earphone-ref-4.webp",
+    "cap": "The same headphones from the ear side, showing the black rubber earcups and headband",
+    "credit": "flyinghobo (eBay)"
+   },
+   {
+    "src": "earphone-ref-5.webp",
+    "cap": "A full Tower advertisement pairing the Scientific headphones with the Eiffel Tower, headed \"The World's Greatest Headset Value\" and describing \"polished aluminum cases\"",
+    "credit": "Radiomuseum"
+   }
+  ]
  }
 ];
