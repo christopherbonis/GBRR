@@ -122,14 +122,15 @@ function plaque(a){const c=document.createElement('canvas');c.width=704;c.height
  x.font='700 34px Georgia';x.fillText(String(a.no).padStart(2,'0'),176,48);let fs=30;do{x.font=`italic 600 ${fs--}px Georgia`}while(x.measureText(a.n).width>310&&fs>10);x.fillText(a.n,176,94);
  const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=8;
  const m=new T.Mesh(new T.PlaneGeometry(.44,.16),new T.MeshStandardMaterial({map:t,color:(a.back&&a.lift===undefined?0x8a8a8a:0xb4b4b4),roughness:1,metalness:0,envMapIntensity:.25}));if(a.lift!==undefined){m.rotation.x=-.05;m.position.set(a.x+(a.pdx||0),a.lv-.12+(a.pdy||0),a.z+.06)}else{m.rotation.x=-1.2;m.position.set(a.x,a.lv+.035,a.pz)}m.receiveShadow=true;scene.add(m)}
-const loader=T.GLTFLoader?new T.GLTFLoader():null;let pend=0;
+const loader=T.GLTFLoader?new T.GLTFLoader():null;let pend=0;const prog=new Map(),NM=A.filter(a=>a.model).length;
+function loadBar(){if(!NM)return;let t=0;prog.forEach(v=>t+=v);const p=Math.min(100,Math.round(t/NM*100));const f=$('loadFill'),n=$('loadPct');if(f)f.style.width=p+'%';if(n)n.textContent=p+'%'}
 A.forEach((a,i)=>{a.no=i+1;
  if(a.tray){a.x=(TR.indexOf(a)-(TR.length-1)/2)*TSP;a.z=TZ-.08;a.lv=TH+.006;a.pz=TZ+.17;a.ry=a.ry??0}else if(a.back){a.lv=a.lift??.45;a.z=a.lift!==undefined?-1.07:-.75;a.pz=-.38}else{a.lv=0;a.z=a.z??.5;a.pz=a.z+.33;a.ry=a.ry??0}
  if(a.st){const p=new T.Mesh(new T.CylinderGeometry(.2,.22,.06,40),stand);p.position.set(a.x,a.lv+.03,a.z);p.castShadow=p.receiveShadow=true;scene.add(p)}
  const g=grp((B[a.placeholder]||B.balls)());if(a.model)g.children[0].visible=false;Object.defineProperty(g.userData,'a',{value:a,enumerable:false});a.g=g;place(g,a);scene.add(g);groups.push(g);plaque(a);loadModel(a)});
 
-function load1(u,ok,_,err){loader.load(u,ok,undefined,err)}
-function loadModel(a){if(!a.model||!loader)return;pend++;const done=()=>{if(--pend===0){const l=$('loading');l.style.opacity=0;setTimeout(()=>l.remove(),700)}};load1(a.model,gl=>{const m=gl.scene,s=new T.Box3().setFromObject(m).getSize(new T.Vector3());
+function load1(u,ok,_,err){prog.set(u,0);loader.load(u,g=>{prog.set(u,1);loadBar();ok(g)},x=>{if(x.lengthComputable&&x.total){prog.set(u,Math.min(.99,x.loaded/x.total));loadBar()}},e=>{prog.set(u,1);loadBar();err&&err(e)})}
+function loadModel(a){if(!a.model||!loader)return;pend++;const done=()=>{if(--pend===0){loadBar();const l=$('loading');if(l){l.style.opacity=0;setTimeout(()=>l.remove(),700)}}};load1(a.model,gl=>{const m=gl.scene,s=new T.Box3().setFromObject(m).getSize(new T.Vector3());
  m.scale.multiplyScalar(a.native?1:(a.inches?a.inches/5:(a.size||.5))/Math.max(s.x,s.y,s.z));m.position.sub(new T.Box3().setFromObject(m).getCenter(new T.Vector3()));
  m.traverse(o=>{if(o.isMesh){o.castShadow=o.receiveShadow=true;/* scans are photos with light already baked in: tone them down so the museum lights don't double-expose them */const q=o.material;q.color.multiplyScalar(a.exp||.55);q.envMapIntensity=a.env??.35;q.roughness=1}});const pv=grp(m);a.g.remove(a.g.children[0]);a.g.add(pv);place(a.g,a);done()},undefined,e=>{console.warn('Model failed',a.model,e);done()})}
 
@@ -150,7 +151,7 @@ function loadHi(a,g){const tag=$('detail');
  loader.load(a.modelHi,gl=>{const m=gl.scene;m.traverse(o=>{if(o.isMesh){const q=o.material;q.color.multiplyScalar(a.exp||.55);q.envMapIntensity=a.env??.35;q.roughness=1}});
   const s=new T.Box3().setFromObject(m).getSize(new T.Vector3());m.scale.multiplyScalar(a.native?1:(a.inches?a.inches/5:(a.size||.5))/Math.max(s.x,s.y,s.z));
   m.position.sub(new T.Box3().setFromObject(m).getCenter(new T.Vector3()));a.hi=grp(m);use(a.hi)},undefined,e=>{console.warn('Detail model failed',a.modelHi,e);tag.style.opacity=0})}
-function openA(a){if(busy)return;swap(()=>{
+function openA(a){if(busy)return;swap(()=>{tb.classList.remove('on');
  if(cur)iS.remove(cur);const g=a.g.clone(true);g.position.set(0,0,0);g.rotation.set(0,0,0);g.updateMatrixWorld(true);
  const b=new T.Box3().setFromObject(g),c=b.getCenter(new T.Vector3()),s=b.getSize(new T.Vector3()).length();
  g.position.sub(c);cur=a.flat?grp():grp(g);cur.scale.setScalar(1.6/s);iS.add(cur);if(a.modelHi&&loader&&!a.flat)loadHi(a,g);
@@ -162,7 +163,7 @@ function openA(a){if(busy)return;swap(()=>{
  const ph=$('pPhotos');ph.textContent='';(a.photos||[]).forEach((g,_k,L)=>{const f=document.createElement('figure');f.className='ph'+(g.full?' full':'');const i=new Image();i.src=g.src;i.alt=g.cap;i.title=g.cap;i.onclick=()=>lbOpen(g,L);f.appendChild(i);if(g.tag){const t=document.createElement('figcaption');t.textContent=g.tag;f.appendChild(t)}ph.appendChild(f)});ph.style.display=a.photos?'grid':'none';
  const v=$('pVid');if(a.video){v.href=a.video;v.style.display='block'}else v.style.display='none';
  pn.classList.add('on');ui.forEach(e=>e.style.opacity=0);ctl.enabled=false;iCtl.enabled=true;mode='inspect';tip.style.opacity=0})}
-function closeA(){if(busy||mode!=='inspect')return;swap(()=>{$('flat').classList.remove('on');setFull(false);pn.classList.remove('on');ui.forEach(e=>e.style.opacity=1);iCtl.enabled=false;ctl.enabled=true;mode='main';if(trayView)$('title').style.opacity=0})}
+function closeA(){if(busy||mode!=='inspect')return;swap(()=>{$('flat').classList.remove('on');setFull(false);pn.classList.remove('on');ui.forEach(e=>e.style.opacity=1);iCtl.enabled=false;ctl.enabled=true;mode='main';if(trayView){$('title').style.opacity=0;tb.classList.add('on')}})}
 const lb=$('lb');
 const lbI=$('lbI');let lz=1,ltx=0,lty=0,lpt=new Map(),lmoved=0,lpd=0;
 function lbApply(){if(lz<=1.001){lz=1;ltx=lty=0}lbI.style.transform='translate('+ltx+'px,'+lty+'px) scale('+lz+')';lbI.style.cursor=lz>1?'grab':'zoom-in'}
@@ -194,12 +195,13 @@ function pick(e){const r=R.domElement.getBoundingClientRect();mv.set((e.clientX-
 /* window + capture phase so OrbitControls can never swallow the click */
 addEventListener('pointerdown',e=>{if(e.target===R.domElement)down=[e.clientX,e.clientY]},true);
 function trayHit(e){if(!trayPick.length)return false;const r=R.domElement.getBoundingClientRect();mv.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);cam.updateMatrixWorld();ray.setFromCamera(mv,cam);return ray.intersectObjects(trayPick,true).length>0}
-let trayView=false,saved=null,tw=false;const tb=$('trayBack');
+let trayView=false,saved=null,tw=false,trayT=null,trayD=1,trayMin=1.6;const tb=$('trayBack');
+function trayWatch(){if(trayView&&!tw&&mode==='main'&&trayT&&cam.position.distanceTo(trayT)>trayD*1.4){trayView=false;tb.classList.remove('on');$('title').style.opacity=1;ctl.minDistance=trayMin}}
 function tween(p1,t1,minD,done){const p0=cam.position.clone(),t0=ctl.target.clone(),st=performance.now();tw=true;ctl.enabled=false;ctl.minDistance=Math.min(ctl.minDistance,minD);
  (function f(){const k=Math.min(1,(performance.now()-st)/900),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;cam.position.lerpVectors(p0,p1,e);ctl.target.lerpVectors(t0,t1,e);ctl.update();
   if(k<1)requestAnimationFrame(f);else{tw=false;ctl.minDistance=minD;if(mode==='main')ctl.enabled=true;done&&done()}})()}
-function enterTray(){if(tw||trayView||busy)return;saved={p:cam.position.clone(),t:ctl.target.clone()};trayView=true;tb.classList.add('on');tip.style.opacity=0;$('title').style.opacity=0;
- const d=Math.max(1.3,TW*.8+.3);tween(new T.Vector3(0,1.0,TZ+d),new T.Vector3(0,.08,TZ-.05),.5)}
+function enterTray(){if(tw||trayView||busy)return;saved={p:cam.position.clone(),t:ctl.target.clone()};trayMin=ctl.minDistance;trayView=true;tb.classList.add('on');tip.style.opacity=0;$('title').style.opacity=0;
+ const d=Math.max(1.3,TW*.8+.3),p1=new T.Vector3(0,1.0,TZ+d),t1=new T.Vector3(0,.08,TZ-.05);trayT=t1;trayD=p1.distanceTo(t1);tween(p1,t1,.5)}
 function exitTray(){if(tw||!trayView||!saved)return;trayView=false;tb.classList.remove('on');$('title').style.opacity=1;tween(saved.p,saved.t,1.6)}
 tb.onclick=exitTray;
 addEventListener('keydown',e=>{if(e.key==='Escape'&&mode==='main'&&trayView&&!lb.classList.contains('on'))exitTray()});
@@ -233,7 +235,7 @@ addEventListener('wheel',e=>{if(e.target!==R.domElement)return;e.preventDefault(
 function rs(){const w=innerWidth,h=innerHeight;R.setSize(w,h);cam.aspect=iC.aspect=w/h;cam.updateProjectionMatrix();
  if(w>800)iC.setViewOffset(w,h,w*.16,0,w,h);else iC.setViewOffset(w,h,0,h*.14,w,h);iC.updateProjectionMatrix()}
 addEventListener('resize',rs);rs();
-R.setAnimationLoop(()=>{if(mode==='inspect'){iCtl.update();R.render(iS,iC)}else{ctl.update();R.render(scene,cam)}});
+R.setAnimationLoop(()=>{if(mode==='inspect'){iCtl.update();R.render(iS,iC)}else{ctl.update();trayWatch();R.render(scene,cam)}});
 /* mobile bottom sheet: swipe the label up to read full-screen, down to return to the object */
 const mq=matchMedia('(max-width:800px)');
 function setFull(v){pn.classList.toggle('full',!!v);$('flat').classList.toggle('off',!!v);if(!v)pn.scrollTop=0}

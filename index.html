@@ -17,6 +17,7 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 #hint{position:fixed;left:0;right:0;bottom:calc(22px + env(safe-area-inset-bottom));text-align:center;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);pointer-events:none;transition:opacity .4s}
 #tip{position:fixed;pointer-events:none;opacity:0;padding:5px 10px;font:italic 15px var(--serif);background:rgba(10,8,6,.88);border:1px solid var(--line);transform:translate(14px,14px);transition:opacity .15s;white-space:nowrap}
 #vig{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 45% 50%,transparent 45%,rgba(0,0,0,.65));opacity:.7}
+#loading .lw{text-align:center}#loadBar{width:260px;height:3px;margin:20px auto 10px;background:rgba(255,255,255,.1);border-radius:2px;overflow:hidden}#loadFill{display:block;height:100%;width:0;background:#b8964e;transition:width .25s}#loadPct{font:normal 11px var(--sans,sans-serif);letter-spacing:.2em;color:var(--mute)}
 #loading{position:fixed;inset:0;z-index:15;display:flex;align-items:center;justify-content:center;background:#070605;font:italic 22px var(--serif);color:var(--mute);letter-spacing:.04em;transition:opacity .6s;pointer-events:none;text-shadow:0 1px 4px #000}
 #flat{position:fixed;left:0;top:0;bottom:0;right:clamp(380px,33.333vw,640px);display:none;align-items:center;justify-content:center;gap:3vw;padding:8vh 3vw;box-sizing:border-box;z-index:5;pointer-events:none}#flat.on{display:flex}
 #flat figure{margin:0;text-align:center;pointer-events:auto;min-width:0}#flat img{max-width:100%;max-height:62vh;display:block;margin:0 auto;cursor:zoom-in;filter:drop-shadow(0 12px 24px rgba(0,0,0,.6))}
@@ -63,7 +64,7 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 <dl><dt>Period</dt><dd id="pPer"></dd><dt>Material</dt><dd id="pMat"></dd><dt id="pMfrT">Manufacturer</dt><dd id="pMfr"></dd><dt>Discovery</dt><dd id="pFound"></dd><dt id="pCondT">Condition</dt><dd id="pCond"></dd></dl>
 <div id="pPhotos"></div><div id="pSub"></div><div id="pDesc"></div><a id="pVid" target="_blank" rel="noopener">▶ Watch the discovery video</a><div id="pGalT">Reference images</div><div id="pGal"></div><button id="rst">↺ Reset view</button><div class="foot">Drag to turn it any way · Scroll to zoom · Right-drag to pan</div></aside>
 <div id="lb"><button id="lbP" class="lbn" aria-label="Previous">&#8249;</button><button id="lbX" class="lbn" aria-label="Next">&#8250;</button><img id="lbI" alt=""><div id="lbC"></div><div id="lbK"></div></div>
-<div id="loading">Loading the collection…</div>
+<div id="loading"><div class="lw"><div>Loading the collection…</div><div id="loadBar"><i id="loadFill"></i></div><div id="loadPct">0%</div></div></div>
 <div id="flat"></div><div id="detail">Loading full detail…</div>
 <div id="fade"></div>
 <script src="three.min.js"></script>
