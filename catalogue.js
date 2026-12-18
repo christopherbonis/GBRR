@@ -25,803 +25,846 @@
    lift        optional height of a back-shelf object above the floor (default 0.45)
    ========================================================================== */
 window.CATALOGUE = [
-  {
-    "n": "1972 Massachusetts Motorcycle License Plate",
-    "sub": "An Echo of Massachusetts Motorcycling in the 1970s",
-    "per": "Late 20th century, 1972",
-    "mat": "Aluminum",
-    "f": "Brookline, Massachusetts · Found March 18, 2026",
-    "d": [
-      "Issued by the Commonwealth of Massachusetts in 1972, this motorcycle registration plate carries raised red characters on a light background. The stacked W and X prefix, with an X as its second letter, fits the state's motorcycle series, while \"MASS 72\" marks the year of issue. Its embossed construction and four mounting slots reflect a practical design, and the red lettering remains clearly visible beneath the weathered finish.",
-      "Found in the woods of Brookline, the plate is a small reminder of a time when motorcycles were becoming an increasingly familiar part of American life. In 1972, Massachusetts issued plates in a red-and-white design, with the registration number and year embossed on the plate itself. Once fastened to a motorcycle on the roads of the Commonwealth, this plate has outlasted the vehicle it identified."
-    ],
-    "gal": [
-      {
-        "src": "plate-ref-1.webp",
-        "cap": "Honda advertisement, “What’s your pleasure?”, showing the company’s 1972 Trail, Motosport, Super Sport and Scrambler motorcycles",
-        "credit": "Yamaha Mini Parts (eBay)"
-      },
-      {
-        "src": "plate-ref-2.webp",
-        "cap": "Honda’s “Your move. 1972.” poster, illustrating its full motorcycle lineup for the year",
-        "credit": "Yamaha Mini Parts (eBay)"
-      },
-      {
-        "src": "plate-ref-3.webp",
-        "cap": "A 1972 Honda CB450",
-        "credit": "Ionic Motorbike Auctions"
-      },
-      {
-        "src": "plate-ref-4.webp",
-        "cap": "A 1972 Honda SL350 Motosport",
-        "credit": "Motorcycle Classics"
-      },
-      {
-        "src": "plate-ref-5.webp",
-        "cap": "A 1972 Honda CB350 Four",
-        "credit": "Throttlestop"
-      }
-    ],
-    "placeholder": "frame",
-    "flat": [
-      {
-        "src": "plate-cleaned-front.webp",
-        "tag": "Front",
-        "cap": "The cleaned plate, front face, showing the raised red characters",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "plate-cleaned-back.webp",
-        "tag": "Back",
-        "cap": "The cleaned plate, reverse face, showing the embossed characters from behind",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "model": "plate.glb",
-    "inches": 7,
-    "exp": 0.4,
-    "x": -2.35,
-    "lift": 0.72,
-    "ry": 0.18,
-    "tilt": -0.12,
-    "back": 1
-  },
-  {
-    "n": "Ox Shoe",
-    "sub": "A Relic of Wellesley's Farming Past",
-    "per": "19th century, c. 1800–1860",
-    "mat": "Iron, probably wrought",
-    "f": "Wellesley, Massachusetts (then West Needham) · Found November 12, 2026",
-    "d": [
-      "Found just off a trail in what is now woodland, this heavily corroded ox shoe offers a glimpse of Wellesley's agricultural past. Before the landscape became familiar as today's patchwork of neighborhoods and forests, much of the area was working farmland. Oxen were indispensable to New England farmers, hauling timber, moving heavy loads, and dragging stones cleared from fields to build the stone walls that still cross the countryside.",
-      "The shoe's deeply pitted surface and patches of surviving iron corrosion reflect its long burial in the ground. Cleaning has revealed more of its original shape and the features by which it was fitted to an ox's cloven hoof. It is a small but tangible reminder of the animals, labor, and everyday work that helped shape the landscape around us."
-    ],
-    "video": "https://youtube.com/shorts/YiCC6mjXuG8",
-    "photos": [
-      {
-        "src": "ox-shoe-found-1.jpg",
-        "tag": "As found",
-        "full": 1,
-        "cap": "The ox shoe fresh from the ground, front face, before cleaning",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "ox-shoe-cleaned-1.webp",
-        "tag": "Cleaned",
-        "cap": "The ox shoe after cleaning, front face",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "ox-shoe-found-2.jpg",
-        "tag": "As found",
-        "full": 1,
-        "cap": "The ox shoe fresh from the ground, reverse face, before cleaning",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "ox-shoe-cleaned-2.webp",
-        "tag": "Cleaned",
-        "cap": "The ox shoe after cleaning, reverse face, showing the raised rim and curved profile",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "gal": [
-      {
-        "src": "ox-shoe-ref-1.jpg",
-        "cap": "Painting of an ox held in a shoeing frame while a farrier works on its hooves",
-        "credit": "The Living Rock Studios"
-      },
-      {
-        "src": "ox-shoe-ref-2.jpg",
-        "cap": "Corroded iron ox shoes, photographed with a centimeter scale",
-        "credit": "National Museum of the American Indian"
-      },
-      {
-        "src": "ox-shoe-ref-3.jpg",
-        "cap": "A matched pair of ox shoes, one made for each side of the cloven hoof",
-        "credit": "McClung Museum of Natural History & Culture"
-      },
-      {
-        "src": "ox-shoe-ref-4.jpg",
-        "cap": "Ox shoes being nailed onto a hoof",
-        "credit": "Well Looka Here with Carmen Legge"
-      },
-      {
-        "src": "ox-shoe-ref-5.jpg",
-        "cap": "A pair of ox shoes mounted on a board beside a typed museum note",
-        "credit": "The Portal to Texas History"
-      }
-    ],
-    "model": "ox-shoe.glb",
-    "modelHi": "ox-shoe-hi.glb",
-    "inches": 4.5,
-    "exp": 0.42,
-    "x": -1.3,
-    "ry": 0,
-    "back": 1
-  },
-  {
-    "n": "Disston & Sons Handsaw Blade",
-    "sub": "A Surviving Blade from a Famous Philadelphia Sawmaker",
-    "per": "Late 19th century, c. 1871–1875",
-    "mat": "Steel",
-    "f": "Wellesley, Massachusetts · Found October 27, 2026",
-    "d": [
-      "This heavily worn blade belonged to a handsaw made by H. Disston & Sons, one of America's leading sawmakers. Its medallion and brass screws identify it as a product of approximately 1871 to 1875, when the Philadelphia firm was expanding under the Disston family. The blade was filed with about five points per inch in a coarse rip pattern, designed for cutting along the grain of wood. Its rounded tip suggests it was altered or repaired during its working life.",
-      "Found in the woods of Wellesley, near the former Boulder Brook Farm, this blade may have spent its final working years doing demanding jobs around the area's agricultural properties. The handle is gone and the steel has surrendered to decades in the soil, leaving behind a reminder of the tools that helped build and maintain an earlier rural landscape."
-    ],
-    "video": "https://youtube.com/shorts/W1z50gZKJa8",
-    "photos": [
-      {
-        "src": "disston-saw-found.jpg",
-        "tag": "As found",
-        "full": 1,
-        "cap": "The blade fresh from the ground, before cleaning",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "gal": [
-      {
-        "src": "disston-saw-ref-1.webp",
-        "cap": "An aerial view of the Disston saw works in Philadelphia",
-        "credit": "Tacony Historical Society"
-      },
-      {
-        "src": "disston-saw-ref-2.webp",
-        "cap": "Henry Disston (1819–1878), founder of the company",
-        "credit": "Disstonian Institute"
-      },
-      {
-        "src": "disston-saw-ref-3.webp",
-        "cap": "Later Disston medallions, from 1878 to 1888, shown for comparison",
-        "credit": "Disstonian Institute"
-      },
-      {
-        "src": "disston-saw-ref-4.webp",
-        "cap": "A complete Disston No. 7 handsaw from the early 1870s, with its wooden handle and brass hardware",
-        "credit": "Disstonian Institute"
-      }
-    ],
-    "flat": [
-      {
-        "src": "disston-saw-cleaned-front.webp",
-        "tag": "Front",
-        "cap": "The medallion side, with its brass medallion and three screws near the handle end",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "disston-saw-cleaned-medallion.webp",
-        "tag": "Medallion",
-        "cap": "A close view of the medallion side, showing the H. Disston & Sons medallion and the heads of the screws",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "placeholder": "frame",
-    "model": "disston-saw.glb",
-    "real": 18,
-    "inches": 18,
-    "exp": 0.45,
-    "x": 0.0,
-    "back": 1,
-    "lift": 1.05,
-    "pdy": 0.36
-  },
-  {
-    "n": "Ford Model T Front Hubcap",
-    "sub": "A Small Piece of the Automobile Age",
-    "per": "Early 20th century, c. 1912–1916",
-    "mat": "Brass, probably",
-    "f": "Weston, Massachusetts · Found June 3, 2025",
-    "d": [
-      "Bearing the familiar Ford script and the words \"Made in U.S.A.,\" this hubcap is characteristic of the early Model T era, in a style introduced around 1912. Screwed onto the wheel hub, it kept dirt out and grease in, and when discovered it still held its old grease, a remarkable trace of its original purpose. Cleaning has since revealed the stamped lettering and worn surface beneath.",
-      "Found in a small Weston park, the hubcap recalls a period when the automobile was beginning to reshape American life. Introduced in 1908, the Model T brought motoring within reach of a growing public. Weston recorded its first automobile in 1900, and in the decades that followed the car helped transform the town from a rural, estate community into the suburb we recognize today."
-    ],
-    "video": "https://youtube.com/shorts/7ABuh7Qv67s",
-    "photos": [
-      {
-        "src": "hubcap-found.jpg",
-        "tag": "As found",
-        "full": 1,
-        "cap": "The hubcap fresh from the ground, with the Ford script still under the dirt",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "hubcap-cleaned.webp",
-        "tag": "Cleaned",
-        "cap": "The cap after cleaning, showing the stamped Ford script and “Made in U.S.A.”",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "gal": [
-      {
-        "src": "hubcap-ref-1.jpg",
-        "cap": "A Model T wheel hub fitted with a polished Ford hub cap",
-        "credit": "Model T Ford Fix"
-      },
-      {
-        "src": "hubcap-ref-2.jpg",
-        "cap": "Four polished Model T hub caps bearing the Ford script",
-        "credit": "Iron Trap Garage"
-      },
-      {
-        "src": "hubcap-ref-3.jpg",
-        "cap": "Illustrated parts plate of Model T wheels and hardware, including a Ford hub cap",
-        "credit": "Model T Ford Fix"
-      },
-      {
-        "src": "hubcap-ref-4.jpg",
-        "cap": "A Model T touring car with a brass radiator",
-        "credit": "Classic Auto Mall"
-      },
-      {
-        "src": "hubcap-ref-5.jpg",
-        "cap": "A period Ford brochure showing the Touring, Fordor Sedan, Runabout and Coupe",
-        "credit": "MotorCities"
-      }
-    ],
-    "model": "model-t-hubcap.glb",
-    "modelHi": "model-t-hubcap-hi.glb",
-    "native": 1,
-    "exp": 0.45,
-    "x": 0.6,
-    "ry": 0,
-    "back": 1
-  },
-  {
-    "n": "Traveling Teller Coin Bank",
-    "sub": "A Savings Habit Kept Under a Local Bank's Name",
-    "per": "Early 20th century, c. 1920s–1930s",
-    "mat": "Plated metal, alloy unconfirmed",
-    "mfr": "Earl Service for Banks · Melrose, Massachusetts",
-    "f": "Wellesley, Massachusetts · Found January 23, 2026",
-    "gal": [
-      {
-        "src": "bank-ref-1.jpg",
-        "cap": "342 Washington Street, built in 1928 for the Wellesley Trust Company and designed by Benjamin Proctor Jr., shown here in 1974 with its Norfolk County Trust Company signage",
-        "credit": "Wellesley Historical Society Photograph Collection, photograph by B. Bucknam"
-      },
-      {
-        "src": "bank-ref-2.webp",
-        "cap": "The Townsman, November 9, 1928: \"Trust Company's New Quarters Ready Dec. First,\" with the new building's vault reinforcement under construction",
-        "credit": "The Townsman, Wellesley, Mass., November 9, 1928"
-      }
-    ],
-    "d": [
-      "Bearing the name of the Wellesley Trust Company, this registering coin bank was manufactured by Earl Service for Banks of Melrose, Massachusetts. Separate compartments for different coin denominations and graduated markings let the owner calculate the accumulated value. Patented by Donald F. Earl in 1929, it reflects an era when banks encouraged personal saving through practical, institution-branded devices.",
-      "Found near a pond in Wellesley, this small object recalls the history of local banking. Established in 1923, the Wellesley Trust Company operated from the DeFazio Block before moving into its purpose-built building at Washington Street and Abbott Road in 1928. It served the community for four decades before consolidating with Norfolk County Trust Company in 1963, and this bank preserves a tangible connection to that once-independent institution."
-    ],
-    "photos": [
-      {
-        "src": "bank-found.jpg",
-        "tag": "As found",
-        "full": 1,
-        "cap": "The bank's lid plate as found, still crusted with frost and soil",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "bank-cleaned-side.webp",
-        "tag": "Cleaned · side",
-        "cap": "The cleaned bank from the side, showing the coin slots and graduated scales for quarters, dimes, nickels and halves",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "bank-cleaned-top.webp",
-        "tag": "Cleaned · top",
-        "cap": "The cleaned lid plate, reading Wellesley Trust Company, Wellesley Hills, Mass.",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "bank-cleaned-open.webp",
-        "tag": "Cleaned · opened",
-        "cap": "The bank opened, with its base lifted off to show the coin tubes inside",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "video": "https://www.youtube.com/shorts/R7ED36yA2T0",
-    "model": "bank.glb",
-    "modelHi": "bank-hi.glb",
-    "inches": 3.5,
-    "exp": 0.3,
-    "x": 1.55,
-    "ry": 0,
-    "back": 1
-  },
-  {
-    "n": "General Electric Novalux Series Transformer Plate",
-    "sub": "A Fragment of the Early Electric Streetlight Era",
-    "per": "Early 20th century, c. 1920–1935",
-    "mat": "Brass",
-    "f": "Wellesley, Massachusetts · Found July 5, 2026",
-    "d": [
-      "This identification plate belonged to a General Electric Novalux series transformer, equipment used in early ornamental street-lighting systems. In the early twentieth century, many municipal streetlights ran on high-voltage series circuits, which required transformers to isolate each fixture and adapt the current for its lamp. The plate records a 10,500-volt series circuit and a lamp rated at 6,000 to 10,000 lumens.",
-      "Discovered along Wellesley's Crosstown Trail, the plate has an interesting local connection. Ornamental lantern-style streetlights are documented along Washington Street near the Charles River as early as 1929, during the era this equipment was made. Wellesley's surviving tradition of decorative street lighting offers a reminder of this transformation in everyday infrastructure. Though only a small identification plate remains, it represents the electrical engineering behind the illuminated streets of an earlier generation."
-    ],
-    "video": "https://www.youtube.com/shorts/0vokocM8zBU",
-    "photos": [
-      {
-        "src": "transformer-found-dry.jpg",
-        "tag": "As found · dry",
-        "full": 1,
-        "cap": "The plate fresh from the ground while still dry, its lettering barely legible",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "transformer-found-wet.jpg",
-        "tag": "As found · wet",
-        "full": 1,
-        "cap": "The same plate once wet, revealing the lettering and the General Electric monogram",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "gal": [
-      {
-        "src": "transformer-ref-1.webp",
-        "cap": "General Electric catalogue page showing Form 12 Novalux ornamental street-lighting units",
-        "credit": "Lighting Gallery"
-      },
-      {
-        "src": "transformer-ref-2.webp",
-        "cap": "General Electric catalogue page describing the Form 23A Novalux lantern unit",
-        "credit": "Lighting Gallery"
-      },
-      {
-        "src": "transformer-ref-3.webp",
-        "cap": "A restored vintage ornamental street lantern with textured glass panels",
-        "credit": "Bird Studio Inc. (Instagram)"
-      },
-      {
-        "src": "transformer-ref-4.webp",
-        "cap": "Two vintage ornamental street lanterns, one retaining its original green patina",
-        "credit": "Bird Studio Inc. (Instagram)"
-      },
-      {
-        "src": "transformer-ref-5.webp",
-        "cap": "Novalux lamps along Washington Street (Route 16) in Wellesley",
-        "credit": "Google Maps"
-      }
-    ],
-    "flat": [
-      {
-        "src": "transformer-cleaned-front.webp",
-        "tag": "Front",
-        "cap": "The cleaned plate, front face, reading Novalux Series Transformer and General Electric Co.",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "transformer-cleaned-back.webp",
-        "tag": "Back",
-        "cap": "The cleaned plate, reverse face",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "placeholder": "frame",
-    "model": "transformer-plate.glb",
-    "inches": 3,
-    "exp": 0.45,
-    "x": 2.5,
-    "lift": 0.85,
-    "ry": 0.12,
-    "tilt": -0.1,
-    "back": 1
-  },
-  {
-    "n": "Colonial Shoe Buckle Frame",
-    "sub": "A Familiar Fastener from Colonial New England",
-    "per": "Mid-to-late 18th century, c. 1750–1800",
-    "mat": "Copper alloy, probably brass",
-    "f": "Newton, Massachusetts · Found March 16, 2025",
-    "d": [
-      "Recovered from the woods of Newton, this curved metal frame once formed the decorative centerpiece of an eighteenth-century shoe buckle. Long before sewn-in laces became commonplace, detachable buckles secured the leather straps, or latchets, of everyday footwear. Worn by men, women, and children, they were both practical fasteners and expressions of personal fashion, ranging from simple everyday fittings to elaborate displays of wealth and status.",
-      "The surviving frame is copper alloy, probably brass, and its central fastening assembly is missing. This mechanism, the chape, included iron or steel parts that held the tongue used to secure the shoe; only the frame and small attachment points remain. The buckle recalls a time when Newton was a collection of colonial villages and farms, and an ordinary article of dress was also an expression of style."
-    ],
-    "photos": [
-      {
-        "src": "buckle-found.jpg",
-        "tag": "As found",
-        "full": 1,
-        "cap": "The buckle frame as found, held up at the dig site",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "gal": [
-      {
-        "src": "buckle-ref-1.jpg",
-        "cap": "Diagram naming the parts of a shoe buckle: frame, chape, pin, tongue and spike",
-        "credit": "Cloverfields Preservation Foundation"
-      },
-      {
-        "src": "buckle-ref-2.jpg",
-        "cap": "A recovered rectangular shoe buckle retaining its chape, tongue and spikes",
-        "credit": "RelicRiley"
-      },
-      {
-        "src": "buckle-ref-3.jpg",
-        "cap": "A rectangular buckle with engraved decoration and its fastening intact, shown with two smaller recovered buckles",
-        "credit": "ArchaicAxolotl"
-      },
-      {
-        "src": "buckle-ref-4.jpg",
-        "cap": "A recovered buckle with a patterned border and surviving fastening parts",
-        "credit": "Garrett Metal Detectors"
-      },
-      {
-        "src": "buckle-ref-5.jpg",
-        "cap": "Leather shoes of the period style fitted with decorative buckles",
-        "credit": "Crazy Crow"
-      }
-    ],
-    "placeholder": "frame",
-    "flat": [
-      {
-        "src": "buckle-cleaned-front.webp",
-        "tag": "Front",
-        "cap": "The cleaned buckle frame, front face, showing the molded scrollwork",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "buckle-cleaned-back.webp",
-        "tag": "Back",
-        "cap": "The cleaned buckle frame, reverse face, showing the tooled finish",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "model": "buckle.glb",
-    "inches": 1.75,
-    "exp": 0.22,
-    "x": -2.3,
-    "ry": 0.2,
-    "tilt": 1.0,
-    "z": 0.15
-  },
-  {
-    "n": "Leigh Chemist Milk Glass Jar Lid",
-    "sub": "A Glimpse into an Earlier Generation's Beauty Routine",
-    "per": "Early 20th century, c. 1920s–1940s",
-    "mat": "Tinplate, probably",
-    "f": "Weston, Massachusetts · Found November 25, 2026",
-    "d": [
-      "This embossed lid belonged to a milk glass cosmetic jar made for Leigh Chemist, a New York perfumer and toiletries company. Incorporated in 1915, the firm later operated a Fifth Avenue store, and its products included preparations for everyday skincare and grooming, likely including cold cream or vanishing cream, staples of early twentieth-century beauty routines. The lid still carries the company's name and flourished script logo.",
-      "Discovered beneath rocks in the woods of Weston, the lid preserves the company's identity long after the original jar disappeared. Leigh was later acquired by the Shulton Company in the mid-1940s, becoming part of a larger toiletries business. Though a small and unassuming household remnant, it offers a glimpse into the personal care products, commercial brands, and daily rituals of an earlier generation."
-    ],
-    "video": "https://www.youtube.com/shorts/4C51Vhz1-oM",
-    "photos": [
-      {
-        "src": "lid-found.jpg",
-        "tag": "As found",
-        "full": 1,
-        "cap": "The lid fresh from the ground, before cleaning",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "gal": [
-      {
-        "src": "lid-ref-1.webp",
-        "cap": "A Leigh Chemist & Perfumer tin from New York, bearing the company's crest",
-        "credit": "Luxechicago (eBay)"
-      },
-      {
-        "src": "lid-ref-2.webp",
-        "cap": "A Leigh Chemist, New York, milk glass jar with its embossed metal lid",
-        "credit": "LlToyGame (Etsy)"
-      }
-    ],
-    "flat": [
-      {
-        "src": "lid-cleaned-front.webp",
-        "tag": "Front",
-        "cap": "The cleaned lid, outer face, embossed with the Leigh Chemist, New York name",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "lid-cleaned-back.webp",
-        "tag": "Back",
-        "cap": "The cleaned lid, inner face, showing the embossing in reverse",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "placeholder": "frame",
-    "model": "lid.glb",
-    "inches": 2.25,
-    "exp": 0.45,
-    "x": -1.2,
-    "ry": 0.1,
-    "tilt": -0.9,
-    "z": 0.15
-  },
-  {
-    "n": "Conestoga-Style Harness Bell",
-    "sub": "The Sound of an Earlier Rural Landscape",
-    "per": "19th century, c. 1800–1900",
-    "mat": "Copper alloy, probably tombac",
-    "f": "Middleborough, Massachusetts · Found November 4, 2025",
-    "photos": [
-      {
-        "src": "bell-found.jpg",
-        "tag": "As found",
-        "full": 1,
-        "cap": "The bell as found, held in the hand just after recovery",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "video": "https://youtube.com/shorts/yEIQ5PHxqI8",
-    "gal": [
-      {
-        "src": "bell-ref-1.webp",
-        "cap": "Farmer John Shreiner and his Conestoga wagon with a team of horses, Lancaster County, Pennsylvania, c. 1910",
-        "credit": "Uncharted Lancaster"
-      },
-      {
-        "src": "bell-ref-2.webp",
-        "cap": "A team of horses in harness beside a covered Conestoga-style wagon and a barn, in an undated historic photograph",
-        "credit": "Uncharted Lancaster"
-      },
-      {
-        "src": "bell-ref-3.webp",
-        "cap": "A set of five harness bells on an iron frame, displayed with period harness and wagons; the partly visible tag appears to read A. Hersh, New Danville, late 1800s",
-        "credit": "Uncharted Lancaster"
-      },
-      {
-        "src": "bell-ref-4.webp",
-        "cap": "A restored Conestoga wagon with its blue body, red running gear and canvas cover",
-        "credit": "Uncharted Lancaster"
-      }
-    ],
-    "d": [
-      "Often called a Conestoga bell, this small harness bell was made for the harness of working horses. Bells of this type were commonly associated with freight-wagon teams, whose ringing announced an approaching wagon, though similar bells also hung on farm animals, so its exact use is uncertain. Its body appears to be tombac, a copper-zinc alloy, while the iron clapper that once produced its sound is missing, likely lost to corrosion.",
-      "Found on an old farm property in Middleborough, Massachusetts, the bell recalls a time when horses were essential to agricultural and commercial life. Its association with Conestoga wagons also evokes the teamsters who drove them, and the expression \"I'll be there with bells on.\" Whether it accompanied a freight wagon or a local farm team, it represents the sounds and working animals of an earlier rural landscape."
-    ],
-    "flat": [
-      {
-        "src": "bell-cleaned-side.webp",
-        "tag": "Side",
-        "cap": "The bell from the side, showing the cast lug and the incised line above the lip",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "bell-cleaned-underside.webp",
-        "tag": "Underside",
-        "cap": "Looking up into the bell, where the iron clapper once hung",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "model": "bell.glb",
-    "inches": 2.0,
-    "exp": 0.38,
-    "placeholder": "bell",
-    "x": 1.2,
-    "ry": 0,
-    "z": 0.15
-  },
-  {
-    "n": "Wilson No. 3 Wooden Golf Club Sole Plate",
-    "sub": "A Remnant of Mid-Century Wooden Golf Clubs",
-    "per": "Mid-20th century, c. 1950–1979",
-    "mat": "Brass, probably",
-    "f": "Sherborn, Massachusetts · Found November 22, 2026",
-    "d": [
-      "This brass sole plate belonged to a Wilson No. 3 wooden golf club, traditionally known as a three-wood. Screwed to the underside of the wooden clubhead, the butterfly-shaped plate protected the wood from repeated contact with the ground. Wilson Sporting Goods was a leading American golf equipment manufacturer, producing wooden clubs with metal sole plates throughout the mid-twentieth century. The unusual \"SALVAGE\" stamp may have marked factory-rejected or discounted stock, though its precise meaning remains uncertain.",
-      "Discovered along the aqueduct in Sherborn, the plate is a small remnant of an earlier sporting landscape. Wooden-headed clubs were once commonplace on American golf courses, before metal woods transformed the game. Though the wooden head and shaft have disappeared, this surviving piece preserves the manufacturer's name and a glimpse of the equipment used by an earlier generation of golfers."
-    ],
-    "video": "https://youtube.com/shorts/3_I6jNDmh-I",
-    "photos": [
-      {
-        "src": "golf-plate-found.jpg",
-        "tag": "As found",
-        "full": 1,
-        "cap": "The sole plate fresh from the ground, before cleaning",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "gal": [
-      {
-        "src": "golf-plate-ref-1.webp",
-        "cap": "Wilson 4300 woods, a No. 1 and a No. 3, with sole plates stamped in the same style",
-        "credit": "PicClick"
-      },
-      {
-        "src": "golf-plate-ref-2.webp",
-        "cap": "The face of a vintage wooden club head, showing its grooved red insert",
-        "credit": "North East Treasure Hunters (eBay)"
-      },
-      {
-        "src": "golf-plate-ref-3.webp",
-        "cap": "Wilson Nos. 5, 3 and 1 woods, their metal sole plates held on by four screws",
-        "credit": "North East Treasure Hunters (eBay)"
-      },
-      {
-        "src": "golf-plate-ref-4.webp",
-        "cap": "A Wilson No. 3 wood with its four-screw sole plate, stamped with the Wilson name and club number",
-        "credit": "Play It Again Sports"
-      }
-    ],
-    "flat": [
-      {
-        "src": "golf-plate-cleaned-front.webp",
-        "tag": "Front",
-        "cap": "The sole plate's stamped face, with the Wilson name, a number, the club number 3 and the word SALVAGE",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "golf-plate-cleaned-back.webp",
-        "tag": "Back",
-        "cap": "The reverse face, plain apart from a patch of corrosion",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "placeholder": "frame",
-    "model": "golf-plate.glb",
-    "real": 2.5,
-    "inches": 2.62,
-    "exp": 0.45,
-    "x": 2.15,
-    "ry": 0.1,
-    "tilt": -0.9,
-    "z": 0.15
-  },
-  {
-    "n": "Eley Brothers 12-Bore Pinfire Shotgun Cartridge",
-    "sub": "A Victorian Shotshell from an Earlier Age of Hunting",
-    "per": "Mid-to-late 19th century, c. 1866–1874",
-    "mat": "Brass, probably",
-    "f": "Wellesley, Massachusetts · Found May 5, 2026",
-    "d": [
-      "This 12-bore pinfire shotgun cartridge was manufactured by Eley Brothers, one of Britain's leading ammunition makers. Pinfire cartridges were an important advance in firearms technology, allowing hunters to load self-contained ammunition into breech-loading shotguns. Unlike modern cartridges, a projecting metal pin was struck by the firearm's hammer to ignite the internal percussion cap. Eley was making pinfire shotshells by 1860, and this example's ELEY BROS LONDON head stamp is consistent with cartridges produced between 1866 and 1874.",
-      "Found in the woods of Wellesley, this early cartridge offers a glimpse into the area's sporting past. Shotgun cartridge remains turn up throughout Greater Boston's former hunting grounds, but most are far more recent. This pinfire example belongs to an earlier generation of ammunition, predating the widespread adoption of modern centerfire cartridges."
-    ],
-    "video": "https://www.youtube.com/shorts/R7EzYCW7DOI",
-    "photos": [
-      {
-        "src": "cartridge-found.jpg",
-        "tag": "As found",
-        "full": 1,
-        "cap": "The cartridge fresh from the ground, before cleaning",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "gal": [
-      {
-        "src": "cartridge-ref-1.webp",
-        "cap": "Intact pinfire shotgun cartridges, showing the brass heads, projecting pins and paper cases",
-        "credit": "Horse Soldier"
-      },
-      {
-        "src": "cartridge-ref-2.webp",
-        "cap": "A pinfire cartridge seated in the breech of a double-barreled shotgun, its pin projecting upward",
-        "credit": "HL Publishing"
-      },
-      {
-        "src": "cartridge-ref-3.webp",
-        "cap": "A pinfire shotgun displayed with period cartridges, a cartridge box and a reloading tool",
-        "credit": "Aaron Newcomer"
-      },
-      {
-        "src": "cartridge-ref-4.webp",
-        "cap": "A box of Eley Bros. gas-tight pin-fire cartridge cases, London, with cases beside it",
-        "credit": "Aaron Newcomer"
-      },
-      {
-        "src": "cartridge-ref-5.webp",
-        "cap": "A 16-gauge Eley Bros., London pinfire head, stamped in the same style as this 12-bore",
-        "credit": "Aaron Newcomer"
-      }
-    ],
-    "flat": [
-      {
-        "src": "cartridge-cleaned-front.webp",
-        "tag": "Head",
-        "cap": "The cartridge head, stamped ELEY BROS LONDON around the gauge number 12",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "cartridge-cleaned-inside.webp",
-        "tag": "Interior",
-        "cap": "The open end, showing the remains of the wad inside the brass head",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "cartridge-cleaned-side.webp",
-        "tag": "Side",
-        "cap": "Side profile of the head, with the firing pin projecting from the top",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "placeholder": "frame",
-    "model": "cartridge.glb",
-    "real": 1.07,
-    "inches": 1.13,
-    "exp": 0.45,
-    "ry": 0.1,
-    "tilt": -0.9,
-    "tray": 1
-  },
-  {
-    "n": "Parasol Runner",
-    "sub": "A Small Part from a Fashionable Parasol",
-    "per": "Late 19th to early 20th century, c. 1880–1925",
-    "mat": "Iron or steel, probably",
-    "f": "Waltham, Massachusetts · Found July 25, 2026",
-    "d": [
-      "This iron or steel ring is a parasol runner, the sliding collar on a parasol's central shaft. Small tabs around its rim once held the stretchers, the thin struts linking the runner to the ribs, so that pushing it upward opened the canopy and pulling it down folded the parasol closed. Parasols were common accessories in the late nineteenth century, carried to shade the skin, since pale complexions were widely taken as a sign of leisure.",
-      "Discovered along the Charles River in Waltham, the runner is all that remains of an accessory that fell from fashion. By the late 1920s, changing tastes increasingly favored tanned skin, and the parasol faded from everyday life. Its fabric, ribs and handle have long since decayed, leaving only this small ring of metal."
-    ],
-    "video": "https://www.youtube.com/shorts/x6nbJpot03s",
-    "photos": [
-      {
-        "src": "parasol-runner-found.jpg",
-        "tag": "As found",
-        "full": 1,
-        "cap": "The runner fresh from the ground, before cleaning",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "gal": [
-      {
-        "src": "parasol-runner-ref-1.webp",
-        "cap": "A lace parasol opened to show its ribs and stretchers meeting at the central shaft",
-        "credit": "Adventures in Dance"
-      },
-      {
-        "src": "parasol-runner-ref-2.webp",
-        "cap": "A page of parasols and umbrellas from an 1890 Bloomingdale Brothers price list",
-        "credit": "Click Americana"
-      },
-      {
-        "src": "parasol-runner-ref-3.webp",
-        "cap": "A woman sheltering beneath a parasol in a late 19th-century painting",
-        "credit": "John Singer Sargent"
-      },
-      {
-        "src": "parasol-runner-ref-4.webp",
-        "cap": "An Edwardian studio portrait with a lace parasol",
-        "credit": "Arlene McKnight (Pinterest)"
-      },
-      {
-        "src": "parasol-runner-ref-5.webp",
-        "cap": "A woman shading herself with a parasol on a country path in the early 1900s",
-        "credit": "Elisa Braden (Facebook)"
-      }
-    ],
-    "flat": [
-      {
-        "src": "parasol-runner-cleaned-front.webp",
-        "tag": "Front",
-        "cap": "The stepped, ring-shaped face, with its keyhole-shaped opening",
-        "credit": "Greater Boston Relic Recovery"
-      },
-      {
-        "src": "parasol-runner-cleaned-back.webp",
-        "tag": "Back",
-        "cap": "The reverse face, showing the small tabs around its rim",
-        "credit": "Greater Boston Relic Recovery"
-      }
-    ],
-    "placeholder": "frame",
-    "model": "parasol-runner.glb",
-    "real": 0.75,
-    "inches": 0.77,
-    "exp": 0.45,
-    "ry": 0.1,
-    "tilt": -0.9,
-    "tray": 1
-  }
+ {
+  "n": "1972 Massachusetts Motorcycle License Plate",
+  "sub": "An Echo of Massachusetts Motorcycling in the 1970s",
+  "per": "Late 20th century, 1972",
+  "mat": "Aluminum",
+  "f": "Brookline, Massachusetts · Found March 18, 2026",
+  "d": [
+   "Issued by the Commonwealth of Massachusetts in 1972, this motorcycle registration plate carries raised red characters on a light background. The stacked W and X prefix, with an X as its second letter, fits the state's motorcycle series, while \"MASS 72\" marks the year of issue. Its embossed construction and four mounting slots reflect a practical design, and the red lettering remains clearly visible beneath the weathered finish.",
+   "Found in the woods of Brookline, the plate is a small reminder of a time when motorcycles were becoming an increasingly familiar part of American life. In 1972, Massachusetts issued plates in a red-and-white design, with the registration number and year embossed on the plate itself. Once fastened to a motorcycle on the roads of the Commonwealth, this plate has outlasted the vehicle it identified."
+  ],
+  "gal": [
+   {
+    "src": "plate-ref-1.webp",
+    "cap": "Honda advertisement, “What’s your pleasure?”, showing the company’s 1972 Trail, Motosport, Super Sport and Scrambler motorcycles",
+    "credit": "Yamaha Mini Parts (eBay)"
+   },
+   {
+    "src": "plate-ref-2.webp",
+    "cap": "Honda’s “Your move. 1972.” poster, illustrating its full motorcycle lineup for the year",
+    "credit": "Yamaha Mini Parts (eBay)"
+   },
+   {
+    "src": "plate-ref-3.webp",
+    "cap": "A 1972 Honda CB450",
+    "credit": "Ionic Motorbike Auctions"
+   },
+   {
+    "src": "plate-ref-4.webp",
+    "cap": "A 1972 Honda SL350 Motosport",
+    "credit": "Motorcycle Classics"
+   },
+   {
+    "src": "plate-ref-5.webp",
+    "cap": "A 1972 Honda CB350 Four",
+    "credit": "Throttlestop"
+   }
+  ],
+  "placeholder": "frame",
+  "flat": [
+   {
+    "src": "plate-cleaned-front.webp",
+    "tag": "Front",
+    "cap": "The cleaned plate, front face, showing the raised red characters",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "plate-cleaned-back.webp",
+    "tag": "Back",
+    "cap": "The cleaned plate, reverse face, showing the embossed characters from behind",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "model": "plate.glb",
+  "inches": 7,
+  "exp": 0.4,
+  "x": -2.35,
+  "lift": 0.72,
+  "ry": 0.18,
+  "tilt": -0.12,
+  "back": 1
+ },
+ {
+  "n": "Ox Shoe",
+  "sub": "A Relic of Wellesley's Farming Past",
+  "per": "19th century, c. 1800–1860",
+  "mat": "Iron, probably wrought",
+  "f": "Wellesley, Massachusetts (then West Needham) · Found November 12, 2026",
+  "d": [
+   "Found just off a trail in what is now woodland, this heavily corroded ox shoe offers a glimpse of Wellesley's agricultural past. Before the landscape became familiar as today's patchwork of neighborhoods and forests, much of the area was working farmland. Oxen were indispensable to New England farmers, hauling timber, moving heavy loads, and dragging stones cleared from fields to build the stone walls that still cross the countryside.",
+   "The shoe's deeply pitted surface and patches of surviving iron corrosion reflect its long burial in the ground. Cleaning has revealed more of its original shape and the features by which it was fitted to an ox's cloven hoof. It is a small but tangible reminder of the animals, labor, and everyday work that helped shape the landscape around us."
+  ],
+  "video": "https://youtube.com/shorts/YiCC6mjXuG8",
+  "photos": [
+   {
+    "src": "ox-shoe-found-1.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The ox shoe fresh from the ground, front face, before cleaning",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "ox-shoe-cleaned-1.webp",
+    "tag": "Cleaned",
+    "cap": "The ox shoe after cleaning, front face",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "ox-shoe-found-2.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The ox shoe fresh from the ground, reverse face, before cleaning",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "ox-shoe-cleaned-2.webp",
+    "tag": "Cleaned",
+    "cap": "The ox shoe after cleaning, reverse face, showing the raised rim and curved profile",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "gal": [
+   {
+    "src": "ox-shoe-ref-1.jpg",
+    "cap": "Painting of an ox held in a shoeing frame while a farrier works on its hooves",
+    "credit": "The Living Rock Studios"
+   },
+   {
+    "src": "ox-shoe-ref-2.jpg",
+    "cap": "Corroded iron ox shoes, photographed with a centimeter scale",
+    "credit": "National Museum of the American Indian"
+   },
+   {
+    "src": "ox-shoe-ref-3.jpg",
+    "cap": "A matched pair of ox shoes, one made for each side of the cloven hoof",
+    "credit": "McClung Museum of Natural History & Culture"
+   },
+   {
+    "src": "ox-shoe-ref-4.jpg",
+    "cap": "Ox shoes being nailed onto a hoof",
+    "credit": "Well Looka Here with Carmen Legge"
+   },
+   {
+    "src": "ox-shoe-ref-5.jpg",
+    "cap": "A pair of ox shoes mounted on a board beside a typed museum note",
+    "credit": "The Portal to Texas History"
+   }
+  ],
+  "model": "ox-shoe.glb",
+  "modelHi": "ox-shoe-hi.glb",
+  "inches": 4.5,
+  "exp": 0.42,
+  "x": -1.3,
+  "ry": 0,
+  "back": 1
+ },
+ {
+  "n": "Disston & Sons Handsaw Blade",
+  "sub": "A Surviving Blade from a Famous Philadelphia Sawmaker",
+  "per": "Late 19th century, c. 1871–1875",
+  "mat": "Steel",
+  "f": "Wellesley, Massachusetts · Found October 27, 2026",
+  "d": [
+   "This heavily worn blade belonged to a handsaw made by H. Disston & Sons, one of America's leading sawmakers. Its medallion and brass screws identify it as a product of approximately 1871 to 1875, when the Philadelphia firm was expanding under the Disston family. The blade was filed with about five points per inch in a coarse rip pattern, designed for cutting along the grain of wood. Its rounded tip suggests it was altered or repaired during its working life.",
+   "Found in the woods of Wellesley, near the former Boulder Brook Farm, this blade may have spent its final working years doing demanding jobs around the area's agricultural properties. The handle is gone and the steel has surrendered to decades in the soil, leaving behind a reminder of the tools that helped build and maintain an earlier rural landscape."
+  ],
+  "video": "https://youtube.com/shorts/W1z50gZKJa8",
+  "photos": [
+   {
+    "src": "disston-saw-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The blade fresh from the ground, before cleaning",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "gal": [
+   {
+    "src": "disston-saw-ref-1.webp",
+    "cap": "An aerial view of the Disston saw works in Philadelphia",
+    "credit": "Tacony Historical Society"
+   },
+   {
+    "src": "disston-saw-ref-2.webp",
+    "cap": "Henry Disston (1819–1878), founder of the company",
+    "credit": "Disstonian Institute"
+   },
+   {
+    "src": "disston-saw-ref-3.webp",
+    "cap": "Later Disston medallions, from 1878 to 1888, shown for comparison",
+    "credit": "Disstonian Institute"
+   },
+   {
+    "src": "disston-saw-ref-4.webp",
+    "cap": "A complete Disston No. 7 handsaw from the early 1870s, with its wooden handle and brass hardware",
+    "credit": "Disstonian Institute"
+   }
+  ],
+  "flat": [
+   {
+    "src": "disston-saw-cleaned-front.webp",
+    "tag": "Front",
+    "cap": "The medallion side, with its brass medallion and three screws near the handle end",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "disston-saw-cleaned-medallion.webp",
+    "tag": "Medallion",
+    "cap": "A close view of the medallion side, showing the H. Disston & Sons medallion and the heads of the screws",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "placeholder": "frame",
+  "model": "disston-saw.glb",
+  "real": 18,
+  "inches": 18,
+  "exp": 0.45,
+  "x": 0.0,
+  "back": 1,
+  "lift": 1.05,
+  "pdy": 0.36
+ },
+ {
+  "n": "Ford Model T Front Hubcap",
+  "sub": "A Small Piece of the Automobile Age",
+  "per": "Early 20th century, c. 1912–1916",
+  "mat": "Brass, probably",
+  "f": "Weston, Massachusetts · Found June 3, 2025",
+  "d": [
+   "Bearing the familiar Ford script and the words \"Made in U.S.A.,\" this hubcap is characteristic of the early Model T era, in a style introduced around 1912. Screwed onto the wheel hub, it kept dirt out and grease in, and when discovered it still held its old grease, a remarkable trace of its original purpose. Cleaning has since revealed the stamped lettering and worn surface beneath.",
+   "Found in a small Weston park, the hubcap recalls a period when the automobile was beginning to reshape American life. Introduced in 1908, the Model T brought motoring within reach of a growing public. Weston recorded its first automobile in 1900, and in the decades that followed the car helped transform the town from a rural, estate community into the suburb we recognize today."
+  ],
+  "video": "https://youtube.com/shorts/7ABuh7Qv67s",
+  "photos": [
+   {
+    "src": "hubcap-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The hubcap fresh from the ground, with the Ford script still under the dirt",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "hubcap-cleaned.webp",
+    "tag": "Cleaned",
+    "cap": "The cap after cleaning, showing the stamped Ford script and “Made in U.S.A.”",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "gal": [
+   {
+    "src": "hubcap-ref-1.jpg",
+    "cap": "A Model T wheel hub fitted with a polished Ford hub cap",
+    "credit": "Model T Ford Fix"
+   },
+   {
+    "src": "hubcap-ref-2.jpg",
+    "cap": "Four polished Model T hub caps bearing the Ford script",
+    "credit": "Iron Trap Garage"
+   },
+   {
+    "src": "hubcap-ref-3.jpg",
+    "cap": "Illustrated parts plate of Model T wheels and hardware, including a Ford hub cap",
+    "credit": "Model T Ford Fix"
+   },
+   {
+    "src": "hubcap-ref-4.jpg",
+    "cap": "A Model T touring car with a brass radiator",
+    "credit": "Classic Auto Mall"
+   },
+   {
+    "src": "hubcap-ref-5.jpg",
+    "cap": "A period Ford brochure showing the Touring, Fordor Sedan, Runabout and Coupe",
+    "credit": "MotorCities"
+   }
+  ],
+  "model": "model-t-hubcap.glb",
+  "modelHi": "model-t-hubcap-hi.glb",
+  "native": 1,
+  "exp": 0.45,
+  "x": 0.6,
+  "ry": 0,
+  "back": 1
+ },
+ {
+  "n": "Traveling Teller Coin Bank",
+  "sub": "A Savings Habit Kept Under a Local Bank's Name",
+  "per": "Early 20th century, c. 1920s–1930s",
+  "mat": "Plated metal, alloy unconfirmed",
+  "mfr": "Earl Service for Banks · Melrose, Massachusetts",
+  "f": "Wellesley, Massachusetts · Found January 23, 2026",
+  "gal": [
+   {
+    "src": "bank-ref-1.jpg",
+    "cap": "342 Washington Street, built in 1928 for the Wellesley Trust Company and designed by Benjamin Proctor Jr., shown here in 1974 with its Norfolk County Trust Company signage",
+    "credit": "Wellesley Historical Society Photograph Collection, photograph by B. Bucknam"
+   },
+   {
+    "src": "bank-ref-2.webp",
+    "cap": "The Townsman, November 9, 1928: \"Trust Company's New Quarters Ready Dec. First,\" with the new building's vault reinforcement under construction",
+    "credit": "The Townsman, Wellesley, Mass., November 9, 1928"
+   }
+  ],
+  "d": [
+   "Bearing the name of the Wellesley Trust Company, this registering coin bank was manufactured by Earl Service for Banks of Melrose, Massachusetts. Separate compartments for different coin denominations and graduated markings let the owner calculate the accumulated value. Patented by Donald F. Earl in 1929, it reflects an era when banks encouraged personal saving through practical, institution-branded devices.",
+   "Found near a pond in Wellesley, this small object recalls the history of local banking. Established in 1923, the Wellesley Trust Company operated from the DeFazio Block before moving into its purpose-built building at Washington Street and Abbott Road in 1928. It served the community for four decades before consolidating with Norfolk County Trust Company in 1963, and this bank preserves a tangible connection to that once-independent institution."
+  ],
+  "photos": [
+   {
+    "src": "bank-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The bank's lid plate as found, still crusted with frost and soil",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "bank-cleaned-side.webp",
+    "tag": "Cleaned · side",
+    "cap": "The cleaned bank from the side, showing the coin slots and graduated scales for quarters, dimes, nickels and halves",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "bank-cleaned-top.webp",
+    "tag": "Cleaned · top",
+    "cap": "The cleaned lid plate, reading Wellesley Trust Company, Wellesley Hills, Mass.",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "bank-cleaned-open.webp",
+    "tag": "Cleaned · opened",
+    "cap": "The bank opened, with its base lifted off to show the coin tubes inside",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "video": "https://www.youtube.com/shorts/R7ED36yA2T0",
+  "model": "bank.glb",
+  "modelHi": "bank-hi.glb",
+  "inches": 3.5,
+  "exp": 0.3,
+  "x": 1.55,
+  "ry": 0,
+  "back": 1
+ },
+ {
+  "n": "General Electric Novalux Series Transformer Plate",
+  "sub": "A Fragment of the Early Electric Streetlight Era",
+  "per": "Early 20th century, c. 1920–1935",
+  "mat": "Brass",
+  "f": "Wellesley, Massachusetts · Found July 5, 2026",
+  "d": [
+   "This identification plate belonged to a General Electric Novalux series transformer, equipment used in early ornamental street-lighting systems. In the early twentieth century, many municipal streetlights ran on high-voltage series circuits, which required transformers to isolate each fixture and adapt the current for its lamp. The plate records a 10,500-volt series circuit and a lamp rated at 6,000 to 10,000 lumens.",
+   "Discovered along Wellesley's Crosstown Trail, the plate has an interesting local connection. Ornamental lantern-style streetlights are documented along Washington Street near the Charles River as early as 1929, during the era this equipment was made. Wellesley's surviving tradition of decorative street lighting offers a reminder of this transformation in everyday infrastructure. Though only a small identification plate remains, it represents the electrical engineering behind the illuminated streets of an earlier generation."
+  ],
+  "video": "https://www.youtube.com/shorts/0vokocM8zBU",
+  "photos": [
+   {
+    "src": "transformer-found-dry.jpg",
+    "tag": "As found · dry",
+    "full": 1,
+    "cap": "The plate fresh from the ground while still dry, its lettering barely legible",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "transformer-found-wet.jpg",
+    "tag": "As found · wet",
+    "full": 1,
+    "cap": "The same plate once wet, revealing the lettering and the General Electric monogram",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "gal": [
+   {
+    "src": "transformer-ref-1.webp",
+    "cap": "General Electric catalogue page showing Form 12 Novalux ornamental street-lighting units",
+    "credit": "Lighting Gallery"
+   },
+   {
+    "src": "transformer-ref-2.webp",
+    "cap": "General Electric catalogue page describing the Form 23A Novalux lantern unit",
+    "credit": "Lighting Gallery"
+   },
+   {
+    "src": "transformer-ref-3.webp",
+    "cap": "A restored vintage ornamental street lantern with textured glass panels",
+    "credit": "Bird Studio Inc. (Instagram)"
+   },
+   {
+    "src": "transformer-ref-4.webp",
+    "cap": "Two vintage ornamental street lanterns, one retaining its original green patina",
+    "credit": "Bird Studio Inc. (Instagram)"
+   },
+   {
+    "src": "transformer-ref-5.webp",
+    "cap": "Novalux lamps along Washington Street (Route 16) in Wellesley",
+    "credit": "Google Maps"
+   }
+  ],
+  "flat": [
+   {
+    "src": "transformer-cleaned-front.webp",
+    "tag": "Front",
+    "cap": "The cleaned plate, front face, reading Novalux Series Transformer and General Electric Co.",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "transformer-cleaned-back.webp",
+    "tag": "Back",
+    "cap": "The cleaned plate, reverse face",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "placeholder": "frame",
+  "model": "transformer-plate.glb",
+  "inches": 3,
+  "exp": 0.45,
+  "x": 2.5,
+  "lift": 0.85,
+  "ry": 0.12,
+  "tilt": -0.1,
+  "back": 1
+ },
+ {
+  "n": "Colonial Shoe Buckle Frame",
+  "sub": "A Familiar Fastener from Colonial New England",
+  "per": "Mid-to-late 18th century, c. 1750–1800",
+  "mat": "Copper alloy, probably brass",
+  "f": "Newton, Massachusetts · Found March 16, 2025",
+  "d": [
+   "Recovered from the woods of Newton, this curved metal frame once formed the decorative centerpiece of an eighteenth-century shoe buckle. Long before sewn-in laces became commonplace, detachable buckles secured the leather straps, or latchets, of everyday footwear. Worn by men, women, and children, they were both practical fasteners and expressions of personal fashion, ranging from simple everyday fittings to elaborate displays of wealth and status.",
+   "The surviving frame is copper alloy, probably brass, and its central fastening assembly is missing. This mechanism, the chape, included iron or steel parts that held the tongue used to secure the shoe; only the frame and small attachment points remain. The buckle recalls a time when Newton was a collection of colonial villages and farms, and an ordinary article of dress was also an expression of style."
+  ],
+  "photos": [
+   {
+    "src": "buckle-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The buckle frame as found, held up at the dig site",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "gal": [
+   {
+    "src": "buckle-ref-1.jpg",
+    "cap": "Diagram naming the parts of a shoe buckle: frame, chape, pin, tongue and spike",
+    "credit": "Cloverfields Preservation Foundation"
+   },
+   {
+    "src": "buckle-ref-2.jpg",
+    "cap": "A recovered rectangular shoe buckle retaining its chape, tongue and spikes",
+    "credit": "RelicRiley"
+   },
+   {
+    "src": "buckle-ref-3.jpg",
+    "cap": "A rectangular buckle with engraved decoration and its fastening intact, shown with two smaller recovered buckles",
+    "credit": "ArchaicAxolotl"
+   },
+   {
+    "src": "buckle-ref-4.jpg",
+    "cap": "A recovered buckle with a patterned border and surviving fastening parts",
+    "credit": "Garrett Metal Detectors"
+   },
+   {
+    "src": "buckle-ref-5.jpg",
+    "cap": "Leather shoes of the period style fitted with decorative buckles",
+    "credit": "Crazy Crow"
+   }
+  ],
+  "placeholder": "frame",
+  "flat": [
+   {
+    "src": "buckle-cleaned-front.webp",
+    "tag": "Front",
+    "cap": "The cleaned buckle frame, front face, showing the molded scrollwork",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "buckle-cleaned-back.webp",
+    "tag": "Back",
+    "cap": "The cleaned buckle frame, reverse face, showing the tooled finish",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "model": "buckle.glb",
+  "inches": 1.75,
+  "exp": 0.22,
+  "x": -2.3,
+  "ry": 0.2,
+  "tilt": 1.0,
+  "z": 0.15
+ },
+ {
+  "n": "Leigh Chemist Milk Glass Jar Lid",
+  "sub": "A Glimpse into an Earlier Generation's Beauty Routine",
+  "per": "Early 20th century, c. 1920s–1940s",
+  "mat": "Tinplate, probably",
+  "f": "Weston, Massachusetts · Found November 25, 2026",
+  "d": [
+   "This embossed lid belonged to a milk glass cosmetic jar made for Leigh Chemist, a New York perfumer and toiletries company. Incorporated in 1915, the firm later operated a Fifth Avenue store, and its products included preparations for everyday skincare and grooming, likely including cold cream or vanishing cream, staples of early twentieth-century beauty routines. The lid still carries the company's name and flourished script logo.",
+   "Discovered beneath rocks in the woods of Weston, the lid preserves the company's identity long after the original jar disappeared. Leigh was later acquired by the Shulton Company in the mid-1940s, becoming part of a larger toiletries business. Though a small and unassuming household remnant, it offers a glimpse into the personal care products, commercial brands, and daily rituals of an earlier generation."
+  ],
+  "video": "https://www.youtube.com/shorts/4C51Vhz1-oM",
+  "photos": [
+   {
+    "src": "lid-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The lid fresh from the ground, before cleaning",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "gal": [
+   {
+    "src": "lid-ref-1.webp",
+    "cap": "A Leigh Chemist & Perfumer tin from New York, bearing the company's crest",
+    "credit": "Luxechicago (eBay)"
+   },
+   {
+    "src": "lid-ref-2.webp",
+    "cap": "A Leigh Chemist, New York, milk glass jar with its embossed metal lid",
+    "credit": "LlToyGame (Etsy)"
+   }
+  ],
+  "flat": [
+   {
+    "src": "lid-cleaned-front.webp",
+    "tag": "Front",
+    "cap": "The cleaned lid, outer face, embossed with the Leigh Chemist, New York name",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "lid-cleaned-back.webp",
+    "tag": "Back",
+    "cap": "The cleaned lid, inner face, showing the embossing in reverse",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "placeholder": "frame",
+  "model": "lid.glb",
+  "inches": 2.25,
+  "exp": 0.45,
+  "x": -1.2,
+  "ry": 0.1,
+  "tilt": -0.9,
+  "z": 0.15
+ },
+ {
+  "n": "Tootsietoy Toy Warship",
+  "sub": "A Child's Toy Warship from Chicago's Dowst Company",
+  "per": "Early to mid 20th century, c. 1930s–1940s",
+  "mat": "Die-cast metal, probably zinc alloy",
+  "f": "Newton, Massachusetts · Found March 16, 2025",
+  "photos": [
+   {
+    "src": "boat-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The warship as found, held in the hand just after recovery",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "gal": [
+   {
+    "src": "boat-ref-1.webp",
+    "cap": "A similar Tootsietoy warship, cleaned, with its gray paint and red details",
+    "credit": "North East Treasure Hunters"
+   },
+   {
+    "src": "boat-ref-2.webp",
+    "cap": "The underside of a similar example, with the TOOTSIETOY name cast into the hull",
+    "credit": "North East Treasure Hunters"
+   },
+   {
+    "src": "boat-ref-3.webp",
+    "cap": "The stern underside of a similar example, marked UNITED STATES OF AMERICA",
+    "credit": "North East Treasure Hunters"
+   }
+  ],
+  "d": [
+   "This miniature warship was made by Tootsietoy, the American toy brand of Chicago's Dowst Manufacturing Company. Dowst began making small metal toys in the early twentieth century, and the Tootsietoy name was registered as a trademark in 1924, apparently after a granddaughter nicknamed \"Toots.\" By the 1930s the company was die-casting its toys in Zamak, a durable zinc alloy that allowed fine detail to be produced efficiently.",
+   "During World War II, Dowst turned to military work, making grenade and mine detonators as well as belt and parachute buckles. Found in the woods of Newton, this six-inch ship has lost most of its finish, though flecks of red paint survive among the corroded fittings. Its exact class is uncertain, but it preserves a small piece of American toy-making and childhood history."
+  ],
+  "model": "boat.glb",
+  "inches": 6,
+  "exp": 0.5,
+  "x": 0.0,
+  "ry": 1.5708,
+  "z": -0.1
+ },
+ {
+  "n": "Conestoga-Style Harness Bell",
+  "sub": "The Sound of an Earlier Rural Landscape",
+  "per": "19th century, c. 1800–1900",
+  "mat": "Copper alloy, probably tombac",
+  "f": "Middleborough, Massachusetts · Found November 4, 2025",
+  "photos": [
+   {
+    "src": "bell-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The bell as found, held in the hand just after recovery",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "video": "https://youtube.com/shorts/yEIQ5PHxqI8",
+  "gal": [
+   {
+    "src": "bell-ref-1.webp",
+    "cap": "Farmer John Shreiner and his Conestoga wagon with a team of horses, Lancaster County, Pennsylvania, c. 1910",
+    "credit": "Uncharted Lancaster"
+   },
+   {
+    "src": "bell-ref-2.webp",
+    "cap": "A team of horses in harness beside a covered Conestoga-style wagon and a barn, in an undated historic photograph",
+    "credit": "Uncharted Lancaster"
+   },
+   {
+    "src": "bell-ref-3.webp",
+    "cap": "A set of five harness bells on an iron frame, displayed with period harness and wagons; the partly visible tag appears to read A. Hersh, New Danville, late 1800s",
+    "credit": "Uncharted Lancaster"
+   },
+   {
+    "src": "bell-ref-4.webp",
+    "cap": "A restored Conestoga wagon with its blue body, red running gear and canvas cover",
+    "credit": "Uncharted Lancaster"
+   }
+  ],
+  "d": [
+   "Often called a Conestoga bell, this small harness bell was made for the harness of working horses. Bells of this type were commonly associated with freight-wagon teams, whose ringing announced an approaching wagon, though similar bells also hung on farm animals, so its exact use is uncertain. Its body appears to be tombac, a copper-zinc alloy, while the iron clapper that once produced its sound is missing, likely lost to corrosion.",
+   "Found on an old farm property in Middleborough, Massachusetts, the bell recalls a time when horses were essential to agricultural and commercial life. Its association with Conestoga wagons also evokes the teamsters who drove them, and the expression \"I'll be there with bells on.\" Whether it accompanied a freight wagon or a local farm team, it represents the sounds and working animals of an earlier rural landscape."
+  ],
+  "flat": [
+   {
+    "src": "bell-cleaned-side.webp",
+    "tag": "Side",
+    "cap": "The bell from the side, showing the cast lug and the incised line above the lip",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "bell-cleaned-underside.webp",
+    "tag": "Underside",
+    "cap": "Looking up into the bell, where the iron clapper once hung",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "model": "bell.glb",
+  "inches": 2.0,
+  "exp": 0.38,
+  "placeholder": "bell",
+  "x": 1.2,
+  "ry": 0,
+  "z": 0.15
+ },
+ {
+  "n": "Wilson No. 3 Wooden Golf Club Sole Plate",
+  "sub": "A Remnant of Mid-Century Wooden Golf Clubs",
+  "per": "Mid-20th century, c. 1950–1979",
+  "mat": "Brass, probably",
+  "f": "Sherborn, Massachusetts · Found November 22, 2026",
+  "d": [
+   "This brass sole plate belonged to a Wilson No. 3 wooden golf club, traditionally known as a three-wood. Screwed to the underside of the wooden clubhead, the butterfly-shaped plate protected the wood from repeated contact with the ground. Wilson Sporting Goods was a leading American golf equipment manufacturer, producing wooden clubs with metal sole plates throughout the mid-twentieth century. The unusual \"SALVAGE\" stamp may have marked factory-rejected or discounted stock, though its precise meaning remains uncertain.",
+   "Discovered along the aqueduct in Sherborn, the plate is a small remnant of an earlier sporting landscape. Wooden-headed clubs were once commonplace on American golf courses, before metal woods transformed the game. Though the wooden head and shaft have disappeared, this surviving piece preserves the manufacturer's name and a glimpse of the equipment used by an earlier generation of golfers."
+  ],
+  "video": "https://youtube.com/shorts/3_I6jNDmh-I",
+  "photos": [
+   {
+    "src": "golf-plate-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The sole plate fresh from the ground, before cleaning",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "gal": [
+   {
+    "src": "golf-plate-ref-1.webp",
+    "cap": "Wilson 4300 woods, a No. 1 and a No. 3, with sole plates stamped in the same style",
+    "credit": "PicClick"
+   },
+   {
+    "src": "golf-plate-ref-2.webp",
+    "cap": "The face of a vintage wooden club head, showing its grooved red insert",
+    "credit": "North East Treasure Hunters (eBay)"
+   },
+   {
+    "src": "golf-plate-ref-3.webp",
+    "cap": "Wilson Nos. 5, 3 and 1 woods, their metal sole plates held on by four screws",
+    "credit": "North East Treasure Hunters (eBay)"
+   },
+   {
+    "src": "golf-plate-ref-4.webp",
+    "cap": "A Wilson No. 3 wood with its four-screw sole plate, stamped with the Wilson name and club number",
+    "credit": "Play It Again Sports"
+   }
+  ],
+  "flat": [
+   {
+    "src": "golf-plate-cleaned-front.webp",
+    "tag": "Front",
+    "cap": "The sole plate's stamped face, with the Wilson name, a number, the club number 3 and the word SALVAGE",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "golf-plate-cleaned-back.webp",
+    "tag": "Back",
+    "cap": "The reverse face, plain apart from a patch of corrosion",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "placeholder": "frame",
+  "model": "golf-plate.glb",
+  "real": 2.5,
+  "inches": 2.62,
+  "exp": 0.45,
+  "x": 2.15,
+  "ry": 0.1,
+  "tilt": -0.9,
+  "z": 0.15
+ },
+ {
+  "n": "Eley Brothers 12-Bore Pinfire Shotgun Cartridge",
+  "sub": "A Victorian Shotshell from an Earlier Age of Hunting",
+  "per": "Mid-to-late 19th century, c. 1866–1874",
+  "mat": "Brass, probably",
+  "f": "Wellesley, Massachusetts · Found May 5, 2026",
+  "d": [
+   "This 12-bore pinfire shotgun cartridge was manufactured by Eley Brothers, one of Britain's leading ammunition makers. Pinfire cartridges were an important advance in firearms technology, allowing hunters to load self-contained ammunition into breech-loading shotguns. Unlike modern cartridges, a projecting metal pin was struck by the firearm's hammer to ignite the internal percussion cap. Eley was making pinfire shotshells by 1860, and this example's ELEY BROS LONDON head stamp is consistent with cartridges produced between 1866 and 1874.",
+   "Found in the woods of Wellesley, this early cartridge offers a glimpse into the area's sporting past. Shotgun cartridge remains turn up throughout Greater Boston's former hunting grounds, but most are far more recent. This pinfire example belongs to an earlier generation of ammunition, predating the widespread adoption of modern centerfire cartridges."
+  ],
+  "video": "https://www.youtube.com/shorts/R7EzYCW7DOI",
+  "photos": [
+   {
+    "src": "cartridge-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The cartridge fresh from the ground, before cleaning",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "gal": [
+   {
+    "src": "cartridge-ref-1.webp",
+    "cap": "Intact pinfire shotgun cartridges, showing the brass heads, projecting pins and paper cases",
+    "credit": "Horse Soldier"
+   },
+   {
+    "src": "cartridge-ref-2.webp",
+    "cap": "A pinfire cartridge seated in the breech of a double-barreled shotgun, its pin projecting upward",
+    "credit": "HL Publishing"
+   },
+   {
+    "src": "cartridge-ref-3.webp",
+    "cap": "A pinfire shotgun displayed with period cartridges, a cartridge box and a reloading tool",
+    "credit": "Aaron Newcomer"
+   },
+   {
+    "src": "cartridge-ref-4.webp",
+    "cap": "A box of Eley Bros. gas-tight pin-fire cartridge cases, London, with cases beside it",
+    "credit": "Aaron Newcomer"
+   },
+   {
+    "src": "cartridge-ref-5.webp",
+    "cap": "A 16-gauge Eley Bros., London pinfire head, stamped in the same style as this 12-bore",
+    "credit": "Aaron Newcomer"
+   }
+  ],
+  "flat": [
+   {
+    "src": "cartridge-cleaned-front.webp",
+    "tag": "Head",
+    "cap": "The cartridge head, stamped ELEY BROS LONDON around the gauge number 12",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "cartridge-cleaned-inside.webp",
+    "tag": "Interior",
+    "cap": "The open end, showing the remains of the wad inside the brass head",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "cartridge-cleaned-side.webp",
+    "tag": "Side",
+    "cap": "Side profile of the head, with the firing pin projecting from the top",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "placeholder": "frame",
+  "model": "cartridge.glb",
+  "real": 1.07,
+  "inches": 1.13,
+  "exp": 0.45,
+  "ry": 0.1,
+  "tilt": -0.9,
+  "tray": 1
+ },
+ {
+  "n": "Parasol Runner",
+  "sub": "A Small Part from a Fashionable Parasol",
+  "per": "Late 19th to early 20th century, c. 1880–1925",
+  "mat": "Iron or steel, probably",
+  "f": "Waltham, Massachusetts · Found July 25, 2026",
+  "d": [
+   "This iron or steel ring is a parasol runner, the sliding collar on a parasol's central shaft. Small tabs around its rim once held the stretchers, the thin struts linking the runner to the ribs, so that pushing it upward opened the canopy and pulling it down folded the parasol closed. Parasols were common accessories in the late nineteenth century, carried to shade the skin, since pale complexions were widely taken as a sign of leisure.",
+   "Discovered along the Charles River in Waltham, the runner is all that remains of an accessory that fell from fashion. By the late 1920s, changing tastes increasingly favored tanned skin, and the parasol faded from everyday life. Its fabric, ribs and handle have long since decayed, leaving only this small ring of metal."
+  ],
+  "video": "https://www.youtube.com/shorts/x6nbJpot03s",
+  "photos": [
+   {
+    "src": "parasol-runner-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The runner fresh from the ground, before cleaning",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "gal": [
+   {
+    "src": "parasol-runner-ref-1.webp",
+    "cap": "A lace parasol opened to show its ribs and stretchers meeting at the central shaft",
+    "credit": "Adventures in Dance"
+   },
+   {
+    "src": "parasol-runner-ref-2.webp",
+    "cap": "A page of parasols and umbrellas from an 1890 Bloomingdale Brothers price list",
+    "credit": "Click Americana"
+   },
+   {
+    "src": "parasol-runner-ref-3.webp",
+    "cap": "A woman sheltering beneath a parasol in a late 19th-century painting",
+    "credit": "John Singer Sargent"
+   },
+   {
+    "src": "parasol-runner-ref-4.webp",
+    "cap": "An Edwardian studio portrait with a lace parasol",
+    "credit": "Arlene McKnight (Pinterest)"
+   },
+   {
+    "src": "parasol-runner-ref-5.webp",
+    "cap": "A woman shading herself with a parasol on a country path in the early 1900s",
+    "credit": "Elisa Braden (Facebook)"
+   }
+  ],
+  "flat": [
+   {
+    "src": "parasol-runner-cleaned-front.webp",
+    "tag": "Front",
+    "cap": "The stepped, ring-shaped face, with its keyhole-shaped opening",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "parasol-runner-cleaned-back.webp",
+    "tag": "Back",
+    "cap": "The reverse face, showing the small tabs around its rim",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "placeholder": "frame",
+  "model": "parasol-runner.glb",
+  "real": 0.75,
+  "inches": 0.77,
+  "exp": 0.45,
+  "ry": 0.1,
+  "tilt": -0.9,
+  "tray": 1
+ }
 ];
