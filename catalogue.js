@@ -953,8 +953,8 @@ window.CATALOGUE = [
    }
   ],
   "d": [
-   "This is the metal back of a single earphone from a pair of Tower \"Scientific\" headphones, made by the Tower Mfg. Corp. of Boston and stamped \"Navy Type.\" Inside a case like this, a permanent magnet and a coil of fine wire sat close behind a thin iron diaphragm. Signal current from the radio flowed through the coil and made the diaphragm vibrate, so the earphone needed no power of its own, which suited the crystal sets of the day.",
-   "Found in the woods of Newton, the earphone is a small reminder of early radio, when hearing a broadcast meant wearing headphones. A period Tower advertisement priced the Scientific at $2.95, roughly $56 in today's money. \"Navy Type\" appears to be a model name rather than a record of naval use. Only this single earphone case was recovered."
+   "This is the metal back of a single earphone from a pair of Tower \"Scientific\" headphones, manufactured by the Tower Manufacturing Corporation of Boston and stamped \"Navy Type.\" Inside the complete earphone, a magnet and coil of fine wire worked together to vibrate a thin metal diaphragm, converting radio signals into sound. This design allowed listeners to hear broadcasts without a separate power supply, making headphones an essential part of early radio equipment.",
+   "In the 1920s, listening to the radio was often a solitary experience, with broadcasts heard through headphones rather than loudspeakers. A period advertisement priced Tower's Scientific model at $2.95, roughly $56 in today's money. Despite its \"Navy Type\" marking, the designation appears to identify a model rather than establish military use. Recovered in the woods of Newton, this surviving earphone case is a small remnant of early radio."
   ],
   "model": "earphone.glb",
   "inches": 1.8,
@@ -1007,8 +1007,8 @@ window.CATALOGUE = [
    }
   ],
   "d": [
-   "This stamped brass tag reads \"F. W. Farley, Maple Hill Farm,\" naming Frederick W. Farley, a Waltham farmer listed on Lincoln Street in a 1905 directory at age 46. A photograph of a Maple Hill Farm Dairy milk truck, lettered for milk and cream with the telephone number Waltham 1222, shows that the farm also sold dairy products. A tag like this was most likely fixed to a farm cart or milk wagon to name its owner, though its exact use is uncertain.",
-   "Found along a former rail yard in Newton, several miles from the farm, the tag raises the question of how it traveled. Rail lines served both Waltham and Newton, but the route this tag took is unknown. It survives as a small, personal record of a family farm that once worked the land of north Waltham."
+   "Stamped with the words \"F. W. Farley, Maple Hill Farm,\" this brass tag identifies a dairy farm operated by Frederick W. Farley of Waltham. A 1905 directory lists Farley on Lincoln Street, while a surviving photograph of a Maple Hill Farm Dairy truck, advertising milk and cream, confirms the farm's involvement in local dairy sales. The tag may have been attached to a farm cart or milk wagon to identify its owner, although its precise purpose is unknown.",
+   "Found near a former rail yard in Newton, several miles from Maple Hill Farm, the tag raises an unanswered question about how it arrived there. Rail lines served both Waltham and Newton, but its journey cannot be reconstructed. Small and easily overlooked, this piece of stamped brass preserves the name of a local farmer and his farm."
   ],
   "flat": [
    {
