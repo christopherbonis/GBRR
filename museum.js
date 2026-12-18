@@ -100,7 +100,7 @@ pane(W,H,0,H/2,D/2);pane(D,H,-W/2,H/2,0,PI/2);pane(D,H,W/2,H/2,0,PI/2);pane(W,D,
 const room=new T.Mesh(new T.CircleGeometry(16,64),new T.MeshStandardMaterial({color:0x0b0908,roughness:.5,metalness:.1}));room.rotation.x=-PI/2;room.position.y=-.9;room.receiveShadow=true;scene.add(room);
 
 scene.add(new T.HemisphereLight(0xffe6c0,0x1a120a,.4));
-[-2.3,0,2.3].forEach(x=>{const s=new T.SpotLight(0xffd8a0,1.5,0,.55,.7);s.position.set(x,4.2,1.4);s.target.position.set(x,0,-.1);s.castShadow=true;s.shadow.mapSize.set(1024,1024);s.shadow.bias=-.0004;scene.add(s,s.target)});
+[-2.3,0,2.3].forEach(x=>{const s=new T.SpotLight(0xffd8a0,1.5,0,.55,.7);s.position.set(x,4.2,1.4);s.target.position.set(x,0,-.1);s.castShadow=true;s.shadow.mapSize.set(2048,2048);s.shadow.bias=-.0004;scene.add(s,s.target)});
 
 /* concealed LED strips, wall wash and soft fill, like a real vitrine */
 const led=new T.MeshBasicMaterial({color:new T.Color(0xffe2b0).multiplyScalar(2.2)});
@@ -115,8 +115,11 @@ const TR=A.filter(a=>a.tray),TZ=.85,TH=.07,TSP=.78,TW=Math.max(1.5,TR.length*TSP
 if(TR.length){const gold=new T.MeshStandardMaterial({color:0xb8964e,roughness:.35,metalness:.7});
  trayPick.push(box(TW,TH,TD,walnut,0,TH/2,TZ),box(TW-.1,.012,TD-.1,velvet,0,TH+.004,TZ));trayPick[1].castShadow=false;
  [[TW,.014,.018,0,TZ-TD/2+.012],[TW,.014,.018,0,TZ+TD/2-.012],[.018,.014,TD,-TW/2+.012,TZ],[.018,.014,TD,TW/2-.012,TZ]].forEach(([w,h,d,x,z])=>box(w,h,d,gold,x,TH+.008,z,false))}
+const CSM=(()=>{const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d'),r=x.createRadialGradient(64,64,0,64,64,64);r.addColorStop(0,'rgba(0,0,0,.95)');r.addColorStop(.5,'rgba(0,0,0,.55)');r.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=r;x.fillRect(0,0,128,128);return new T.MeshBasicMaterial({map:new T.CanvasTexture(c),transparent:true,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2})})();
 function place(g,a){g.position.set(a.x,0,a.z);g.rotation.set(a.tilt||0,a.ry||0,0);g.updateMatrixWorld(true);
- const b=new T.Box3().setFromObject(g);g.position.y+=a.lv+(a.st?.06:0)-b.min.y+.004}
+ const b=new T.Box3().setFromObject(g);g.position.y+=a.lv+(a.st?.06:0)-b.min.y+.004;
+ /* contact shadow: a soft dark patch where the object meets the shelf, so nothing looks like it floats */
+ if(a.lift===undefined){g.updateMatrixWorld(true);const bb=new T.Box3().setFromObject(g),c=bb.getCenter(new T.Vector3()),sz=bb.getSize(new T.Vector3());if(!a.cs){a.cs=new T.Mesh(new T.PlaneGeometry(1,1),CSM);a.cs.rotation.x=-Math.PI/2;a.cs.renderOrder=1;scene.add(a.cs)}a.cs.position.set(c.x,bb.min.y+.003,c.z);a.cs.scale.set(sz.x*1.45+.04,sz.z*1.45+.04,1)}}
 function plaque(a){const c=document.createElement('canvas');c.width=704;c.height=256;const x=c.getContext('2d');x.scale(2,2);
  x.fillStyle='#1d1812';x.fillRect(0,0,352,128);x.strokeStyle='#b8964e';x.lineWidth=3;x.strokeRect(7,7,338,114);x.fillStyle='#f3ead4';x.textAlign='center';
  x.font='700 34px Georgia';x.fillText(String(a.no).padStart(2,'0'),176,48);let fs=30;do{x.font=`italic 600 ${fs--}px Georgia`}while(x.measureText(a.n).width>310&&fs>10);x.fillText(a.n,176,94);

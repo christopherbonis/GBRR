@@ -962,7 +962,7 @@ window.CATALOGUE = [
   "tilt": 0.5,
   "ry": 0,
   "tray": 1,
-  "exp": 0.42,
+  "exp": 0.3,
   "gal": [
    {
     "src": "earphone-ref-1.webp",
