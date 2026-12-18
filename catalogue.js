@@ -291,7 +291,7 @@ window.CATALOGUE = [
   "n": "Traveling Teller Coin Bank",
   "sub": "A Savings Habit Kept Under a Local Bank's Name",
   "per": "Early 20th century, c. 1920s–1930s",
-  "mat": "Plated metal, alloy unconfirmed",
+  "mat": "Chrome-plated brass, probably",
   "mfr": "Earl Service for Banks · Melrose, Massachusetts",
   "f": "Wellesley, Massachusetts · Found January 23, 2026",
   "gal": [
@@ -658,7 +658,7 @@ window.CATALOGUE = [
  {
   "n": "Wilson No. 3 Wooden Golf Club Sole Plate",
   "sub": "A Remnant of Mid-Century Wooden Golf Clubs",
-  "per": "Mid-20th century, c. 1950–1979",
+  "per": "Mid to late 20th century, c. 1950s–1970s",
   "mat": "Brass, probably",
   "f": "Sherborn, Massachusetts · Found November 22, 2026",
   "d": [
@@ -724,11 +724,11 @@ window.CATALOGUE = [
  {
   "n": "Eley Brothers 12-Bore Pinfire Shotgun Cartridge",
   "sub": "A Victorian Shotshell from an Earlier Age of Hunting",
-  "per": "Mid-to-late 19th century, c. 1866–1874",
+  "per": "Mid-to-late 19th century, c. 1860–1874",
   "mat": "Brass, probably",
   "f": "Wellesley, Massachusetts · Found May 5, 2026",
   "d": [
-   "This 12-bore pinfire shotgun cartridge was manufactured by Eley Brothers, one of Britain's leading ammunition makers. Pinfire cartridges were an important advance in firearms technology, allowing hunters to load self-contained ammunition into breech-loading shotguns. Unlike modern cartridges, a projecting metal pin was struck by the firearm's hammer to ignite the internal percussion cap. Eley was making pinfire shotshells by 1860, and this example's ELEY BROS LONDON head stamp is consistent with cartridges produced between 1866 and 1874.",
+   "This 12-bore pinfire shotgun cartridge was manufactured by Eley Brothers, one of Britain's leading ammunition makers. Pinfire cartridges were an important advance in firearms technology, allowing hunters to load self-contained ammunition into breech-loading shotguns. Unlike modern cartridges, a projecting metal pin was struck by the firearm's hammer to ignite the internal percussion cap. Eley was making pinfire shotshells by 1860, and this example's ELEY BROS LONDON head stamp is consistent with cartridges made between 1860 and 1874, before the firm became a limited company.",
    "Found in the woods of Wellesley, this early cartridge offers a glimpse into the area's sporting past. Shotgun cartridge remains turn up throughout Greater Boston's former hunting grounds, but most are far more recent. This pinfire example belongs to an earlier generation of ammunition, predating the widespread adoption of modern centerfire cartridges."
   ],
   "video": "https://www.youtube.com/shorts/R7EzYCW7DOI",
