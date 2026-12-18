@@ -491,7 +491,7 @@ window.CATALOGUE = [
     "x": -2.3,
     "ry": 0.2,
     "tilt": 1.0,
-    "z": 0.4
+    "z": 0.15
   },
   {
     "n": "Leigh Chemist Milk Glass Jar Lid",
@@ -543,10 +543,10 @@ window.CATALOGUE = [
     "model": "lid.glb",
     "inches": 2.25,
     "exp": 0.45,
-    "x": -1.1,
+    "x": -1.2,
     "ry": 0.1,
     "tilt": -0.9,
-    "z": 0.4
+    "z": 0.15
   },
   {
     "n": "Conestoga-Style Harness Bell",
@@ -608,9 +608,9 @@ window.CATALOGUE = [
     "inches": 2.0,
     "exp": 0.38,
     "placeholder": "bell",
-    "x": 0.3,
+    "x": 1.2,
     "ry": 0,
-    "z": 0.4
+    "z": 0.15
   },
   {
     "n": "Wilson No. 3 Wooden Golf Club Sole Plate",
@@ -673,10 +673,10 @@ window.CATALOGUE = [
     "real": 2.5,
     "inches": 2.62,
     "exp": 0.45,
-    "x": 1.65,
+    "x": 2.15,
     "ry": 0.1,
     "tilt": -0.9,
-    "z": 0.4
+    "z": 0.15
   },
   {
     "n": "Eley Brothers 12-Bore Pinfire Shotgun Cartridge",
@@ -750,10 +750,9 @@ window.CATALOGUE = [
     "real": 1.07,
     "inches": 1.13,
     "exp": 0.45,
-    "x": -1.6,
     "ry": 0.1,
     "tilt": -0.9,
-    "z": 0.75
+    "tray": 1
   },
   {
     "n": "Parasol Runner",
@@ -821,9 +820,8 @@ window.CATALOGUE = [
     "real": 0.75,
     "inches": 0.77,
     "exp": 0.45,
-    "x": 0.9,
     "ry": 0.1,
     "tilt": -0.9,
-    "z": 0.75
+    "tray": 1
   }
 ];

@@ -110,6 +110,11 @@ const fill=new T.PointLight(0xffd9aa,.6,5);fill.position.set(0,H-.2,.3);scene.ad
 
 /* ---------- place artifacts, plinths, plaques ---------- */
 const groups=[];
+/* small-relics tray: front and centre. Any catalogue entry with "tray":1 sits on it automatically, evenly spaced, in catalogue order */
+const TR=A.filter(a=>a.tray),TZ=.85,TH=.07,TSP=.78,TW=Math.max(1.5,TR.length*TSP+.4),TD=.7,trayPick=[];
+if(TR.length){const gold=new T.MeshStandardMaterial({color:0xb8964e,roughness:.35,metalness:.7});
+ trayPick.push(box(TW,TH,TD,walnut,0,TH/2,TZ),box(TW-.1,.012,TD-.1,velvet,0,TH+.004,TZ));trayPick[1].castShadow=false;
+ [[TW,.014,.018,0,TZ-TD/2+.012],[TW,.014,.018,0,TZ+TD/2-.012],[.018,.014,TD,-TW/2+.012,TZ],[.018,.014,TD,TW/2-.012,TZ]].forEach(([w,h,d,x,z])=>box(w,h,d,gold,x,TH+.008,z,false))}
 function place(g,a){g.position.set(a.x,0,a.z);g.rotation.set(a.tilt||0,a.ry||0,0);g.updateMatrixWorld(true);
  const b=new T.Box3().setFromObject(g);g.position.y+=a.lv+(a.st?.06:0)-b.min.y+.004}
 function plaque(a){const c=document.createElement('canvas');c.width=704;c.height=256;const x=c.getContext('2d');x.scale(2,2);
@@ -119,7 +124,7 @@ function plaque(a){const c=document.createElement('canvas');c.width=704;c.height
  const m=new T.Mesh(new T.PlaneGeometry(.44,.16),new T.MeshStandardMaterial({map:t,color:(a.back&&a.lift===undefined?0x8a8a8a:0xb4b4b4),roughness:1,metalness:0,envMapIntensity:.25}));if(a.lift!==undefined){m.rotation.x=-.05;m.position.set(a.x+(a.pdx||0),a.lv-.12+(a.pdy||0),a.z+.06)}else{m.rotation.x=-1.2;m.position.set(a.x,a.lv+.035,a.pz)}m.receiveShadow=true;scene.add(m)}
 const loader=T.GLTFLoader?new T.GLTFLoader():null;let pend=0;
 A.forEach((a,i)=>{a.no=i+1;
- if(a.back){a.lv=a.lift??.45;a.z=a.lift!==undefined?-1.07:-.75;a.pz=-.38}else{a.lv=0;a.z=a.z??.5;a.pz=a.z+.33;a.ry=a.ry??0}
+ if(a.tray){a.x=(TR.indexOf(a)-(TR.length-1)/2)*TSP;a.z=TZ-.08;a.lv=TH+.006;a.pz=TZ+.17;a.ry=a.ry??0}else if(a.back){a.lv=a.lift??.45;a.z=a.lift!==undefined?-1.07:-.75;a.pz=-.38}else{a.lv=0;a.z=a.z??.5;a.pz=a.z+.33;a.ry=a.ry??0}
  if(a.st){const p=new T.Mesh(new T.CylinderGeometry(.2,.22,.06,40),stand);p.position.set(a.x,a.lv+.03,a.z);p.castShadow=p.receiveShadow=true;scene.add(p)}
  const g=grp((B[a.placeholder]||B.balls)());if(a.model)g.children[0].visible=false;Object.defineProperty(g.userData,'a',{value:a,enumerable:false});a.g=g;place(g,a);scene.add(g);groups.push(g);plaque(a);loadModel(a)});
 
@@ -157,7 +162,7 @@ function openA(a){if(busy)return;swap(()=>{
  const ph=$('pPhotos');ph.textContent='';(a.photos||[]).forEach((g,_k,L)=>{const f=document.createElement('figure');f.className='ph'+(g.full?' full':'');const i=new Image();i.src=g.src;i.alt=g.cap;i.title=g.cap;i.onclick=()=>lbOpen(g,L);f.appendChild(i);if(g.tag){const t=document.createElement('figcaption');t.textContent=g.tag;f.appendChild(t)}ph.appendChild(f)});ph.style.display=a.photos?'grid':'none';
  const v=$('pVid');if(a.video){v.href=a.video;v.style.display='block'}else v.style.display='none';
  pn.classList.add('on');ui.forEach(e=>e.style.opacity=0);ctl.enabled=false;iCtl.enabled=true;mode='inspect';tip.style.opacity=0})}
-function closeA(){if(busy||mode!=='inspect')return;swap(()=>{$('flat').classList.remove('on');setFull(false);pn.classList.remove('on');ui.forEach(e=>e.style.opacity=1);iCtl.enabled=false;ctl.enabled=true;mode='main'})}
+function closeA(){if(busy||mode!=='inspect')return;swap(()=>{$('flat').classList.remove('on');setFull(false);pn.classList.remove('on');ui.forEach(e=>e.style.opacity=1);iCtl.enabled=false;ctl.enabled=true;mode='main';if(trayView)$('title').style.opacity=0})}
 const lb=$('lb');
 const lbI=$('lbI');let lz=1,ltx=0,lty=0,lpt=new Map(),lmoved=0,lpd=0;
 function lbApply(){if(lz<=1.001){lz=1;ltx=lty=0}lbI.style.transform='translate('+ltx+'px,'+lty+'px) scale('+lz+')';lbI.style.cursor=lz>1?'grab':'zoom-in'}
@@ -188,9 +193,19 @@ function pick(e){const r=R.domElement.getBoundingClientRect();mv.set((e.clientX-
  let best=null,bd=34;groups.forEach(g=>{g.updateMatrixWorld(true);bx.setFromObject(g).getCenter(v3).project(cam);const d=Math.hypot((v3.x-mv.x)*r.width/2,(v3.y-mv.y)*r.height/2);if(v3.z<1&&d<bd){bd=d;best=g.userData.a}});return best}
 /* window + capture phase so OrbitControls can never swallow the click */
 addEventListener('pointerdown',e=>{if(e.target===R.domElement)down=[e.clientX,e.clientY]},true);
-addEventListener('pointerup',e=>{if(mode!=='main'||!down)return;const d=Math.hypot(e.clientX-down[0],e.clientY-down[1]);down=null;if(d<6){const a=pick(e);if(a)openA(a)}},true);
-R.domElement.addEventListener('pointermove',e=>{if(mode!=='main'||e.buttons)return;const a=pick(e);R.domElement.style.cursor=a?'pointer':'grab';
- if(a){tip.textContent=a.n;tip.style.left=e.clientX+'px';tip.style.top=e.clientY+'px';tip.style.opacity=1}else tip.style.opacity=0});
+function trayHit(e){if(!trayPick.length)return false;const r=R.domElement.getBoundingClientRect();mv.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);cam.updateMatrixWorld();ray.setFromCamera(mv,cam);return ray.intersectObjects(trayPick,true).length>0}
+let trayView=false,saved=null,tw=false;const tb=$('trayBack');
+function tween(p1,t1,minD,done){const p0=cam.position.clone(),t0=ctl.target.clone(),st=performance.now();tw=true;ctl.enabled=false;ctl.minDistance=Math.min(ctl.minDistance,minD);
+ (function f(){const k=Math.min(1,(performance.now()-st)/900),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;cam.position.lerpVectors(p0,p1,e);ctl.target.lerpVectors(t0,t1,e);ctl.update();
+  if(k<1)requestAnimationFrame(f);else{tw=false;ctl.minDistance=minD;if(mode==='main')ctl.enabled=true;done&&done()}})()}
+function enterTray(){if(tw||trayView||busy)return;saved={p:cam.position.clone(),t:ctl.target.clone()};trayView=true;tb.classList.add('on');tip.style.opacity=0;$('title').style.opacity=0;
+ const d=Math.max(1.3,TW*.8+.3);tween(new T.Vector3(0,1.0,TZ+d),new T.Vector3(0,.08,TZ-.05),.5)}
+function exitTray(){if(tw||!trayView||!saved)return;trayView=false;tb.classList.remove('on');$('title').style.opacity=1;tween(saved.p,saved.t,1.6)}
+tb.onclick=exitTray;
+addEventListener('keydown',e=>{if(e.key==='Escape'&&mode==='main'&&trayView&&!lb.classList.contains('on'))exitTray()});
+addEventListener('pointerup',e=>{if(mode!=='main'||!down)return;const d=Math.hypot(e.clientX-down[0],e.clientY-down[1]);down=null;if(d<6&&!tw){const a=pick(e);if(a)openA(a);else if(!trayView&&trayHit(e))enterTray()}},true);
+R.domElement.addEventListener('pointermove',e=>{if(mode!=='main'||e.buttons)return;const a=pick(e),th=!a&&!trayView&&trayHit(e);R.domElement.style.cursor=(a||th)?'pointer':'grab';
+ if(th){tip.textContent='Small relics · click to view up close';tip.style.left=e.clientX+'px';tip.style.top=e.clientY+'px';tip.style.opacity=1}else if(a){tip.textContent=a.n;tip.style.left=e.clientX+'px';tip.style.top=e.clientY+'px';tip.style.opacity=1}else tip.style.opacity=0});
 
 /* free rotation in the close-up: dragging spins the object itself (no fixed "up"), so any side can face you */
 const dq=new T.Quaternion(),dv=new T.Vector3(),tp=new Set();let dr=null;

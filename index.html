@@ -33,6 +33,7 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 #panel p{font:400 17px/1.55 var(--serif);margin:18px 0}
 #panel .foot{font-size:10px;letter-spacing:.12em;color:var(--mute);text-transform:uppercase;line-height:1.8}
 #close{all:unset;cursor:pointer;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);border:1px solid var(--line);padding:9px 14px;position:absolute;top:calc(26px + env(safe-area-inset-top));left:34px}
+#trayBack{all:unset;cursor:pointer;display:none;position:fixed;left:50%;bottom:58px;transform:translateX(-50%);z-index:6;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);background:rgba(10,8,6,.7);border:1px solid var(--line);padding:9px 16px}#trayBack.on{display:block}#trayBack:hover{border-color:var(--gold);color:var(--gold)}
 #close:hover,#close:focus-visible{border-color:var(--gold);color:var(--gold)}
 #pSub{font:italic 18px var(--serif);color:var(--gold);margin:16px 0 0}#pSub:empty{display:none}
 #pDesc{font:400 17px/1.55 var(--serif);margin:14px 0}#pDesc span{display:block;margin-bottom:.7em}
@@ -56,7 +57,7 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 <div id="vig"></div>
 <div id="title"><small>Greater Boston Relic Recovery</small><h1>Virtual Relic Display</h1><p>Recovered 2024 to 2026 in Massachusetts</p></div>
 <div id="hint">Drag to orbit · Scroll to zoom · Right-drag to pan · Click an object to inspect</div>
-<div id="tip"></div>
+<div id="tip"></div><button id="trayBack">← Back to full display</button>
 <aside id="panel"><div id="grab" aria-label="Expand or collapse label"><i></i></div><button id="close">← Return to display</button>
 <div class="no" id="pNo"></div><h2 id="pName"></h2>
 <dl><dt>Period</dt><dd id="pPer"></dd><dt>Material</dt><dd id="pMat"></dd><dt id="pMfrT">Manufacturer</dt><dd id="pMfr"></dd><dt>Discovery</dt><dd id="pFound"></dd><dt id="pCondT">Condition</dt><dd id="pCond"></dd></dl>
