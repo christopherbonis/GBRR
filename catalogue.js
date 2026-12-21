@@ -3,7 +3,9 @@
    Edit the text, save, refresh the page. Keep the quote marks and commas.
    One block { ... } per object, in the order they get catalogue numbers 1, 2, 3...
 
-   n           object name (also printed on the brass-edged plaque)
+   n           official object name (shown in the info panel and map)
+   iry, itilt optional start pose in the close-up view (turn about the face, then tip toward the camera)
+   s           optional short name for the brass-edged plaque and hover tip (falls back to n)
    sub         optional gold subtitle above the description
    per         period            mat   material
    f           discovery: where / when found
@@ -38,6 +40,7 @@
 window.CATALOGUE = [
  {
   "n": "1972 Massachusetts Motorcycle License Plate",
+ "s": "1972 Motorcycle Plate",
   "sub": "An Echo of Massachusetts Motorcycling in the 1970s",
   "per": "Late 20th century, 1972",
   "mat": "Aluminum",
@@ -173,6 +176,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Disston & Sons Handsaw Blade",
+  "s": "Disston Handsaw Blade",
   "sub": "A Surviving Blade from a Famous Philadelphia Sawmaker",
   "per": "Late 19th century, c. 1871–1875",
   "mat": "Steel",
@@ -239,6 +243,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Ford Model T Front Hubcap",
+ "s": "Model T Hubcap",
   "sub": "A Small Piece of the Automobile Age",
   "per": "Early 20th century, c. 1912–1916",
   "mat": "Brass, probably",
@@ -359,6 +364,7 @@ window.CATALOGUE = [
  },
  {
   "n": "General Electric Novalux Series Transformer Plate",
+  "s": "Novalux Transformer Plate",
   "sub": "A Fragment of the Early Electric Streetlight Era",
   "per": "Early 20th century, c. 1920–1935",
   "mat": "Brass",
@@ -437,6 +443,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Colonial Shoe Buckle Frame",
+ "s": "Colonial Shoe Buckle",
   "sub": "A Familiar Fastener from Colonial New England",
   "per": "Mid-to-late 18th century, c. 1750–1800",
   "mat": "Copper alloy, probably brass",
@@ -502,10 +509,11 @@ window.CATALOGUE = [
   "x": -2.3,
   "ry": 0.2,
   "tilt": 1.0,
-  "z": 0.15
+  "z": -0.05
  },
  {
   "n": "Leigh Chemist Milk Glass Jar Lid",
+ "s": "Apothecary Lid",
   "sub": "A Glimpse into an Earlier Generation's Beauty Routine",
   "per": "Early 20th century, c. 1920s–1940s",
   "mat": "Tinplate, probably",
@@ -557,10 +565,11 @@ window.CATALOGUE = [
   "x": -1.2,
   "ry": 0.1,
   "tilt": -0.9,
-  "z": 0.15
+  "z": -0.05
  },
  {
   "n": "Tootsietoy Toy Warship",
+ "s": "Tootsietoy Warship",
   "sub": "A Child's Toy Warship from Chicago's Dowst Company",
   "per": "Early to mid 20th century, c. 1930s–1940s",
   "mat": "Die-cast metal, probably zinc alloy",
@@ -604,6 +613,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Conestoga-Style Harness Bell",
+ "s": "Conestoga-style Bell",
   "sub": "The Sound of an Earlier Rural Landscape",
   "per": "19th century, c. 1800–1900",
   "mat": "Copper alloy, probably tombac",
@@ -664,10 +674,11 @@ window.CATALOGUE = [
   "placeholder": "bell",
   "x": 1.2,
   "ry": 0,
-  "z": 0.15
+  "z": -0.05
  },
  {
   "n": "Wilson No. 3 Wooden Golf Club Sole Plate",
+ "s": "Golf Club Sole Plate",
   "sub": "A Remnant of Mid-Century Wooden Golf Clubs",
   "per": "Mid to late 20th century, c. 1950s–1970s",
   "mat": "Brass, probably",
@@ -730,10 +741,11 @@ window.CATALOGUE = [
   "x": 2.15,
   "ry": 0.1,
   "tilt": -0.9,
-  "z": 0.15
+  "z": -0.05
  },
  {
   "n": "Eley Brothers 12-Bore Pinfire Shotgun Cartridge",
+ "s": "Pinfire Shotgun Shell",
   "sub": "A Victorian Shotshell from an Earlier Age of Hunting",
   "per": "Mid-to-late 19th century, c. 1860–1874",
   "mat": "Brass, probably",
@@ -880,6 +892,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Dr. Robinson's Rx No. 333 Prophylactic Tin",
+ "s": "Dr. Robinson's Prophylactics",
   "sub": "A Pharmacy Tin from an Era of Careful Wording",
   "per": "Early to mid 20th century, c. 1920s–1940s",
   "mat": "Lithographed tinplate, probably",
@@ -939,6 +952,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Tower \"Scientific\" Navy Type Earphone",
+ "s": "Early Radio Earphone",
   "sub": "A Boston-Made Radio Earphone from the 1920s",
   "per": "Early 20th century, c. 1925",
   "mat": "Aluminum, probably",
@@ -959,8 +973,10 @@ window.CATALOGUE = [
   "model": "earphone.glb",
   "inches": 1.8,
   "real": 1.75,
-  "tilt": 0.5,
-  "ry": 0,
+  "tilt": 0.9,
+  "ry": 2.0,
+  "iry": 2.0,
+  "itilt": 1.07,
   "tray": 1,
   "exp": 0.3,
   "gal": [
@@ -993,6 +1009,7 @@ window.CATALOGUE = [
  },
  {
   "n": "F. W. Farley Maple Hill Farm Brass Tag",
+ "s": "Maple Hill Farm Tag",
   "sub": "A Brass Tag from a Waltham Dairy Farm",
   "per": "Early 20th century, c. 1900–1930",
   "mat": "Brass, probably",

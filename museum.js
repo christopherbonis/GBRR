@@ -111,7 +111,7 @@ const fill=new T.PointLight(0xffd9aa,.6,5);fill.position.set(0,H-.2,.3);scene.ad
 /* ---------- place artifacts, plinths, plaques ---------- */
 const groups=[];
 /* small-relics tray: front and centre. Any catalogue entry with "tray":1 sits on it automatically, evenly spaced, in catalogue order */
-const TR=A.filter(a=>a.tray),TZ=.85,TH=.07,TSP=.78,TW=Math.max(1.5,TR.length*TSP+.4),TD=.7,trayPick=[];
+const TR=A.filter(a=>a.tray),TZ=.95,TH=.07,TSP=.78,TW=Math.max(1.5,TR.length*TSP+.4),TD=.55,trayPick=[];
 if(TR.length){const gold=new T.MeshStandardMaterial({color:0xb8964e,roughness:.35,metalness:.7});
  trayPick.push(box(TW,TH,TD,walnut,0,TH/2,TZ),box(TW-.1,.012,TD-.1,velvet,0,TH+.004,TZ));trayPick[1].castShadow=false;
  [[TW,.014,.018,0,TZ-TD/2+.012],[TW,.014,.018,0,TZ+TD/2-.012],[.018,.014,TD,-TW/2+.012,TZ],[.018,.014,TD,TW/2-.012,TZ]].forEach(([w,h,d,x,z])=>box(w,h,d,gold,x,TH+.008,z,false))}
@@ -122,7 +122,7 @@ function place(g,a){g.position.set(a.x,0,a.z);g.rotation.set(a.tilt||0,a.ry||0,0
  if(a.lift===undefined){g.updateMatrixWorld(true);const bb=new T.Box3().setFromObject(g),c=bb.getCenter(new T.Vector3()),sz=bb.getSize(new T.Vector3());if(!a.cs){a.cs=new T.Mesh(new T.PlaneGeometry(1,1),CSM);a.cs.rotation.x=-Math.PI/2;a.cs.renderOrder=1;scene.add(a.cs)}a.cs.position.set(c.x,bb.min.y+.003,c.z);a.cs.scale.set(sz.x*1.45+.04,sz.z*1.45+.04,1)}}
 function plaque(a){const c=document.createElement('canvas');c.width=704;c.height=256;const x=c.getContext('2d');x.scale(2,2);
  x.fillStyle='#1d1812';x.fillRect(0,0,352,128);x.strokeStyle='#b8964e';x.lineWidth=3;x.strokeRect(7,7,338,114);x.fillStyle='#f3ead4';x.textAlign='center';
- x.font='700 34px Georgia';x.fillText(String(a.no).padStart(2,'0'),176,48);let fs=30;do{x.font=`italic 600 ${fs--}px Georgia`}while(x.measureText(a.n).width>310&&fs>10);x.fillText(a.n,176,94);
+ x.font='700 34px Georgia';x.fillText(String(a.no).padStart(2,'0'),176,48);let fs=30;do{x.font=`italic 600 ${fs--}px Georgia`}while(x.measureText(a.s||a.n).width>310&&fs>10);x.fillText(a.s||a.n,176,94);
  const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=8;
  const m=new T.Mesh(new T.PlaneGeometry(.44,.16),new T.MeshStandardMaterial({map:t,color:(a.back&&a.lift===undefined?0x8a8a8a:0xb4b4b4),roughness:1,metalness:0,envMapIntensity:.25}));if(a.lift!==undefined){m.rotation.x=-.05;m.position.set(a.x+(a.pdx||0),a.lv-.12+(a.pdy||0),a.z+.06)}else{m.rotation.x=-1.2;m.position.set(a.x,a.lv+.035,a.pz)}m.receiveShadow=true;scene.add(m)}
 const loader=T.GLTFLoader?new T.GLTFLoader():null;let pend=0;const prog=new Map(),NM=A.filter(a=>a.model).length;
@@ -156,7 +156,7 @@ function loadHi(a,g){const tag=$('detail');
   m.position.sub(new T.Box3().setFromObject(m).getCenter(new T.Vector3()));a.hi=grp(m);use(a.hi)},undefined,e=>{console.warn('Detail model failed',a.modelHi,e);tag.style.opacity=0})}
 window.GBRR={open:a=>openA(a),back:null,get busy(){return busy},get mode(){return mode}};
 function openA(a){if(busy)return;swap(()=>{tb.classList.remove('on');
- if(cur)iS.remove(cur);const g=a.g.clone(true);g.position.set(0,0,0);g.rotation.set(0,0,0);g.updateMatrixWorld(true);
+ if(cur)iS.remove(cur);const g=a.g.clone(true);g.position.set(0,0,0);g.rotation.set(a.itilt||0,a.iry||0,0);g.updateMatrixWorld(true);
  const b=new T.Box3().setFromObject(g),c=b.getCenter(new T.Vector3()),s=b.getSize(new T.Vector3()).length();
  g.position.sub(c);cur=a.flat?grp():grp(g);cur.scale.setScalar(1.6/s);iS.add(cur);if(a.modelHi&&loader&&!a.flat)loadHi(a,g);
  const fl=$('flat');fl.textContent='';fl.classList.toggle('on',!!a.flat);setFull(false);pn.classList.toggle('flat',!!a.flat);$('rst').style.display=a.flat?'none':'';
@@ -211,7 +211,7 @@ tb.onclick=exitTray;
 addEventListener('keydown',e=>{if(e.key==='Escape'&&mode==='main'&&trayView&&!lb.classList.contains('on'))exitTray()});
 addEventListener('pointerup',e=>{if(mode!=='main'||!down)return;const d=Math.hypot(e.clientX-down[0],e.clientY-down[1]);down=null;if(d<6&&!tw){const a=pick(e);if(a)openA(a);else if(!trayView&&trayHit(e))enterTray()}},true);
 R.domElement.addEventListener('pointermove',e=>{if(mode!=='main'||e.buttons)return;const a=pick(e),th=!a&&!trayView&&trayHit(e);R.domElement.style.cursor=(a||th)?'pointer':'grab';
- if(th){tip.textContent='Small relics · click to view up close';tip.style.left=e.clientX+'px';tip.style.top=e.clientY+'px';tip.style.opacity=1}else if(a){tip.textContent=a.n;tip.style.left=e.clientX+'px';tip.style.top=e.clientY+'px';tip.style.opacity=1}else tip.style.opacity=0});
+ if(th){tip.textContent='Small relics · click to view up close';tip.style.left=e.clientX+'px';tip.style.top=e.clientY+'px';tip.style.opacity=1}else if(a){tip.textContent=a.s||a.n;tip.style.left=e.clientX+'px';tip.style.top=e.clientY+'px';tip.style.opacity=1}else tip.style.opacity=0});
 
 /* free rotation in the close-up: dragging spins the object itself (no fixed "up"), so any side can face you */
 const dq=new T.Quaternion(),dv=new T.Vector3(),tp=new Set();let dr=null;
