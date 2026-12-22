@@ -98,7 +98,16 @@ window.CATALOGUE = [
   "lift": 0.72,
   "ry": 0.18,
   "tilt": -0.12,
-  "back": 1
+  "back": 1,
+  "photos": [
+   {
+    "src": "plate-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The plate as found, held in the hand just after recovery",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ]
  },
  {
   "n": "Ox Shoe",
@@ -182,8 +191,8 @@ window.CATALOGUE = [
   "mat": "Steel",
   "f": "Wellesley, Massachusetts · Found October 27, 2026",
   "d": [
-   "This heavily worn blade belonged to a handsaw made by H. Disston & Sons, one of America's leading sawmakers. Its medallion and brass screws identify it as a product of approximately 1871 to 1875, when the Philadelphia firm was expanding under the Disston family. The blade was filed with about five points per inch in a coarse rip pattern, designed for cutting along the grain of wood. Its rounded tip suggests it was altered or repaired during its working life.",
-   "Found in the woods of Wellesley, near the former Boulder Brook Farm, this blade may have spent its final working years doing demanding jobs around the area's agricultural properties. The handle is gone and the steel has surrendered to decades in the soil, leaving behind a reminder of the tools that helped build and maintain an earlier rural landscape."
+   "This heavily worn blade belonged to a handsaw made by H. Disston & Sons, one of America's leading sawmakers. Its medallion and brass screws identify it as a product of approximately 1871 to 1875, when the Philadelphia firm was expanding under the Disston family. The blade was filed with about five points per inch in a coarse rip pattern, designed for cutting along the grain of wood.",
+   "Found in the woods of Wellesley, near the former Boulder Brook Farm, this blade may have spent its final working years doing demanding jobs around the area's agricultural properties. Its rounded tip suggests it was altered or repaired during its working life. The handle is gone and the steel has surrendered to decades in the soil, leaving behind a reminder of the tools that helped build and maintain an earlier rural landscape."
   ],
   "video": "https://youtube.com/shorts/W1z50gZKJa8",
   "photos": [
@@ -360,7 +369,8 @@ window.CATALOGUE = [
   "exp": 0.3,
   "x": 1.95,
   "ry": 0,
-  "back": 1
+  "back": 1,
+  "s": "Coin Bank"
  },
  {
   "n": "General Electric Novalux Series Transformer Plate",
@@ -684,8 +694,8 @@ window.CATALOGUE = [
   "mat": "Brass, probably",
   "f": "Sherborn, Massachusetts · Found November 22, 2026",
   "d": [
-   "This brass sole plate belonged to a Wilson No. 3 wooden golf club, traditionally known as a three-wood. Screwed to the underside of the wooden clubhead, the butterfly-shaped plate protected the wood from repeated contact with the ground. Wilson Sporting Goods was a leading American golf equipment manufacturer, producing wooden clubs with metal sole plates throughout the mid-twentieth century. The unusual \"SALVAGE\" stamp may have marked factory-rejected or discounted stock, though its precise meaning remains uncertain.",
-   "Discovered along the aqueduct in Sherborn, the plate is a small remnant of an earlier sporting landscape. Wooden-headed clubs were once commonplace on American golf courses, before metal woods transformed the game. Though the wooden head and shaft have disappeared, this surviving piece preserves the manufacturer's name and a glimpse of the equipment used by an earlier generation of golfers."
+   "This brass sole plate belonged to a Wilson No. 3 wooden golf club, traditionally known as a three-wood. Screwed to the underside of the wooden clubhead, the butterfly-shaped plate protected the wood from repeated contact with the ground. Wilson Sporting Goods was a leading American golf equipment manufacturer, producing wooden clubs with metal sole plates throughout the mid-twentieth century. The unusual \"SALVAGE\" stamp may have marked factory-rejected or discounted stock.",
+   "Discovered along the aqueduct in Sherborn, the plate is a small remnant of an earlier sporting landscape. The meaning of its \"SALVAGE\" stamp remains uncertain. Wooden-headed clubs were once commonplace on American golf courses, before metal woods transformed the game. Though the wooden head and shaft have disappeared, this surviving piece preserves the manufacturer's name and a glimpse of the equipment used by an earlier generation of golfers."
   ],
   "video": "https://youtube.com/shorts/3_I6jNDmh-I",
   "photos": [
@@ -751,8 +761,8 @@ window.CATALOGUE = [
   "mat": "Brass, probably",
   "f": "Wellesley, Massachusetts · Found May 5, 2026",
   "d": [
-   "This 12-bore pinfire shotgun cartridge was manufactured by Eley Brothers, one of Britain's leading ammunition makers. Pinfire cartridges were an important advance in firearms technology, allowing hunters to load self-contained ammunition into breech-loading shotguns. Unlike modern cartridges, a projecting metal pin was struck by the firearm's hammer to ignite the internal percussion cap. Eley was making pinfire shotshells by 1860, and this example's ELEY BROS LONDON head stamp is consistent with cartridges made between 1860 and 1874, before the firm became a limited company.",
-   "Found in the woods of Wellesley, this early cartridge offers a glimpse into the area's sporting past. Shotgun cartridge remains turn up throughout Greater Boston's former hunting grounds, but most are far more recent. This pinfire example belongs to an earlier generation of ammunition, predating the widespread adoption of modern centerfire cartridges."
+   "This 12-bore pinfire shotgun cartridge was manufactured by Eley Brothers, one of Britain's leading ammunition makers. Pinfire cartridges were an important advance in firearms technology, allowing hunters to load self-contained ammunition into breech-loading shotguns. Eley was making pinfire shotshells by 1860, and this example's ELEY BROS LONDON head stamp is consistent with cartridges made between 1860 and 1874, before the firm became a limited company.",
+   "Found in the woods of Wellesley, this early cartridge offers a glimpse into the area's sporting past. Shotgun cartridge remains turn up throughout Greater Boston's former hunting grounds, but most are far more recent. This pinfire example belongs to an earlier generation of ammunition, predating the widespread adoption of modern centerfire cartridges. Unlike modern cartridges, a projecting metal pin was struck by the firearm's hammer to ignite the internal percussion cap."
   ],
   "video": "https://www.youtube.com/shorts/R7EzYCW7DOI",
   "photos": [
@@ -827,8 +837,8 @@ window.CATALOGUE = [
   "mat": "Iron or steel, probably",
   "f": "Waltham, Massachusetts · Found July 25, 2026",
   "d": [
-   "This iron or steel ring is a parasol runner, the sliding collar on a parasol's central shaft. Small tabs around its rim once held the stretchers, the thin struts linking the runner to the ribs, so that pushing it upward opened the canopy and pulling it down folded the parasol closed. Parasols were common accessories in the late nineteenth century, carried to shade the skin, since pale complexions were widely taken as a sign of leisure.",
-   "Discovered along the Charles River in Waltham, the runner is all that remains of an accessory that fell from fashion. By the late 1920s, changing tastes increasingly favored tanned skin, and the parasol faded from everyday life. Its fabric, ribs and handle have long since decayed, leaving only this small ring of metal."
+   "This iron or steel ring is a parasol runner, the sliding collar on a parasol's central shaft. Small tabs around its rim once held the stretchers, the thin struts linking the runner to the ribs, so that pushing it upward opened the canopy and pulling it down folded the parasol closed. Parasols were common accessories in the late nineteenth century.",
+   "Discovered along the Charles River in Waltham, the runner is all that remains of an accessory that fell from fashion. Carried to shade the skin, parasols suited an age when pale complexions were widely taken as a sign of leisure. By the late 1920s, changing tastes increasingly favored tanned skin, and the parasol faded from everyday life. Its fabric, ribs and handle have long since decayed, leaving only this small ring of metal."
   ],
   "video": "https://www.youtube.com/shorts/x6nbJpot03s",
   "photos": [
@@ -908,8 +918,8 @@ window.CATALOGUE = [
   ],
   "video": "https://youtube.com/shorts/B50kUPurRkU",
   "d": [
-   "This small tin once held Dr. Robinson's Rx #333 rubber prophylactics, a condom brand of the Wilson-Robinson Company of Boston. Under the Comstock Act of 1873, federal law restricted the distribution of contraceptives, so makers sold condoms as protection against disease, a use the courts accepted. Tins like this one follow that script, labeled \"Sold for Prevention of Disease\" and reminding buyers that \"the druggist is a guardian of your health.\"",
-   "Found in the woods of Arlington, the tin retains much of its lithographed border and blue \"Seal of Quality\" emblem beneath the soil. Its exact date is uncertain, but it preserves a quiet, rarely recorded side of early twentieth-century life, when even an everyday product was sold with careful words and a respectable appearance."
+   "This small tin once held Dr. Robinson's Rx #333 rubber prophylactics, a condom brand of the Wilson-Robinson Company of Boston. Under the Comstock Act of 1873, federal law restricted the distribution of contraceptives, so makers sold condoms as protection against disease, a use the courts accepted. Tins like this one follow that script, labeled \"Sold for Prevention of Disease.\"",
+   "Found in the woods of Arlington, the tin retains much of its lithographed border and blue \"Seal of Quality\" emblem beneath the soil. Its text also reminds buyers that \"the druggist is a guardian of your health.\" Its exact date is uncertain, but it preserves a quiet, rarely recorded side of early twentieth-century life, when even an everyday product was sold with careful words and a respectable appearance."
   ],
   "flat": [
    {
@@ -1026,8 +1036,8 @@ window.CATALOGUE = [
    }
   ],
   "d": [
-   "Stamped with the words \"F. W. Farley, Maple Hill Farm,\" this brass tag identifies a dairy farm operated by Frederick W. Farley of Waltham. A 1905 directory lists Farley on Lincoln Street, while a surviving photograph of a Maple Hill Farm Dairy truck, advertising milk and cream, confirms the farm's involvement in local dairy sales. The tag may have been attached to a farm cart or milk wagon to identify its owner, although its precise purpose is unknown.",
-   "Found near a former rail yard in Newton, several miles from Maple Hill Farm, the tag raises an unanswered question about how it arrived there. Rail lines served both Waltham and Newton, but its journey cannot be reconstructed. Small and easily overlooked, this piece of stamped brass preserves the name of a local farmer and his farm."
+   "Stamped with the words \"F. W. Farley, Maple Hill Farm,\" this brass tag identifies a dairy farm operated by Frederick W. Farley of Waltham. A 1905 directory lists Farley on Lincoln Street, while a surviving photograph of a Maple Hill Farm Dairy truck, advertising milk and cream, confirms the farm's involvement in local dairy sales. The tag may have been attached to a farm cart or milk wagon to identify its owner.",
+   "Its precise purpose is unknown. Found near a former rail yard in Newton, several miles from Maple Hill Farm, the tag raises an unanswered question about how it arrived there. Rail lines served both Waltham and Newton, but its journey cannot be reconstructed. Small and easily overlooked, this piece of stamped brass preserves the name of a local farmer and his farm."
   ],
   "flat": [
    {
@@ -1157,8 +1167,8 @@ window.CATALOGUE = [
    }
   ],
   "d": [
-   "This rectangular metal emblem bears the name \"Saggahew\" and the \"HH Quality\" mark, identifying it with a line of sporting goods sold by the Hanscom Hardware Company of Haverhill, Massachusetts. The company traced its beginnings to a hardware business established in 1865 and later developed Saggahew as a brand for sporting equipment. The emblem's four mounting holes indicate that it was fastened to a larger piece of equipment, perhaps a ski or snowshoe, though its exact position and original attachment are uncertain.",
-   "A 1922 Saggahew winter-sports catalogue documents the company's line of winter equipment at that date. Found in the woods of Newton, this small badge connects a local discovery to a Haverhill firm and to Massachusetts' broader sporting-goods industry. Its original owner, and how it came to rest in Newton, remain unknown."
+   "This rectangular metal emblem bears the name \"Saggahew\" and the \"HH Quality\" mark, identifying it with a line of sporting goods sold by the Hanscom Hardware Company of Haverhill, Massachusetts. The emblem's four mounting holes indicate that it was fastened to a larger piece of equipment, perhaps a ski or snowshoe, though its exact position and original attachment are uncertain.",
+   "The company traced its beginnings to a hardware business established in 1865 and later developed Saggahew as a brand for sporting equipment. A 1922 Saggahew winter-sports catalogue documents the company's line of winter equipment at that date. Found in the woods of Newton, this small badge connects a local discovery to a Haverhill firm and to Massachusetts' broader sporting-goods industry. Its original owner, and how it came to rest in Newton, remain unknown."
   ],
   "flat": [
    {
@@ -1222,8 +1232,8 @@ window.CATALOGUE = [
    }
   ],
   "d": [
-   "This rectangular brass plate reads \"Sold by Ferd. F. French & Co. Ltd., successors to Wm. P. Sargent & Co., 14 Sudbury St. Boston,\" identifying a Boston carriage builder and dealer. The firm succeeded Wm. P. Sargent & Co., established in 1851, and was reorganized as Ferd. F. French & Co., Limited, in 1885. The plate's polished surface suggests an additional metallic plating, though the finish is unknown. Its two mounting holes suggest it was fastened to a finished carriage, naming the business that sold it.",
-   "Found in the woods of Newton, this small plate recalls a time when horse-drawn carriages were part of everyday transportation. Before automobiles, Boston's carriage makers supplied vehicles for travel, business, and leisure. The carriage itself is long gone, but its plate preserves the name of one of the city's established carriage firms."
+   "This rectangular brass plate reads \"Sold by Ferd. F. French & Co. Ltd., successors to Wm. P. Sargent & Co., 14 Sudbury St. Boston,\" identifying a Boston carriage builder and dealer. The firm succeeded Wm. P. Sargent & Co., established in 1851, and was reorganized as Ferd. F. French & Co., Limited, in 1885. The plate's polished surface suggests an additional metallic plating, though the finish is unknown.",
+   "Found in the woods of Newton, this small plate recalls a time when horse-drawn carriages were part of everyday transportation. Its two mounting holes suggest it was fastened to a finished carriage, naming the business that sold it. Before automobiles, Boston's carriage makers supplied vehicles for travel, business, and leisure. The carriage itself is long gone, but its plate preserves the name of one of the city's established carriage firms."
   ],
   "flat": [
    {
