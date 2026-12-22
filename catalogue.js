@@ -608,7 +608,8 @@ window.CATALOGUE = [
   "exp": 0.5,
   "x": 0.1,
   "ry": 1.5708,
-  "back": 1
+  "back": 1,
+  "iry": 1.5708
  },
  {
   "n": "Conestoga-Style Harness Bell",
