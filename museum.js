@@ -75,11 +75,11 @@ const A=window.CATALOGUE;
 
 /* ---------- main scene ---------- */
 const scene=new T.Scene();scene.background=new T.Color(0x070605);scene.fog=new T.FogExp2(0x070605,.045);scene.environment=ENV;
-const cam=new T.PerspectiveCamera(38,1,.1,100);cam.position.set(0,1.9,innerWidth<innerHeight?13:8.5);
+const cam=new T.PerspectiveCamera(38,1,.1,100);cam.position.set(0,1.9,innerWidth<innerHeight?15.5:10.2);
 const ctl=new T.OrbitControls(cam,R.domElement);ctl.target.set(0,.95,0);ctl.enableDamping=true;ctl.dampingFactor=.07;ctl.minDistance=1.6;ctl.maxDistance=12;ctl.maxPolarAngle=PI*.53;
 const lo=new T.Vector3(-3,0,-2),hi=new T.Vector3(3,2.2,2);ctl.addEventListener('change',()=>ctl.target.clamp(lo,hi));
 
-const W=6.2,D=2.6,H=2.6;
+const W=7.2,D=2.6,H=2.6;
 const wc=document.createElement('canvas');wc.width=wc.height=512;const wx=wc.getContext('2d');wx.fillStyle='#35210f';wx.fillRect(0,0,512,512);
 for(let i=0;i<260;i++){wx.strokeStyle=`rgba(${Math.random()<.5?'10,5,0':'120,80,40'},${.05+Math.random()*.12})`;wx.lineWidth=1+Math.random()*3;wx.beginPath();const y=Math.random()*512,ph=Math.random()*6,am=2+Math.random()*6;for(let x=0;x<=512;x+=16)wx.lineTo(x,y+Math.sin(x*.02+ph)*am);wx.stroke()}
 const wt=new T.CanvasTexture(wc);wt.encoding=T.sRGBEncoding;wt.wrapS=wt.wrapT=T.RepeatWrapping;
@@ -111,7 +111,7 @@ const fill=new T.PointLight(0xffd9aa,.6,5);fill.position.set(0,H-.2,.3);scene.ad
 /* ---------- place artifacts, plinths, plaques ---------- */
 const groups=[];
 /* small-relics tray: front and centre. Any catalogue entry with "tray":1 sits on it automatically, evenly spaced, in catalogue order */
-const TR=A.filter(a=>a.tray),TZ=1.08,TH=.07,TSP=.78,TW=Math.max(1.5,TR.length*TSP+.4),TD=.5,trayPick=[];
+const TR=A.filter(a=>a.tray),TZ=1.08,TH=.07,TSP=.88,TW=Math.max(1.5,TR.length*TSP+.4),TD=.5,trayPick=[];
 if(TR.length){const gold=new T.MeshStandardMaterial({color:0xb8964e,roughness:.35,metalness:.7});
  trayPick.push(box(TW,TH,TD,walnut,0,TH/2,TZ),box(TW-.1,.012,TD-.1,velvet,0,TH+.004,TZ));trayPick[1].castShadow=false;
  [[TW,.014,.018,0,TZ-TD/2+.012],[TW,.014,.018,0,TZ+TD/2-.012],[.018,.014,TD,-TW/2+.012,TZ],[.018,.014,TD,TW/2-.012,TZ]].forEach(([w,h,d,x,z])=>box(w,h,d,gold,x,TH+.008,z,false))}

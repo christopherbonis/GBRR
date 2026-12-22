@@ -506,7 +506,7 @@ window.CATALOGUE = [
   "model": "buckle.glb",
   "inches": 1.75,
   "exp": 0.22,
-  "x": -2.3,
+  "x": -2.2,
   "ry": 0.2,
   "tilt": 1.0,
   "z": -0.05
@@ -562,7 +562,7 @@ window.CATALOGUE = [
   "model": "lid.glb",
   "inches": 2.25,
   "exp": 0.45,
-  "x": -1.2,
+  "x": -1.58,
   "ry": 0.1,
   "tilt": -0.9,
   "z": -0.05
@@ -607,7 +607,7 @@ window.CATALOGUE = [
   "model": "boat.glb",
   "inches": 6,
   "exp": 0.5,
-  "x": 0.0,
+  "x": 0.55,
   "ry": 1.5708,
   "z": -0.1
  },
@@ -672,7 +672,7 @@ window.CATALOGUE = [
   "inches": 1.85,
   "exp": 0.38,
   "placeholder": "bell",
-  "x": 1.2,
+  "x": 1.32,
   "ry": 0,
   "z": -0.05
  },
@@ -738,7 +738,7 @@ window.CATALOGUE = [
   "real": 2.5,
   "inches": 2.62,
   "exp": 0.45,
-  "x": 2.15,
+  "x": 2.2,
   "ry": 0.1,
   "tilt": -0.9,
   "z": -0.05
@@ -1133,6 +1133,70 @@ window.CATALOGUE = [
     "src": "wbh-ref-4.webp",
     "cap": "An 1905 advertisement for the Cobweb Cafe in Honolulu, promoting meals, wines, and liquors",
     "credit": "Restaurant-ing through History"
+   }
+  ]
+ },
+ {
+  "n": "H.H. Saggahew Sporting Goods Emblem",
+  "s": "Saggahew Emblem",
+  "sub": "An Emblem from a Haverhill Sporting Goods Brand",
+  "per": "Early 20th century, c. 1900–1930",
+  "mat": "Brass, probably",
+  "f": "Newton, Massachusetts · Found November 9, 2025",
+  "photos": [
+   {
+    "src": "sag-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The emblem as found, held in the hand just after recovery",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "d": [
+   "This rectangular metal emblem bears the name \"Saggahew\" and the \"HH Quality\" mark, identifying it with a line of sporting goods sold by the Hanscom Hardware Company of Haverhill, Massachusetts. The company traced its beginnings to a hardware business established in 1865 and later developed Saggahew as a brand for sporting equipment. The emblem's four mounting holes indicate that it was fastened to a larger piece of equipment, perhaps a ski or snowshoe, though its exact position and original attachment are uncertain.",
+   "A 1922 Saggahew winter-sports catalogue documents the company's line of winter equipment at that date. Found in the woods of Newton, this small badge connects a local discovery to a Haverhill firm and to Massachusetts' broader sporting-goods industry. Its original owner, and how it came to rest in Newton, remain unknown."
+  ],
+  "flat": [
+   {
+    "src": "sag-cleaned-front.webp",
+    "tag": "Front",
+    "cap": "The front of the emblem, embossed \"HH Quality,\" \"Saggahew,\" and \"Trade Mark\"",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "sag-cleaned-back.webp",
+    "tag": "Back",
+    "cap": "The plain back of the emblem, with its four mounting holes",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "model": "sag-emblem.glb",
+  "inches": 2.0,
+  "real": 2.0,
+  "tilt": -1.3,
+  "ry": 0,
+  "tray": 1,
+  "exp": 0.3,
+  "gal": [
+   {
+    "src": "sag-ref-1.webp",
+    "cap": "The cover of the 1924 summer edition of the Saggahew Sporting and Base Ball Catalog, with the \"HH Quality\" banner and Indian head trademark",
+    "credit": "Vintage Winter"
+   },
+   {
+    "src": "sag-ref-2.webp",
+    "cap": "A snowshoe race, c. 1900, with a competitor clearing a hurdle",
+    "credit": "Vintage Winter"
+   },
+   {
+    "src": "sag-ref-3.webp",
+    "cap": "A pair of antique American snowshoes bearing the Saggahew mark",
+    "credit": "Vintage Winter"
+   },
+   {
+    "src": "sag-ref-4.webp",
+    "cap": "A closer view of the Saggahew \"Quality\" label on a snowshoe crossbar",
+    "credit": "Vintage Winter"
    }
   ]
  }
