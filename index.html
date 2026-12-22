@@ -24,7 +24,6 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 #flat figure{margin:0;text-align:center;pointer-events:auto;min-width:0}#flat img{max-width:100%;max-height:62vh;display:block;margin:0 auto;cursor:zoom-in;filter:drop-shadow(0 12px 24px rgba(0,0,0,.6))}
 #flat figcaption{margin-top:16px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}#panel.flat .foot{display:none}
 #detail{position:fixed;left:0;right:0;bottom:calc(22px + env(safe-area-inset-bottom));text-align:center;font:italic 15px var(--serif);color:var(--mute);opacity:0;pointer-events:none;transition:opacity .4s}
-.nav{display:none;position:fixed;top:50%;transform:translateY(-50%);z-index:6;width:48px;height:72px;background:rgba(5,4,3,.55);border:1px solid var(--line);color:var(--ink);font:300 38px/1 var(--serif);cursor:pointer;padding:0}.nav.on{display:block}.nav:hover,.nav:focus-visible{background:rgba(40,30,20,.85);border-color:var(--gold);color:var(--gold)}#navP{left:18px}#navN{right:calc(clamp(380px,33.333vw,640px) + 18px)}@media(max-width:800px){.nav{top:27%;width:40px;height:60px}#navN{right:14px}#navP{left:14px}}
 #fade{position:fixed;inset:0;background:#070605;opacity:0;pointer-events:none;transition:opacity .32s}
 #panel{position:fixed;top:0;right:0;bottom:0;width:clamp(380px,33.333vw,640px);box-sizing:border-box;padding:calc(34px + env(safe-area-inset-top)) 34px calc(30px + env(safe-area-inset-bottom));background:linear-gradient(90deg,transparent,rgba(8,6,4,.9) 28%);transform:translateX(30px);opacity:0;pointer-events:none;transition:.5s;overflow:auto}
 #panel.on{transform:none;opacity:1;pointer-events:auto}
@@ -37,7 +36,7 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 #panel .foot{font-size:10px;letter-spacing:.12em;color:var(--mute);text-transform:uppercase;line-height:1.8}
 #close{all:unset;cursor:pointer;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);border:1px solid var(--line);padding:9px 14px;position:absolute;top:calc(26px + env(safe-area-inset-top));left:34px}
 #trayBack{all:unset;cursor:pointer;display:none;position:fixed;left:50%;bottom:58px;transform:translateX(-50%);z-index:6;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);background:rgba(10,8,6,.7);border:1px solid var(--line);padding:9px 16px}#trayBack.on{display:block}#trayBack:hover{border-color:var(--gold);color:var(--gold)}
-#close:hover,#close:focus-visible{border-color:var(--gold);color:var(--gold)}
+#navN{all:unset;cursor:pointer;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);border:1px solid var(--line);padding:9px 14px;position:absolute;top:calc(26px + env(safe-area-inset-top));right:34px}#navN:hover,#navN:focus-visible{border-color:var(--gold);color:var(--gold)}#close:hover,#close:focus-visible{border-color:var(--gold);color:var(--gold)}
 #pSub{font:italic 18px var(--serif);color:var(--gold);margin:16px 0 0}#pSub:empty{display:none}
 #pDesc{font:400 17px/1.55 var(--serif);margin:14px 0}#pDesc span{display:block;margin-bottom:.7em}
 #pPhotos{display:none;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 4px}
@@ -72,13 +71,13 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 <div id="title"><small>Greater Boston Relic Recovery</small><h1>Virtual Relic Display</h1><p>Recovered 2024 to 2026 in Massachusetts</p></div>
 <div id="hint">Drag to orbit · Scroll to zoom · Right-drag to pan · Click an object to inspect</div>
 <div id="tip"></div><button id="trayBack">← Back to full display</button>
-<aside id="panel"><div id="grab" aria-label="Expand or collapse label"><i></i></div><button id="close">← Return to display</button>
+<aside id="panel"><div id="grab" aria-label="Expand or collapse label"><i></i></div><button id="close">← Return to display</button><button id="navN" aria-label="Next relic">Next relic →</button>
 <div class="no" id="pNo"></div><h2 id="pName"></h2>
 <dl><dt>Period</dt><dd id="pPer"></dd><dt>Material</dt><dd id="pMat"></dd><dt id="pMfrT">Manufacturer</dt><dd id="pMfr"></dd><dt>Discovery</dt><dd id="pFound"></dd><dt id="pCondT">Condition</dt><dd id="pCond"></dd></dl>
 <div id="pPhotos"></div><div id="pSub"></div><div id="pDesc"></div><a id="pVid" target="_blank" rel="noopener">▶ Watch the discovery video</a><div id="pGalT">Reference images</div><div id="pGal"></div><button id="rst">↺ Reset view</button><div class="foot">Drag to turn it any way · Scroll to zoom · Right-drag to pan</div></aside>
 <div id="lb"><button id="lbP" class="lbn" aria-label="Previous">&#8249;</button><button id="lbX" class="lbn" aria-label="Next">&#8250;</button><img id="lbI" alt=""><div id="lbC"></div><div id="lbK"></div></div>
 <div id="loading"><div class="lw"><div>Loading the collection…</div><div id="loadBar"><i id="loadFill"></i></div><div id="loadPct">0%</div></div></div>
-<button id="navP" class="nav" aria-label="Previous relic">&#8249;</button><button id="navN" class="nav" aria-label="Next relic">&#8250;</button><div id="flat"></div><div id="detail">Loading full detail…</div>
+<div id="flat"></div><div id="detail">Loading full detail…</div>
 <button id="mapBtn">Map view</button>
 <div id="mapV"><div id="map"></div><div id="mapBar"><button id="mapBack">← Back to display</button><div id="mapTitle"><small>Greater Boston Relic Recovery</small><b>Where the relics were found</b></div><div id="mapSty"><button data-s="street" class="on">Streets</button><button data-s="dark">Dark</button><button data-s="sat">Satellite</button></div></div><div id="mapNote">Pins mark the centre of each town, not the exact find spot</div></div>
 <div id="fade"></div>
