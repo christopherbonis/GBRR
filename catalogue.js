@@ -40,7 +40,7 @@
 window.CATALOGUE = [
  {
   "n": "1972 Massachusetts Motorcycle License Plate",
- "s": "1972 Motorcycle Plate",
+  "s": "1972 Motorcycle Plate",
   "sub": "An Echo of Massachusetts Motorcycling in the 1970s",
   "per": "Late 20th century, 1972",
   "mat": "Aluminum",
@@ -243,7 +243,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Ford Model T Front Hubcap",
- "s": "Model T Hubcap",
+  "s": "Model T Hubcap",
   "sub": "A Small Piece of the Automobile Age",
   "per": "Early 20th century, c. 1912–1916",
   "mat": "Brass, probably",
@@ -443,7 +443,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Colonial Shoe Buckle Frame",
- "s": "Colonial Shoe Buckle",
+  "s": "Colonial Shoe Buckle",
   "sub": "A Familiar Fastener from Colonial New England",
   "per": "Mid-to-late 18th century, c. 1750–1800",
   "mat": "Copper alloy, probably brass",
@@ -513,7 +513,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Leigh Chemist Milk Glass Jar Lid",
- "s": "Apothecary Lid",
+  "s": "Apothecary Lid",
   "sub": "A Glimpse into an Earlier Generation's Beauty Routine",
   "per": "Early 20th century, c. 1920s–1940s",
   "mat": "Tinplate, probably",
@@ -569,7 +569,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Tootsietoy Toy Warship",
- "s": "Tootsietoy Warship",
+  "s": "Tootsietoy Warship",
   "sub": "A Child's Toy Warship from Chicago's Dowst Company",
   "per": "Early to mid 20th century, c. 1930s–1940s",
   "mat": "Die-cast metal, probably zinc alloy",
@@ -613,7 +613,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Conestoga-Style Harness Bell",
- "s": "Conestoga-style Bell",
+  "s": "Conestoga-style Bell",
   "sub": "The Sound of an Earlier Rural Landscape",
   "per": "19th century, c. 1800–1900",
   "mat": "Copper alloy, probably tombac",
@@ -678,7 +678,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Wilson No. 3 Wooden Golf Club Sole Plate",
- "s": "Golf Club Sole Plate",
+  "s": "Golf Club Sole Plate",
   "sub": "A Remnant of Mid-Century Wooden Golf Clubs",
   "per": "Mid to late 20th century, c. 1950s–1970s",
   "mat": "Brass, probably",
@@ -745,7 +745,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Eley Brothers 12-Bore Pinfire Shotgun Cartridge",
- "s": "Pinfire Shotgun Shell",
+  "s": "Pinfire Shotgun Shell",
   "sub": "A Victorian Shotshell from an Earlier Age of Hunting",
   "per": "Mid-to-late 19th century, c. 1860–1874",
   "mat": "Brass, probably",
@@ -892,7 +892,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Dr. Robinson's Rx No. 333 Prophylactic Tin",
- "s": "Dr. Robinson's Prophylactics",
+  "s": "Dr. Robinson's Prophylactics",
   "sub": "A Pharmacy Tin from an Era of Careful Wording",
   "per": "Early to mid 20th century, c. 1920s–1940s",
   "mat": "Lithographed tinplate, probably",
@@ -952,7 +952,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Tower \"Scientific\" Navy Type Earphone",
- "s": "Early Radio Earphone",
+  "s": "Early Radio Earphone",
   "sub": "A Boston-Made Radio Earphone from the 1920s",
   "per": "Early 20th century, c. 1925",
   "mat": "Aluminum, probably",
@@ -1009,7 +1009,7 @@ window.CATALOGUE = [
  },
  {
   "n": "F. W. Farley Maple Hill Farm Brass Tag",
- "s": "Maple Hill Farm Tag",
+  "s": "Maple Hill Farm Tag",
   "sub": "A Brass Tag from a Waltham Dairy Farm",
   "per": "Early 20th century, c. 1900–1930",
   "mat": "Brass, probably",
@@ -1068,6 +1068,71 @@ window.CATALOGUE = [
     "src": "farley-tag-ref-4.webp",
     "cap": "The house at 701 Lincoln Street in Waltham, the former Maple Hill Farm, as seen today from Smith Street",
     "credit": "Google Maps"
+   }
+  ]
+ },
+ {
+  "n": "Woodbury, Bent & Hall No. 15 Metal Tag",
+  "s": "Woodbury Chop House Tag",
+  "sub": "A Numbered Tag from a Victorian Chop House",
+  "per": "Late 19th to early 20th century, c. 1880–1920",
+  "mat": "Brass, probably",
+  "f": "Newton, Massachusetts · Found August 7, 2026",
+  "photos": [
+   {
+    "src": "wbh-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The tag as found, held in the hand just after recovery",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "d": [
+   "This small, corroded metal tag bears the names \"Woodbury, Bent & Hall,\" the words \"Chop House,\" and a prominent number 15. Its shape and hanging hole suggest it may have served as a numbered key fob, room tag, check, or table marker, though its precise purpose and the establishment it belonged to remain unknown. The wording points toward a chop house, a type of eating establishment specializing in individually prepared cuts of meat, particularly beef and mutton chops and steaks.",
+   "Chop houses became especially familiar in Britain, where London establishments served hot, freshly cooked meals, often accompanied by bread and ale, to clerks, tradesmen, and travelers during the Victorian era. Some operated alongside taverns or lodging houses, where visitors could also find temporary accommodations. Similar dining establishments appeared in American cities during the nineteenth and early twentieth centuries. Found in a Newton park, this tag preserves a fragment of that dining culture, while leaving its original owner and journey to Massachusetts an open question."
+  ],
+  "flat": [
+   {
+    "src": "wbh-cleaned-front.webp",
+    "tag": "Front",
+    "cap": "The front of the tag, stamped \"Woodbury, Bent & Hall,\" \"15,\" and \"Chop House\"",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "wbh-cleaned-back.webp",
+    "tag": "Back",
+    "cap": "The back of the tag, plain and heavily corroded",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "model": "wbh-tag.glb",
+  "inches": 1.5,
+  "real": 1.5,
+  "tilt": -1.3,
+  "ry": 0,
+  "tray": 1,
+  "exp": 0.3,
+  "video": "https://youtube.com/shorts/HA2nohyrr_w",
+  "gal": [
+   {
+    "src": "wbh-ref-1.webp",
+    "cap": "Old Tom's on Thames Street in New York, shown in an 1872 illustration, a dim, cobweb-hung eating house known for chops, Welsh rarebits, and ale",
+    "credit": "Restaurant-ing through History"
+   },
+   {
+    "src": "wbh-ref-2.webp",
+    "cap": "The cobweb-draped interior of the Cobweb Palace on Meiggs Wharf in San Francisco",
+    "credit": "Restaurant-ing through History"
+   },
+   {
+    "src": "wbh-ref-3.webp",
+    "cap": "The entrance of the Cobweb Palace, which stood on Meiggs Wharf from 1855 until it was demolished in 1893",
+    "credit": "Restaurant-ing through History"
+   },
+   {
+    "src": "wbh-ref-4.webp",
+    "cap": "An 1905 advertisement for the Cobweb Cafe in Honolulu, promoting meals, wines, and liquors",
+    "credit": "Restaurant-ing through History"
    }
   ]
  }

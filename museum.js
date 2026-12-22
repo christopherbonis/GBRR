@@ -111,7 +111,7 @@ const fill=new T.PointLight(0xffd9aa,.6,5);fill.position.set(0,H-.2,.3);scene.ad
 /* ---------- place artifacts, plinths, plaques ---------- */
 const groups=[];
 /* small-relics tray: front and centre. Any catalogue entry with "tray":1 sits on it automatically, evenly spaced, in catalogue order */
-const TR=A.filter(a=>a.tray),TZ=.95,TH=.07,TSP=.78,TW=Math.max(1.5,TR.length*TSP+.4),TD=.55,trayPick=[];
+const TR=A.filter(a=>a.tray),TZ=1.08,TH=.07,TSP=.78,TW=Math.max(1.5,TR.length*TSP+.4),TD=.5,trayPick=[];
 if(TR.length){const gold=new T.MeshStandardMaterial({color:0xb8964e,roughness:.35,metalness:.7});
  trayPick.push(box(TW,TH,TD,walnut,0,TH/2,TZ),box(TW-.1,.012,TD-.1,velvet,0,TH+.004,TZ));trayPick[1].castShadow=false;
  [[TW,.014,.018,0,TZ-TD/2+.012],[TW,.014,.018,0,TZ+TD/2-.012],[.018,.014,TD,-TW/2+.012,TZ],[.018,.014,TD,TW/2-.012,TZ]].forEach(([w,h,d,x,z])=>box(w,h,d,gold,x,TH+.008,z,false))}
@@ -128,7 +128,7 @@ function plaque(a){const c=document.createElement('canvas');c.width=704;c.height
 const loader=T.GLTFLoader?new T.GLTFLoader():null;let pend=0;const prog=new Map(),NM=A.filter(a=>a.model).length;
 function loadBar(){if(!NM)return;let t=0;prog.forEach(v=>t+=v);const p=Math.min(100,Math.round(t/NM*100));const f=$('loadFill'),n=$('loadPct');if(f)f.style.width=p+'%';if(n)n.textContent=p+'%'}
 A.forEach((a,i)=>{a.no=i+1;
- if(a.tray){a.x=(TR.indexOf(a)-(TR.length-1)/2)*TSP;a.z=TZ-.08;a.lv=TH+.006;a.pz=TZ+.17;a.ry=a.ry??0}else if(a.back){a.lv=a.lift??.45;a.z=a.lift!==undefined?-1.07:-.75;a.pz=-.38}else{a.lv=0;a.z=a.z??.5;a.pz=a.z+.33;a.ry=a.ry??0}
+ if(a.tray){a.x=(TR.indexOf(a)-(TR.length-1)/2)*TSP;a.z=TZ-.08;a.lv=TH+.006;a.pz=TZ+.17;a.ry=a.ry??0}else if(a.back){a.lv=a.lift??.45;a.z=a.lift!==undefined?-1.07:-.75;a.pz=-.38}else{a.lv=0;a.z=a.z??.5;a.pz=a.z+.2;a.ry=a.ry??0}
  if(a.st){const p=new T.Mesh(new T.CylinderGeometry(.2,.22,.06,40),stand);p.position.set(a.x,a.lv+.03,a.z);p.castShadow=p.receiveShadow=true;scene.add(p)}
  const g=grp((B[a.placeholder]||B.balls)());if(a.model)g.children[0].visible=false;Object.defineProperty(g.userData,'a',{value:a,enumerable:false});a.g=g;place(g,a);scene.add(g);groups.push(g);plaque(a);loadModel(a)});
 
