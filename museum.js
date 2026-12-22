@@ -79,7 +79,7 @@ const cam=new T.PerspectiveCamera(38,1,.1,100);cam.position.set(0,1.9,innerWidth
 const ctl=new T.OrbitControls(cam,R.domElement);ctl.target.set(0,.95,0);ctl.enableDamping=true;ctl.dampingFactor=.07;ctl.minDistance=1.6;ctl.maxDistance=12;ctl.maxPolarAngle=PI*.53;
 const lo=new T.Vector3(-3,0,-2),hi=new T.Vector3(3,2.2,2);ctl.addEventListener('change',()=>ctl.target.clamp(lo,hi));
 
-const W=7.9,D=2.6,H=2.6;
+const W=7.2,D=2.6,H=2.6;
 const wc=document.createElement('canvas');wc.width=wc.height=512;const wx=wc.getContext('2d');wx.fillStyle='#35210f';wx.fillRect(0,0,512,512);
 for(let i=0;i<260;i++){wx.strokeStyle=`rgba(${Math.random()<.5?'10,5,0':'120,80,40'},${.05+Math.random()*.12})`;wx.lineWidth=1+Math.random()*3;wx.beginPath();const y=Math.random()*512,ph=Math.random()*6,am=2+Math.random()*6;for(let x=0;x<=512;x+=16)wx.lineTo(x,y+Math.sin(x*.02+ph)*am);wx.stroke()}
 const wt=new T.CanvasTexture(wc);wt.encoding=T.sRGBEncoding;wt.wrapS=wt.wrapT=T.RepeatWrapping;
@@ -144,7 +144,7 @@ iCtl.enabled=false;iCtl.enableRotate=false;iCtl.enableDamping=true;iCtl.dampingF
 iS.add(new T.HemisphereLight(0xffe6c0,0x5a4a3a,.6));
 const key=new T.DirectionalLight(0xffd8a0,1.5);key.position.set(1.5,2,1);const fil=new T.DirectionalLight(0xffe2bc,.9);fil.position.set(-2,-1,1);iC.add(key,fil);iS.add(iC); /* lights ride on the camera, so whichever side you turn toward you stays evenly lit */
 const rim=new T.DirectionalLight(0xcdb690,.8);rim.position.set(-3,1.5,-2.5);iS.add(rim);
-let cur=null,mode='main',busy=false;
+let cur=null,curA=null,mode='main',busy=false;
 const fd=$('fade'),pn=$('panel'),ui=[$('title'),$('hint')];
 const swap=fn=>{busy=true;fd.style.opacity=1;setTimeout(()=>{try{fn()}catch(err){console.error(err)}fd.style.opacity=0;setTimeout(()=>busy=false,320)},330)};
 /* close-up only: swap the light model for the full-detail scan once it has downloaded */
@@ -155,7 +155,7 @@ function loadHi(a,g){const tag=$('detail');
   const s=new T.Box3().setFromObject(m).getSize(new T.Vector3());m.scale.multiplyScalar(a.native?1:(a.inches?a.inches/5:(a.size||.5))/Math.max(s.x,s.y,s.z));
   m.position.sub(new T.Box3().setFromObject(m).getCenter(new T.Vector3()));a.hi=grp(m);use(a.hi)},undefined,e=>{console.warn('Detail model failed',a.modelHi,e);tag.style.opacity=0})}
 window.GBRR={open:a=>openA(a),back:null,get busy(){return busy},get mode(){return mode}};
-function openA(a){if(busy)return;swap(()=>{tb.classList.remove('on');
+function openA(a){if(busy)return;swap(()=>{tb.classList.remove('on');curA=a;navSet(a);
  if(cur)iS.remove(cur);const g=a.g.clone(true);g.position.set(0,0,0);g.rotation.set(a.itilt||0,a.iry||0,0);g.updateMatrixWorld(true);
  const b=new T.Box3().setFromObject(g),c=b.getCenter(new T.Vector3()),s=b.getSize(new T.Vector3()).length();
  g.position.sub(c);cur=a.flat?grp():grp(g);cur.scale.setScalar(1.6/s);iS.add(cur);if(a.modelHi&&loader&&!a.flat)loadHi(a,g);
@@ -167,7 +167,13 @@ function openA(a){if(busy)return;swap(()=>{tb.classList.remove('on');
  const ph=$('pPhotos');ph.textContent='';(a.photos||[]).forEach((g,_k,L)=>{const f=document.createElement('figure');f.className='ph'+(g.full?' full':'');const i=new Image();i.src=g.src;i.alt=g.cap;i.title=g.cap;i.onclick=()=>lbOpen(g,L);f.appendChild(i);if(g.tag){const t=document.createElement('figcaption');t.textContent=g.tag;f.appendChild(t)}ph.appendChild(f)});ph.style.display=a.photos?'grid':'none';
  const v=$('pVid');if(a.video){v.href=a.video;v.style.display='block'}else v.style.display='none';
  pn.classList.add('on');ui.forEach(e=>e.style.opacity=0);ctl.enabled=false;iCtl.enabled=true;mode='inspect';tip.style.opacity=0})}
-function closeA(){if(busy||mode!=='inspect')return;swap(()=>{$('flat').classList.remove('on');setFull(false);pn.classList.remove('on');ui.forEach(e=>e.style.opacity=1);iCtl.enabled=false;ctl.enabled=true;mode='main';if(trayView){$('title').style.opacity=0;tb.classList.add('on')}const bk=window.GBRR.back;if(bk){window.GBRR.back=null;bk()}})}
+function closeA(){if(busy||mode!=='inspect')return;swap(()=>{curA=null;$('navP').classList.remove('on');$('navN').classList.remove('on');$('flat').classList.remove('on');setFull(false);pn.classList.remove('on');ui.forEach(e=>e.style.opacity=1);iCtl.enabled=false;ctl.enabled=true;mode='main';if(trayView){$('title').style.opacity=0;tb.classList.add('on')}const bk=window.GBRR.back;if(bk){window.GBRR.back=null;bk()}})}
+/* previous / next relic while inspecting (wraps around) */
+const navStep=d=>{if(mode!=='inspect'||busy||!curA)return;openA(A[(A.indexOf(curA)+d+A.length)%A.length])};
+function navSet(a){const k=A.indexOf(a),p=A[(k-1+A.length)%A.length],n=A[(k+1)%A.length];const P=$('navP'),N=$('navN');
+ P.title=P.ariaLabel='Previous: '+(p.s||p.n);N.title=N.ariaLabel='Next: '+(n.s||n.n);P.classList.add('on');N.classList.add('on')}
+$('navP').onclick=()=>navStep(-1);$('navN').onclick=()=>navStep(1);
+addEventListener('keydown',e=>{if(mode!=='inspect'||$('lb').classList.contains('on'))return;if(e.key==='ArrowRight'){e.preventDefault();navStep(1)}else if(e.key==='ArrowLeft'){e.preventDefault();navStep(-1)}});
 const lb=$('lb');
 const lbI=$('lbI');let lz=1,ltx=0,lty=0,lpt=new Map(),lmoved=0,lpd=0;
 function lbApply(){if(lz<=1.001){lz=1;ltx=lty=0}lbI.style.transform='translate('+ltx+'px,'+lty+'px) scale('+lz+')';lbI.style.cursor=lz>1?'grab':'zoom-in'}

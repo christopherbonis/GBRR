@@ -170,7 +170,7 @@ window.CATALOGUE = [
   "modelHi": "ox-shoe-hi.glb",
   "inches": 4.5,
   "exp": 0.42,
-  "x": -1.3,
+  "x": -2.7,
   "ry": 0,
   "back": 1
  },
@@ -299,7 +299,7 @@ window.CATALOGUE = [
   "modelHi": "model-t-hubcap-hi.glb",
   "native": 1,
   "exp": 0.45,
-  "x": 0.6,
+  "x": -1.45,
   "ry": 0,
   "back": 1
  },
@@ -358,7 +358,7 @@ window.CATALOGUE = [
   "modelHi": "bank-hi.glb",
   "inches": 3.5,
   "exp": 0.3,
-  "x": 1.55,
+  "x": 1.95,
   "ry": 0,
   "back": 1
  },
@@ -435,11 +435,10 @@ window.CATALOGUE = [
   "model": "transformer-plate.glb",
   "inches": 3,
   "exp": 0.45,
-  "x": 2.5,
-  "lift": 0.85,
-  "ry": 0.12,
-  "tilt": -0.1,
-  "back": 1
+  "x": 1.55,
+  "ry": 0,
+  "tilt": -1.3,
+  "z": 0.05
  },
  {
   "n": "Colonial Shoe Buckle Frame",
@@ -506,10 +505,10 @@ window.CATALOGUE = [
   "model": "buckle.glb",
   "inches": 1.75,
   "exp": 0.22,
-  "x": -2.64,
+  "x": -3.0,
   "ry": 0.2,
   "tilt": 1.0,
-  "z": -0.05
+  "z": -0.1
  },
  {
   "n": "Leigh Chemist Milk Glass Jar Lid",
@@ -562,10 +561,10 @@ window.CATALOGUE = [
   "model": "lid.glb",
   "inches": 2.25,
   "exp": 0.45,
-  "x": -2.0,
+  "x": -2.3,
   "ry": 0.1,
   "tilt": -0.9,
-  "z": -0.05
+  "z": 0.12
  },
  {
   "n": "Tootsietoy Toy Warship",
@@ -607,9 +606,9 @@ window.CATALOGUE = [
   "model": "boat.glb",
   "inches": 6,
   "exp": 0.5,
-  "x": 0,
+  "x": 0.1,
   "ry": 1.5708,
-  "z": -0.1
+  "back": 1
  },
  {
   "n": "Conestoga-Style Harness Bell",
@@ -672,9 +671,9 @@ window.CATALOGUE = [
   "inches": 1.85,
   "exp": 0.38,
   "placeholder": "bell",
-  "x": 0.88,
+  "x": -0.1,
   "ry": 0,
-  "z": -0.05
+  "z": -0.1
  },
  {
   "n": "Wilson No. 3 Wooden Golf Club Sole Plate",
@@ -738,10 +737,10 @@ window.CATALOGUE = [
   "real": 2.5,
   "inches": 2.62,
   "exp": 0.45,
-  "x": 1.76,
+  "x": 0.95,
   "ry": 0.1,
   "tilt": -0.9,
-  "z": -0.05
+  "z": 0.12
  },
  {
   "n": "Eley Brothers 12-Bore Pinfire Shotgun Cartridge",
@@ -930,7 +929,6 @@ window.CATALOGUE = [
   "real": 2.0,
   "tilt": -1.3,
   "ry": 0.1,
-  "tray": 1,
   "exp": 0.3,
   "gal": [
    {
@@ -948,7 +946,9 @@ window.CATALOGUE = [
     "cap": "A similar tin opened to show its original contents",
     "credit": "ruthu-4813 (eBay)"
    }
-  ]
+  ],
+  "x": -1.6,
+  "z": -0.1
  },
  {
   "n": "Tower \"Scientific\" Navy Type Earphone",
@@ -977,7 +977,6 @@ window.CATALOGUE = [
   "ry": 2.0,
   "iry": 2.0,
   "itilt": 1.07,
-  "tray": 1,
   "exp": 0.3,
   "gal": [
    {
@@ -1005,7 +1004,9 @@ window.CATALOGUE = [
     "cap": "A full Tower advertisement pairing the Scientific headphones with the Eiffel Tower, headed \"The World's Greatest Headset Value\" and describing \"polished aluminum cases\"",
     "credit": "Radiomuseum"
    }
-  ]
+  ],
+  "x": -0.85,
+  "z": 0.12
  },
  {
   "n": "F. W. Farley Maple Hill Farm Brass Tag",
@@ -1046,7 +1047,6 @@ window.CATALOGUE = [
   "real": 2.0,
   "tilt": -1.3,
   "ry": 0,
-  "tray": 1,
   "exp": 0.3,
   "gal": [
    {
@@ -1069,7 +1069,9 @@ window.CATALOGUE = [
     "cap": "The house at 701 Lincoln Street in Waltham, the former Maple Hill Farm, as seen today from Smith Street",
     "credit": "Google Maps"
    }
-  ]
+  ],
+  "x": 1.95,
+  "z": 0.85
  },
  {
   "n": "Woodbury, Bent & Hall No. 15 Metal Tag",
@@ -1088,8 +1090,8 @@ window.CATALOGUE = [
    }
   ],
   "d": [
-   "This small, corroded metal tag bears the names \"Woodbury, Bent & Hall,\" the words \"Chop House,\" and a prominent number 15. Its shape and hanging hole suggest it may have served as a numbered key fob, room tag, check, or table marker, though its precise purpose and the establishment it belonged to remain unknown. The wording points toward a chop house, a type of eating establishment specializing in individually prepared cuts of meat, particularly beef and mutton chops and steaks.",
-   "Chop houses became especially familiar in Britain, where London establishments served hot, freshly cooked meals, often accompanied by bread and ale, to clerks, tradesmen, and travelers during the Victorian era. Some operated alongside taverns or lodging houses, where visitors could also find temporary accommodations. Similar dining establishments appeared in American cities during the nineteenth and early twentieth centuries. Found in a Newton park, this tag preserves a fragment of that dining culture, while leaving its original owner and journey to Massachusetts an open question."
+   "This small, corroded metal tag bears the names \"Woodbury, Bent & Hall,\" the words \"Chop House,\" and a prominent number 15. Its shape and hanging hole suggest a numbered key fob, room tag, check, or table marker, though its purpose and original establishment remain unknown. The wording points toward a chop house, an eating establishment specializing in individually prepared cuts of meat, particularly beef and mutton chops and steaks.",
+   "Chop houses became especially familiar in Britain, where London establishments served hot, freshly cooked meals to clerks, tradesmen, and travelers during the Victorian era. Similar dining establishments appeared in American cities during the nineteenth and early twentieth centuries. Found in a Newton park, this tag preserves a fragment of that dining culture, while leaving its original owner and journey to Massachusetts an open question."
   ],
   "flat": [
    {
@@ -1110,7 +1112,6 @@ window.CATALOGUE = [
   "real": 1.5,
   "tilt": -1.3,
   "ry": 0,
-  "tray": 1,
   "exp": 0.3,
   "video": "https://youtube.com/shorts/HA2nohyrr_w",
   "gal": [
@@ -1134,7 +1135,9 @@ window.CATALOGUE = [
     "cap": "An 1905 advertisement for the Cobweb Cafe in Honolulu, promoting meals, wines, and liquors",
     "credit": "Restaurant-ing through History"
    }
-  ]
+  ],
+  "x": 2.75,
+  "z": 0.85
  },
  {
   "n": "H.H. Saggahew Sporting Goods Emblem",
@@ -1175,7 +1178,6 @@ window.CATALOGUE = [
   "real": 2.0,
   "tilt": -1.3,
   "ry": 0,
-  "tray": 1,
   "exp": 0.3,
   "gal": [
    {
@@ -1198,7 +1200,9 @@ window.CATALOGUE = [
     "cap": "A closer view of the Saggahew \"Quality\" label on a snowshoe crossbar",
     "credit": "Vintage Winter"
    }
-  ]
+  ],
+  "x": 3.15,
+  "z": 0.05
  },
  {
   "n": "Ferd. F. French & Co. Carriage Plate",
@@ -1239,7 +1243,6 @@ window.CATALOGUE = [
   "real": 2.75,
   "tilt": -1.3,
   "ry": 0,
-  "tray": 1,
   "exp": 0.3,
   "video": "https://www.youtube.com/shorts/wV409CP0yA0",
   "gal": [
@@ -1268,6 +1271,8 @@ window.CATALOGUE = [
     "cap": "An 1902 advertisement for the French Carriage Co., 83–85 Summer Street, claiming forty years of carriage manufacturing",
     "credit": "Period Paper"
    }
-  ]
+  ],
+  "x": 2.35,
+  "z": 0.05
  }
 ];
