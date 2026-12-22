@@ -506,7 +506,7 @@ window.CATALOGUE = [
   "model": "buckle.glb",
   "inches": 1.75,
   "exp": 0.22,
-  "x": -2.2,
+  "x": -2.64,
   "ry": 0.2,
   "tilt": 1.0,
   "z": -0.05
@@ -562,7 +562,7 @@ window.CATALOGUE = [
   "model": "lid.glb",
   "inches": 2.25,
   "exp": 0.45,
-  "x": -1.58,
+  "x": -2.0,
   "ry": 0.1,
   "tilt": -0.9,
   "z": -0.05
@@ -607,7 +607,7 @@ window.CATALOGUE = [
   "model": "boat.glb",
   "inches": 6,
   "exp": 0.5,
-  "x": 0.55,
+  "x": 0,
   "ry": 1.5708,
   "z": -0.1
  },
@@ -672,7 +672,7 @@ window.CATALOGUE = [
   "inches": 1.85,
   "exp": 0.38,
   "placeholder": "bell",
-  "x": 1.32,
+  "x": 0.88,
   "ry": 0,
   "z": -0.05
  },
@@ -738,7 +738,7 @@ window.CATALOGUE = [
   "real": 2.5,
   "inches": 2.62,
   "exp": 0.45,
-  "x": 2.2,
+  "x": 1.76,
   "ry": 0.1,
   "tilt": -0.9,
   "z": -0.05
@@ -1197,6 +1197,66 @@ window.CATALOGUE = [
     "src": "sag-ref-4.webp",
     "cap": "A closer view of the Saggahew \"Quality\" label on a snowshoe crossbar",
     "credit": "Vintage Winter"
+   }
+  ]
+ },
+ {
+  "n": "Ferd. F. French & Co. Carriage Plate",
+  "s": "French Carriage Plate",
+  "sub": "A Dealer's Plate from a Boston Carriage Builder",
+  "per": "Late 19th to early 20th century, c. 1890–1910",
+  "mat": "Brass, probably, with an unidentified plated finish",
+  "f": "Newton, Massachusetts · Found November 11, 2025",
+  "photos": [
+   {
+    "src": "french-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The plate as found, held in the hand just after recovery",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "d": [
+   "This rectangular brass plate reads \"Sold by Ferd. F. French & Co. Ltd., successors to Wm. P. Sargent & Co., 14 Sudbury St. Boston,\" identifying a Boston carriage builder and dealer. The firm succeeded Wm. P. Sargent & Co., established in 1851, and was reorganized as Ferd. F. French & Co., Limited, in 1885. The plate's polished surface suggests an additional metallic plating, though the finish is unknown. Its two mounting holes suggest it was fastened to a finished carriage, naming the business that sold it.",
+   "Found in the woods of Newton, this small plate recalls a time when horse-drawn carriages were part of everyday transportation. Before automobiles, Boston's carriage makers supplied vehicles for travel, business, and leisure. The carriage itself is long gone, but its plate preserves the name of one of the city's established carriage firms."
+  ],
+  "flat": [
+   {
+    "src": "french-cleaned-front.webp",
+    "tag": "Front",
+    "cap": "The front of the plate, engraved \"Sold by Ferd. F. French & Co. Ltd., successors to Wm. P. Sargent & Co., 14 Sudbury St. Boston\"",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "french-cleaned-back.webp",
+    "tag": "Back",
+    "cap": "The plain back of the plate, with its two mounting holes",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "model": "french-plate.glb",
+  "inches": 2.75,
+  "real": 2.75,
+  "tilt": -1.3,
+  "ry": 0,
+  "tray": 1,
+  "exp": 0.3,
+  "video": "https://www.youtube.com/shorts/wV409CP0yA0",
+  "gal": [
+   {
+    "src": "french-ref-1.webp",
+    "cap": "\"The Latest Series,\" an advertisement for The French Carriage Co., Ferdinand F. French's later Boston firm at 83–85 Summer Street",
+    "credit": "Mirluck (eBay)"
+   },
+   {
+    "src": "french-ref-2.webp",
+    "cap": "\"Design is what makes the Carriage,\" an advertisement for The French Carriage Co., builders and designers of selected carriages",
+    "credit": "Mirluck (eBay)"
+   },
+   {
+    "src": "french-ref-3.webp",
+    "cap": "A color advertisement for The French Carriage Company, \"French's Summer St. Boston,\" showing its carriages",
+    "credit": "Mary Evans Prints Online"
    }
   ]
  }
