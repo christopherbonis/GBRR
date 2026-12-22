@@ -1257,6 +1257,16 @@ window.CATALOGUE = [
     "src": "french-ref-3.webp",
     "cap": "A color advertisement for The French Carriage Company, \"French's Summer St. Boston,\" showing its carriages",
     "credit": "Mary Evans Prints Online"
+   },
+   {
+    "src": "french-ref-4.webp",
+    "cap": "An 1898 Harvard Lampoon advertisement for The French Carriage Co., Ferdinand F. French, 83 and 85 Summer Street, offering autumn carriages and a repair depot",
+    "credit": "Period Paper"
+   },
+   {
+    "src": "french-ref-5.webp",
+    "cap": "An 1902 advertisement for the French Carriage Co., 83–85 Summer Street, claiming forty years of carriage manufacturing",
+    "credit": "Period Paper"
    }
   ]
  }
