@@ -179,7 +179,6 @@ window.CATALOGUE = [
   "modelHi": "ox-shoe-hi.glb",
   "inches": 4.5,
   "exp": 0.42,
-  "x": -2.55,
   "ry": 0,
   "back": 1
  },
@@ -308,7 +307,6 @@ window.CATALOGUE = [
   "modelHi": "model-t-hubcap-hi.glb",
   "native": 1,
   "exp": 0.45,
-  "x": -1.325,
   "ry": 0,
   "back": 1
  },
@@ -367,7 +365,6 @@ window.CATALOGUE = [
   "modelHi": "bank-hi.glb",
   "inches": 3.5,
   "exp": 0.3,
-  "x": 2.65,
   "ry": 0,
   "back": 1,
   "s": "Coin Bank"
@@ -445,10 +442,8 @@ window.CATALOGUE = [
   "model": "transformer-plate.glb",
   "inches": 3,
   "exp": 0.45,
-  "x": 1.55,
   "ry": 0,
   "tilt": -1.3,
-  "z": 0.05
  },
  {
   "n": "Colonial Shoe Buckle Frame",
@@ -515,10 +510,8 @@ window.CATALOGUE = [
   "model": "buckle.glb",
   "inches": 1.75,
   "exp": 0.22,
-  "x": -3.0,
   "ry": 0.2,
   "tilt": 1.0,
-  "z": -0.1
  },
  {
   "n": "Leigh Chemist Milk Glass Jar Lid",
@@ -571,10 +564,8 @@ window.CATALOGUE = [
   "model": "lid.glb",
   "inches": 2.25,
   "exp": 0.45,
-  "x": -2.3,
   "ry": 0.1,
   "tilt": -0.9,
-  "z": 0.12
  },
  {
   "n": "Tootsietoy Toy Warship",
@@ -624,7 +615,6 @@ window.CATALOGUE = [
   "model": "boat.glb",
   "inches": 6,
   "exp": 0.5,
-  "x": 1.225,
   "ry": 1.5708,
   "back": 1,
   "iry": 1.5708
@@ -690,9 +680,7 @@ window.CATALOGUE = [
   "inches": 1.85,
   "exp": 0.38,
   "placeholder": "bell",
-  "x": -0.1,
   "ry": 0,
-  "z": -0.1
  },
  {
   "n": "Wilson No. 3 Wooden Golf Club Sole Plate",
@@ -756,10 +744,8 @@ window.CATALOGUE = [
   "real": 2.5,
   "inches": 2.62,
   "exp": 0.45,
-  "x": 0.95,
   "ry": 0.1,
   "tilt": -0.9,
-  "z": 0.12
  },
  {
   "n": "Eley Brothers 12-Bore Pinfire Shotgun Cartridge",
@@ -966,8 +952,6 @@ window.CATALOGUE = [
     "credit": "ruthu-4813 (eBay)"
    }
   ],
-  "x": -1.6,
-  "z": -0.1
  },
  {
   "n": "Tower \"Scientific\" Navy Type Earphone",
@@ -1030,8 +1014,6 @@ window.CATALOGUE = [
     "credit": "Radiomuseum"
    }
   ],
-  "x": -0.85,
-  "z": 0.12
  },
  {
   "n": "F. W. Farley Maple Hill Farm Brass Tag",
@@ -1095,8 +1077,6 @@ window.CATALOGUE = [
     "credit": "Google Maps"
    }
   ],
-  "x": 1.95,
-  "z": 0.85
  },
  {
   "n": "Woodbury, Bent & Hall No. 15 Metal Tag",
@@ -1161,8 +1141,6 @@ window.CATALOGUE = [
     "credit": "Restaurant-ing through History"
    }
   ],
-  "x": 2.75,
-  "z": 0.85
  },
  {
   "n": "H.H. Saggahew Sporting Goods Emblem",
@@ -1226,8 +1204,6 @@ window.CATALOGUE = [
     "credit": "Vintage Winter"
    }
   ],
-  "x": 3.15,
-  "z": 0.05
  },
  {
   "n": "Ferd. F. French & Co. Carriage Plate",
@@ -1297,8 +1273,6 @@ window.CATALOGUE = [
     "credit": "Period Paper"
    }
   ],
-  "x": 2.35,
-  "z": 0.05
  }
  ,{
   "n": "Riding Spur",
@@ -1339,7 +1313,9 @@ window.CATALOGUE = [
   "real": 5,
   "back": 1,
   "lift": 1.1,
-  "x": 2.5,
+  "x": 2.35,
+  "pdx": 0.85,
+  "pdy": 0.42,
   "zz": -0.75,
   "tilt": -0.9,
   "ry": 0.3,
@@ -1408,8 +1384,6 @@ window.CATALOGUE = [
   "tilt": 0,
   "ry": 0,
   "exp": 0.6,
-  "x": -3.18,
-  "z": 0.85,
   "gal": [
    {
     "src": "nichols-ref-1.webp",
@@ -1465,7 +1439,6 @@ window.CATALOGUE = [
   "real": 3.5,
   "back": 1,
   "ry": 1.5708,
-  "x": -0.2,
   "exp": 0.6,
   "gal": [
    {

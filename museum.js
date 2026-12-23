@@ -124,9 +124,22 @@ function plaque(a){const c=document.createElement('canvas');c.width=704;c.height
  x.fillStyle='#1d1812';x.fillRect(0,0,352,128);x.strokeStyle='#b8964e';x.lineWidth=3;x.strokeRect(7,7,338,114);x.fillStyle='#f3ead4';x.textAlign='center';
  x.font='700 34px Georgia';x.fillText(String(a.no).padStart(2,'0'),176,48);let fs=30;do{x.font=`italic 600 ${fs--}px Georgia`}while(x.measureText(a.s||a.n).width>310&&fs>10);x.fillText(a.s||a.n,176,94);
  const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=8;
- const m=new T.Mesh(new T.PlaneGeometry(.44,.16),new T.MeshStandardMaterial({map:t,color:(a.back&&a.lift===undefined?0x8a8a8a:0xb4b4b4),roughness:1,metalness:0,envMapIntensity:.25}));if(a.lift!==undefined){m.rotation.x=-.05;m.position.set(a.x+(a.pdx||0),a.lv-.12+(a.pdy||0),a.z+.06)}else{m.rotation.x=-1.2;m.position.set(a.x,a.lv+.035,a.pz)}m.receiveShadow=true;scene.add(m)}
+ const m=new T.Mesh(new T.PlaneGeometry(.44,.16),new T.MeshStandardMaterial({map:t,color:(a.back&&a.lift===undefined?0x8a8a8a:0xb4b4b4),roughness:1,metalness:0,envMapIntensity:.25}));if(a.lift!==undefined){m.rotation.x=-.05;m.position.set(a.x+(a.pdx||0),a.lv-.12+(a.pdy||0),a.zz!==undefined?-1.01:a.z+.06)}else{m.rotation.x=-1.2;m.position.set(a.x,a.lv+.035,a.pz)}m.receiveShadow=true;scene.add(m)}
 const loader=T.GLTFLoader?new T.GLTFLoader():null;let pend=0;const prog=new Map(),NM=A.filter(a=>a.model).length;
 function loadBar(){if(!NM)return;let t=0;prog.forEach(v=>t+=v);const p=Math.min(100,Math.round(t/NM*100));const f=$('loadFill'),n=$('loadPct');if(f)f.style.width=p+'%';if(n)n.textContent=p+'%'}
+/* ---------- automatic layout ----------
+   Any entry WITHOUT an "x" is placed for you, so the display stays balanced as relics are added:
+   - plinth relics ("back":1, not suspended) are spread across the plinth with equal gaps between them
+   - floor relics are spread evenly across the floor, in catalogue order, in a back row and a front row
+     (the front row steers clear of the small-relics tray). Give an entry its own "x" (and "z") to place it by hand. */
+(()=>{const R=3.1,wd=a=>a.inches?a.inches/5:(a.size||.5);
+ const BK=A.filter(a=>a.back&&a.lift===undefined&&a.x===undefined&&!a.tray);
+ if(BK.length){const sum=BK.reduce((s,a)=>s+wd(a),0),n=BK.length,span=Math.min(6.8,Math.max(6,sum+.3*(n-1))),g=n>1?Math.max(.08,(span-sum)/(n-1)):0;let x=-(sum+g*(n-1))/2;BK.forEach(a=>{a.x=x+wd(a)/2;x+=wd(a)+g})}
+ const FL=A.filter(a=>!a.tray&&!a.back&&a.x===undefined),n=FL.length;
+ /* floor relics: one evenly spaced zig-zag, back row / front row alternating in catalogue order, so neighbours never sit in each other's way */
+ if(n){const RR=3.15,st=[];for(let i=0;i<n-1;i++)st.push(Math.max(.46,.55*(wd(FL[i])+wd(FL[i+1]))));
+  const tot=st.reduce((s,v)=>s+v,0),f=n>1?Math.min(1.3,(2*RR-.3)/tot):0;let x=-tot*f/2;
+  FL.forEach((a,i)=>{a.x=n>1?x:0;if(i<n-1)x+=st[i]*f;a.z=n<=5?.3:(i%2?.52:.08)})}})();
 A.forEach((a,i)=>{a.no=i+1;
  if(a.tray){a.x=(TR.indexOf(a)-(TR.length-1)/2)*TSP;a.z=TZ-.08;a.lv=TH+.006;a.pz=TZ+.17;a.ry=a.ry??0}else if(a.back){a.lv=a.lift??.45;a.z=a.zz??(a.lift!==undefined?-1.07:-.75);a.pz=-.38}else{a.lv=0;a.z=a.z??.5;a.pz=a.z+.2;a.ry=a.ry??0}
  if(a.st){const p=new T.Mesh(new T.CylinderGeometry(.2,.22,.06,40),stand);p.position.set(a.x,a.lv+.03,a.z);p.castShadow=p.receiveShadow=true;scene.add(p)}
