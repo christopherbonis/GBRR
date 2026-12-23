@@ -590,6 +590,12 @@ window.CATALOGUE = [
     "full": 1,
     "cap": "The warship as found, held in the hand just after recovery",
     "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "boat-cleaned-side.webp",
+    "tag": "Cleaned · side",
+    "cap": "The warship after cleaning, in side profile, with traces of red paint on its funnels and bridge",
+    "credit": "Greater Boston Relic Recovery"
    }
   ],
   "gal": [
@@ -975,6 +981,12 @@ window.CATALOGUE = [
     "full": 1,
     "cap": "The earphone back as found, held in the hand just after recovery",
     "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "earphone-cleaned-back.webp",
+    "tag": "Cleaned",
+    "cap": "The earphone back after cleaning, engraved \u201cTower Mfg. Corp., Scientific, Navy Type, Boston, Mass., U.S.A.\u201d",
+    "credit": "Greater Boston Relic Recovery"
    }
   ],
   "d": [
@@ -1285,5 +1297,64 @@ window.CATALOGUE = [
   ],
   "x": 2.35,
   "z": 0.05
+ }
+ ,{
+  "n": "Riding Spur",
+  "sub": "A Brass Riding Spur Missing Its Rowel",
+  "per": "Mid-19th to early 20th century, c. 1850–1920",
+  "mat": "Copper alloy, probably brass; iron rowel, missing",
+  "f": "Natick, Massachusetts · Found December 24, 2025",
+  "video": "https://www.youtube.com/shorts/H-ax4Mrvuw0",
+  "photos": [
+   {
+    "src": "spur-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The spur as found, held in the hand just after recovery",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "spur-cleaned-1.webp",
+    "tag": "Cleaned · top",
+    "cap": "The spur after cleaning, seen from above, with both slotted strap terminals and the shank",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "spur-cleaned-2.webp",
+    "tag": "Cleaned · side",
+    "cap": "The spur after cleaning, in profile, showing the flat band and the stub of the shank",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "d": [
+   "This incomplete riding spur was made to be strapped to the heel of a rider's boot. Its curved band ends in two broad terminals, each pierced with two slots for the leather straps that held it in place. A short shank once carried a rowel, the toothed wheel that let the rider press the horse's flank. The iron rowel has corroded away, and the rust at the end of the shank may be what remains of its fitting.",
+   "Before the automobile, horses powered transportation, farming, and military life, and spurs were everyday equipment. The plain, flat-banded form and slotted strap plates suggest a nineteenth- or early twentieth-century date, though plain spurs like this were made over a long period. Found near a pond in Natick, it is a small surviving piece of the equipment once used by riders working across the New England landscape."
+  ],
+  "model": "spur.glb",
+  "inches": 5,
+  "real": 5,
+  "back": 1,
+  "lift": 0.85,
+  "x": 2.5,
+  "tilt": -0.9,
+  "ry": 0.3,
+  "exp": 0.6,
+  "gal": [
+   {
+    "src": "spur-ref-1.webp",
+    "cap": "A reference plate of American spurs; the marked examples have two-slot strap plates like this one",
+    "credit": "Virginia Relics"
+   },
+   {
+    "src": "spur-ref-2.webp",
+    "cap": "A reference page on the Model 1859 cavalry spur, a brass spur with similar slotted strap plates",
+    "credit": "Virginia Relics"
+   },
+   {
+    "src": "spur-ref-3.webp",
+    "cap": "A pair of brass spurs with broad slotted strap plates, for comparison",
+    "credit": "Virginia Relics"
+   }
+  ]
  }
 ];
