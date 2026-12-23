@@ -2,7 +2,7 @@
 if(!window.L||!window.CATALOGUE)return;
 const $=id=>document.getElementById(id),A=window.CATALOGUE;
 // Approximate town-centre coordinates [lat, lng]
-const TOWNS={Brookline:[42.3318,-71.1212],Wellesley:[42.2968,-71.2925],Weston:[42.3668,-71.3029],Newton:[42.3370,-71.2092],Middleborough:[41.8932,-70.9111],Sherborn:[42.2384,-71.3695],Waltham:[42.3765,-71.2356],Arlington:[42.4154,-71.1565],Natick:[42.2834,-71.3495]};
+const TOWNS={Brookline:[42.3318,-71.1212],Wellesley:[42.2968,-71.2925],Weston:[42.3668,-71.3029],Newton:[42.3370,-71.2092],Middleborough:[41.8932,-70.9111],Sherborn:[42.2384,-71.3695],Waltham:[42.3765,-71.2356],Arlington:[42.4154,-71.1565],Natick:[42.2834,-71.3495],Needham:[42.2809,-71.2377]};
 const ESRI='https://server.arcgisonline.com/ArcGIS/rest/services/';
 const STY={
  street:[{u:'https://tile.openstreetmap.org/{z}/{x}/{y}.png',o:{maxZoom:19,attribution:'&copy; OpenStreetMap contributors'}}],

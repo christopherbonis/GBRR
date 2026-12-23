@@ -1357,4 +1357,76 @@ window.CATALOGUE = [
    }
   ]
  }
+ ,{
+  "n": "Nichols Derringer Cap Gun",
+  "sub": "A Toy Derringer from a Texas Cap Gun Maker",
+  "per": "Early 1960s, c. 1961–1965",
+  "mat": "Die-cast metal, probably zinc alloy",
+  "f": "Needham, Massachusetts · Found March 10, 2025",
+  "video": "https://www.youtube.com/shorts/gBr4zv6iahs",
+  "photos": [
+   {
+    "src": "nichols-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The cap gun as found, held in the hand just after recovery",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "d": [
+   "This is a Nichols Derringer, a toy pistol made by Nichols Industries of Jacksonville, Texas. A Nichols company history lists it in 1961 as a replica of the original, a cartridge-loading pellet shooter. A button on the left side released the barrel so a shell could be loaded. This example is stamped \"Nichols U.S.A.\" on the barrel, with the company's \"N\" on the grip, though most of its plating has corroded away.",
+   "Nichols Industries began in Texas in 1946 and became best known for cap pistols. The Derringer arrived in 1961 alongside the Stallion Model 61 and the Buccaneer, which the same list dates to that year, and the company was sold to Kusan in 1965. Found in Needham, Massachusetts, this pocket-sized toy, about three and three-quarter inches long, is a small survivor of mid-twentieth-century childhood play."
+  ],
+  "flat": [
+   {
+    "src": "nichols-cleaned-front.webp",
+    "tag": "Front",
+    "cap": "The side stamped \"Nichols U.S.A.\" on the barrel, after cleaning",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "nichols-cleaned-back.webp",
+    "tag": "Back",
+    "cap": "The reverse side, marked \"Derringer\" on the frame, with heavier plating loss",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "nichols-cleaned-muzzle.webp",
+    "tag": "Muzzle",
+    "cap": "The muzzle end, showing the twin barrel openings",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "nichols-cleaned-top.webp",
+    "tag": "Edge",
+    "cap": "The gun seen edge-on after cleaning, showing the corroded frame",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "model": "nichols-derringer.glb",
+  "inches": 3.75,
+  "real": 3.75,
+  "tilt": -1.3,
+  "ry": 0,
+  "exp": 0.6,
+  "x": -3.0,
+  "z": 0.85,
+  "gal": [
+   {
+    "src": "nichols-ref-1.webp",
+    "cap": "A Nichols Derringer on its original card, marked \"Shell Firing\" and \"Cap Activated,\" with a box of caps",
+    "credit": "Nichols Cap Guns"
+   },
+   {
+    "src": "nichols-ref-2.webp",
+    "cap": "Another carded Nichols Derringer from Jacksonville, Texas, with red pellets and two shells",
+    "credit": "Nichols Cap Guns"
+   },
+   {
+    "src": "nichols-ref-3.webp",
+    "cap": "A Nichols Derringer with two shells and a box of Stallion round caps",
+    "credit": "Nichols Cap Guns"
+   }
+  ]
+ }
 ];
