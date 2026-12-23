@@ -1374,7 +1374,7 @@ window.CATALOGUE = [
    }
   ],
   "d": [
-   "This is a Nichols Derringer, a toy pistol made by Nichols Industries of Jacksonville, Texas. A Nichols company history lists it in 1961 as a replica of the original, a cartridge-loading pellet shooter. A button on the left side released the barrel so a shell could be loaded. This example is stamped \"Nichols U.S.A.\" on the barrel, with the company's \"N\" on the grip, though most of its plating has corroded away.",
+   "This little pistol is a Nichols Derringer, a toy made by Nichols Industries of Jacksonville, Texas. A Nichols company history lists it in 1961 as a replica of the original, a cartridge-loading pellet shooter. A button on the left side released the barrel so a shell could be loaded. This example is stamped \"Nichols U.S.A.\" on the barrel, with the company's \"N\" on the grip, though most of its plating has corroded away.",
    "Nichols Industries began in Texas in 1946 and became best known for cap pistols. The Derringer arrived in 1961 alongside the Stallion Model 61 and the Buccaneer, which the same list dates to that year, and the company was sold to Kusan in 1965. Found in Needham, Massachusetts, this pocket-sized toy, about three and three-quarter inches long, is a small survivor of mid-twentieth-century childhood play."
   ],
   "flat": [
@@ -1426,6 +1426,62 @@ window.CATALOGUE = [
     "src": "nichols-ref-3.webp",
     "cap": "A Nichols Derringer with two shells and a box of Stallion round caps",
     "credit": "Nichols Cap Guns"
+   }
+  ]
+ }
+ ,{
+  "n": "Park Sherman Silent Butler",
+  "s": "Park Sherman Butler",
+  "sub": "A Silent Butler from Springfield, Illinois",
+  "per": "Mid-20th century, c. 1930–1960",
+  "mat": "Brass-colored metal; base metal unconfirmed",
+  "f": "Needham, Massachusetts · Found October 22, 2026",
+  "photos": [
+   {
+    "src": "butler-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The silent butler as found, still caked with soil, with its four round feet visible on the base",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "butler-cleaned-1.webp",
+    "tag": "Cleaned",
+    "cap": "The underside after cleaning, with the Park Sherman maker's mark",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "butler-cleaned-2.webp",
+    "tag": "Cleaned",
+    "cap": "The open tray after cleaning",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "d": [
+   "Silent butlers were the quiet helpers of the mid-century table, small hinged-lid trays for sweeping crumbs from the cloth or emptying an ashtray. This one was made by the Park Sherman Company of Springfield, Illinois, whose P S monogram and arrow are marked on its underside between four small round feet. Its lid and handle are missing, but two rivets mark where they once attached.",
+   "Park Sherman set up shop in the early 1930s, when founder Jacob Sherman bought a former Shanklin Manufacturing plant in Springfield, and its lighters, bar sets and desk accessories were sold through the 1950s. A local newspaper once estimated that most Springfield residents owned a Park Sherman piece without realizing it. Found in the woods of Needham, Massachusetts, this tray is a reminder of the everyday objects that once filled mid-century homes."
+  ],
+  "model": "butler.glb",
+  "inches": 3.5,
+  "real": 3.5,
+  "back": 1,
+  "x": -0.75,
+  "exp": 0.6,
+  "gal": [
+   {
+    "src": "butler-ref-1.webp",
+    "cap": "The underside of a Park Sherman silent butler, with the same maker's mark and four round feet",
+    "credit": "TheNewLifeEdit on Etsy"
+   },
+   {
+    "src": "butler-ref-2.webp",
+    "cap": "A Park Sherman silent butler with its lid raised, showing the hinge and wooden handle mount",
+    "credit": "TheNewLifeEdit on Etsy"
+   },
+   {
+    "src": "butler-ref-3.webp",
+    "cap": "A silent butler with its lid closed and its turned wooden handle attached",
+    "credit": "TheNewLifeEdit on Etsy"
    }
   ]
  }
