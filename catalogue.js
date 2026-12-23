@@ -244,7 +244,7 @@ window.CATALOGUE = [
   "real": 18,
   "inches": 18,
   "exp": 0.45,
-  "x": 0.0,
+  "x": 0,
   "back": 1,
   "lift": 1.05,
   "pdy": 0.36
@@ -443,7 +443,7 @@ window.CATALOGUE = [
   "inches": 3,
   "exp": 0.45,
   "ry": 0,
-  "tilt": -1.3,
+  "tilt": -1.3
  },
  {
   "n": "Colonial Shoe Buckle Frame",
@@ -511,7 +511,7 @@ window.CATALOGUE = [
   "inches": 1.75,
   "exp": 0.22,
   "ry": 0.2,
-  "tilt": 1.0,
+  "tilt": 1
  },
  {
   "n": "Leigh Chemist Milk Glass Jar Lid",
@@ -565,7 +565,62 @@ window.CATALOGUE = [
   "inches": 2.25,
   "exp": 0.45,
   "ry": 0.1,
-  "tilt": -0.9,
+  "tilt": -0.9
+ },
+ {
+  "n": "Pond's Milk Glass Cosmetic Jar",
+  "s": "Pond's Cream Jar",
+  "sub": "A Milk Glass Cream Jar with Its Lid Still On",
+  "per": "Mid-20th century, probably c. 1940–1960",
+  "mat": "Opaque white milk glass; corroded metal lid",
+  "f": "Newton, Massachusetts · Found July 30, 2026",
+  "video": "https://www.youtube.com/shorts/BCo-oH9icFs",
+  "photos": [
+   {
+    "src": "ponds-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The jar as found in the woods, still dusted with soil and fallen-leaf debris",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "ponds-cleaned-side.webp",
+    "tag": "Cleaned",
+    "cap": "The cleaned jar, with its corroded metal lid still in place",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "ponds-cleaned-top.webp",
+    "tag": "Cleaned",
+    "cap": "The lid after cleaning, with the raised PONDS lettering",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "d": [
+   "This small white milk-glass jar once held a Pond's face cream, part of a line of cosmetics that became a familiar sight on dressing tables and bathroom shelves. Cold Cream and Vanishing Cream were the company's best-known products, one made to cleanse the skin and lift away makeup, the other a light, non-greasy base for face powder. Their distinctive white glass jars made these everyday preparations recognizable in homes across America.",
+   "Found in the woods of Newton, the jar recalls a time when personal grooming meant a collection of small, purpose-made glass containers. Milk glass was a favorite for creams and cosmetics for decades, and raised letters spelling PONDS are still legible on this jar's corroded metal lid. By the 1960s, plastic was increasingly replacing glass for many household and cosmetic products, making a jar like this a small reminder of an earlier era."
+  ],
+  "placeholder": "jar",
+  "row": 0,
+  "inches": 1.75,
+  "real": 1.75,
+  "gal": [
+   {
+    "src": "ponds-ref-1.webp",
+    "cap": "A 1950 Pond's Cold Cream advertisement, showing the white jar with its metal lid",
+    "credit": "The Australian Women's Weekly"
+   },
+   {
+    "src": "ponds-ref-2.webp",
+    "cap": "A 1950 Pond's Vanishing Cream advertisement, pitching it as a powder base",
+    "credit": "Internet Archive"
+   },
+   {
+    "src": "ponds-ref-3.webp",
+    "cap": "A second 1950 Pond's Cold Cream advertisement, with the jar beside the \"blush-cleanse\" routine",
+    "credit": "Internet Archive"
+   }
+  ]
  },
  {
   "n": "Tootsietoy Toy Warship",
@@ -680,7 +735,7 @@ window.CATALOGUE = [
   "inches": 1.85,
   "exp": 0.38,
   "placeholder": "bell",
-  "ry": 0,
+  "ry": 0
  },
  {
   "n": "Wilson No. 3 Wooden Golf Club Sole Plate",
@@ -745,7 +800,7 @@ window.CATALOGUE = [
   "inches": 2.62,
   "exp": 0.45,
   "ry": 0.1,
-  "tilt": -0.9,
+  "tilt": -0.9
  },
  {
   "n": "Eley Brothers 12-Bore Pinfire Shotgun Cartridge",
@@ -930,8 +985,8 @@ window.CATALOGUE = [
    }
   ],
   "model": "tin.glb",
-  "inches": 2.0,
-  "real": 2.0,
+  "inches": 2,
+  "real": 2,
   "tilt": -1.3,
   "ry": 0.1,
   "exp": 0.3,
@@ -951,7 +1006,7 @@ window.CATALOGUE = [
     "cap": "A similar tin opened to show its original contents",
     "credit": "ruthu-4813 (eBay)"
    }
-  ],
+  ]
  },
  {
   "n": "Tower \"Scientific\" Navy Type Earphone",
@@ -971,7 +1026,7 @@ window.CATALOGUE = [
    {
     "src": "earphone-cleaned-back.webp",
     "tag": "Cleaned",
-    "cap": "The earphone back after cleaning, engraved \u201cTower Mfg. Corp., Scientific, Navy Type, Boston, Mass., U.S.A.\u201d",
+    "cap": "The earphone back after cleaning, engraved “Tower Mfg. Corp., Scientific, Navy Type, Boston, Mass., U.S.A.”",
     "credit": "Greater Boston Relic Recovery"
    }
   ],
@@ -983,8 +1038,8 @@ window.CATALOGUE = [
   "inches": 1.8,
   "real": 1.75,
   "tilt": 0.9,
-  "ry": 2.0,
-  "iry": 2.0,
+  "ry": 2,
+  "iry": 2,
   "itilt": 1.07,
   "exp": 0.3,
   "gal": [
@@ -1013,7 +1068,7 @@ window.CATALOGUE = [
     "cap": "A full Tower advertisement pairing the Scientific headphones with the Eiffel Tower, headed \"The World's Greatest Headset Value\" and describing \"polished aluminum cases\"",
     "credit": "Radiomuseum"
    }
-  ],
+  ]
  },
  {
   "n": "F. W. Farley Maple Hill Farm Brass Tag",
@@ -1050,8 +1105,8 @@ window.CATALOGUE = [
    }
   ],
   "model": "farley-tag.glb",
-  "inches": 2.0,
-  "real": 2.0,
+  "inches": 2,
+  "real": 2,
   "tilt": -1.3,
   "ry": 0,
   "exp": 0.3,
@@ -1076,7 +1131,7 @@ window.CATALOGUE = [
     "cap": "The house at 701 Lincoln Street in Waltham, the former Maple Hill Farm, as seen today from Smith Street",
     "credit": "Google Maps"
    }
-  ],
+  ]
  },
  {
   "n": "Woodbury, Bent & Hall No. 15 Metal Tag",
@@ -1140,7 +1195,7 @@ window.CATALOGUE = [
     "cap": "An 1905 advertisement for the Cobweb Cafe in Honolulu, promoting meals, wines, and liquors",
     "credit": "Restaurant-ing through History"
    }
-  ],
+  ]
  },
  {
   "n": "H.H. Saggahew Sporting Goods Emblem",
@@ -1177,8 +1232,8 @@ window.CATALOGUE = [
    }
   ],
   "model": "sag-emblem.glb",
-  "inches": 2.0,
-  "real": 2.0,
+  "inches": 2,
+  "real": 2,
   "tilt": -1.3,
   "ry": 0,
   "exp": 0.3,
@@ -1203,7 +1258,7 @@ window.CATALOGUE = [
     "cap": "A closer view of the Saggahew \"Quality\" label on a snowshoe crossbar",
     "credit": "Vintage Winter"
    }
-  ],
+  ]
  },
  {
   "n": "Ferd. F. French & Co. Carriage Plate",
@@ -1272,9 +1327,9 @@ window.CATALOGUE = [
     "cap": "An 1902 advertisement for the French Carriage Co., 83–85 Summer Street, claiming forty years of carriage manufacturing",
     "credit": "Period Paper"
    }
-  ],
- }
- ,{
+  ]
+ },
+ {
   "n": "Riding Spur",
   "sub": "A Brass Riding Spur Missing Its Rowel",
   "per": "Mid-19th to early 20th century, c. 1850–1920",
@@ -1305,8 +1360,8 @@ window.CATALOGUE = [
    }
   ],
   "d": [
-   "This incomplete riding spur was made to be strapped to the heel of a rider's boot. Its curved band ends in two broad terminals, each pierced with two slots for the leather straps that held it in place. A short shank once carried a rowel, the toothed wheel that let the rider press the horse's flank. The iron rowel has corroded away, and the rust at the end of the shank may be what remains of its fitting.",
-   "Before the automobile, horses powered transportation, farming, and military life, and spurs were everyday equipment. The plain, flat-banded form and slotted strap plates suggest a nineteenth- or early twentieth-century date, though plain spurs like this were made over a long period. Found near a pond in Natick, it is a small surviving piece of the equipment once used by riders working across the New England landscape."
+   "This riding spur was made to be strapped to the heel of a rider's boot. Its curved band ends in two broad terminals, each pierced with two slots for the leather straps that held it in place. A short shank once carried a rowel, the toothed wheel that let the rider urge a horse onward, but the iron rowel has long since corroded away, leaving rust at the end of the shank that may be all that remains of its fitting.",
+   "Before the automobile, horses powered transportation, farming, and military life, and spurs were everyday equipment, as ordinary to a rider as a good pair of boots. The plain, flat-banded form and slotted strap plates suggest a nineteenth- or early twentieth-century date, though plain spurs like this were made over a long period. Found near a pond in Natick, this spur is a small surviving piece of the gear that riders once carried across the New England landscape."
   ],
   "model": "spur.glb",
   "inches": 5,
@@ -1337,8 +1392,8 @@ window.CATALOGUE = [
     "credit": "Virginia Relics"
    }
   ]
- }
- ,{
+ },
+ {
   "n": "Nichols Derringer Cap Gun",
   "sub": "A Toy Derringer from a Texas Cap Gun Maker",
   "per": "Early 1960s, c. 1961–1965",
@@ -1355,8 +1410,8 @@ window.CATALOGUE = [
    }
   ],
   "d": [
-   "This little pistol is a Nichols Derringer, a toy made by Nichols Industries of Jacksonville, Texas. A Nichols company history lists it in 1961 as a replica of the original, a cartridge-loading pellet shooter. A button on the left side released the barrel so a shell could be loaded. This example is stamped \"Nichols U.S.A.\" on the barrel, with the company's \"N\" on the grip, though most of its plating has corroded away.",
-   "Nichols Industries began in Texas in 1946 and became best known for cap pistols. The Derringer arrived in 1961 alongside the Stallion Model 61 and the Buccaneer, which the same list dates to that year, and the company was sold to Kusan in 1965. Found in Needham, Massachusetts, this pocket-sized toy, about three and three-quarter inches long, is a small survivor of mid-twentieth-century childhood play."
+   "This little pistol is a Nichols Derringer, a toy made by Nichols Industries of Jacksonville, Texas. Listed in 1961 as a replica of the original, it was a cartridge-loading pellet shooter: a button on the left side released the barrel so a shell could be loaded. This example is stamped \"Nichols U.S.A.\" on the barrel, with the company's \"N\" on the grip, though most of its plating has corroded away.",
+   "Nichols Industries began in Texas in 1946 and became best known for its cap pistols. The Derringer arrived in 1961 alongside the Stallion Model 61 and the Buccaneer, and by 1965 the company had been sold to Kusan. Found in Needham, Massachusetts, this pocket-sized toy, about three and three-quarter inches long, is a small survivor of the cowboy-and-pistol play that filled many mid-twentieth-century childhoods."
   ],
   "flat": [
    {
@@ -1401,8 +1456,8 @@ window.CATALOGUE = [
     "credit": "Nichols Cap Guns"
    }
   ]
- }
- ,{
+ },
+ {
   "n": "Park Sherman Silent Butler",
   "s": "Silent Butler",
   "sub": "A Crumb Catcher for the Mid-Century Dinner Table",
@@ -1457,63 +1512,8 @@ window.CATALOGUE = [
     "credit": "TheNewLifeEdit on Etsy"
    }
   ]
- }
- ,{
-  "n": "Pond's Milk Glass Cosmetic Jar",
-  "s": "Pond's Cream Jar",
-  "sub": "A Milk Glass Cream Jar with Its Lid Still On",
-  "per": "Mid-20th century, probably c. 1940–1960",
-  "mat": "Opaque white milk glass; corroded metal lid",
-  "f": "Newton, Massachusetts · Found July 30, 2026",
-  "video": "https://www.youtube.com/shorts/BCo-oH9icFs",
-  "photos": [
-   {
-    "src": "ponds-found.jpg",
-    "tag": "As found",
-    "full": 1,
-    "cap": "The jar as found in the woods, still dusted with soil and fallen-leaf debris",
-    "credit": "Greater Boston Relic Recovery"
-   },
-   {
-    "src": "ponds-cleaned-side.webp",
-    "tag": "Cleaned",
-    "cap": "The cleaned jar, with its corroded metal lid still in place",
-    "credit": "Greater Boston Relic Recovery"
-   },
-   {
-    "src": "ponds-cleaned-top.webp",
-    "tag": "Cleaned",
-    "cap": "The lid after cleaning, with the raised PONDS lettering",
-    "credit": "Greater Boston Relic Recovery"
-   }
-  ],
-  "d": [
-   "This small white milk-glass jar once held a Pond's face cream, part of a line of cosmetics that became a familiar sight on dressing tables and bathroom shelves. Cold Cream and Vanishing Cream were the company's best-known products: Cold Cream cleansed the skin and lifted away makeup, while the lighter Vanishing Cream served as a base for face powder. Raised letters spelling PONDS are still legible on the corroded metal lid.",
-   "Found in the woods of Newton, the jar recalls a period when personal grooming involved a collection of small, purpose-made glass containers. Milk glass jars like this one were made in huge numbers, mostly from the 1920s to the 1950s. By the 1960s, plastic was increasingly replacing glass for many household and cosmetic products, making a jar like this a small reminder of an earlier era."
-  ],
-  "placeholder": "jar",
-  "back": 1,
-  "inches": 1.75,
-  "real": 1.75,
-  "gal": [
-   {
-    "src": "ponds-ref-1.webp",
-    "cap": "A 1950 Pond's Cold Cream advertisement, showing the white jar with its metal lid",
-    "credit": "The Australian Women's Weekly"
-   },
-   {
-    "src": "ponds-ref-2.webp",
-    "cap": "A 1950 Pond's Vanishing Cream advertisement, pitching it as a powder base",
-    "credit": "Internet Archive"
-   },
-   {
-    "src": "ponds-ref-3.webp",
-    "cap": "A second 1950 Pond's Cold Cream advertisement, with the jar beside the \"blush-cleanse\" routine",
-    "credit": "Internet Archive"
-   }
-  ]
- }
- ,{
+ },
+ {
   "n": "Vintage Stork Club Powder Compact",
   "s": "Stork Club Compact",
   "sub": "A Top-Hatted Stork from a Famous Manhattan Nightclub",
@@ -1549,10 +1549,11 @@ window.CATALOGUE = [
    }
   ],
   "d": [
-   "This compact was made as a souvenir of Manhattan's celebrated Stork Club, its name and emblem tying an everyday powder case to one of America's best-known nightspots. Compacts like this one held pressed powder for quick touch-ups. At least some Stork Club compacts were made by Cigogne Inc., a name that means \"stork\" in French. This one is worn and patinated, but its top-hatted stork and the club's name are still there.",
-   "Sherman Billingsley opened the Stork Club in 1929, and it became a gathering place for movie stars, politicians, writers and New York society. He was known for lavish hospitality, and for giving favored patrons gifts such as perfume and gold compacts. Found along the Crosstown Trail in Wellesley, Massachusetts, this small compact carries the name of a Manhattan institution whose glittering nightlife has long since disappeared."
+   "This compact was made as a souvenir of Manhattan's celebrated Stork Club, its name and emblem connecting an everyday powder case to one of America's best-known nightspots. At least some Stork Club compacts were made by Cigogne Inc., a company whose name means \"stork\" in French. Though weathered considerably, this one still shows its top-hatted stork and the club's name, a connection to the glamorous world for which it was made.",
+   "Founded in 1929 by Sherman Billingsley, the Stork Club became a gathering place for movie stars, politicians, writers, and New York society. Billingsley was known for his extravagant hospitality and for presenting favored patrons with gifts, including perfume and gold compacts. Found along the Crosstown Trail in Wellesley, Massachusetts, this small compact carries the name of a Manhattan institution whose world of celebrity and nightlife has long since disappeared."
   ],
   "placeholder": "compact",
+  "row": 1,
   "inches": 2.5,
   "real": 2.5,
   "gal": [
@@ -1585,6 +1586,72 @@ window.CATALOGUE = [
     "src": "stork-ref-6.webp",
     "cap": "Sherman Billingsley at the Stork Club in 1951, in an advertisement",
     "credit": "Liggett & Myers"
+   }
+  ]
+ },
+ {
+  "n": "Elgin American Powder Compact",
+  "s": "Elgin American Compact",
+  "sub": "A Handbag Companion That Still Wears Its Maker's Name",
+  "per": "Mid-20th century, probably 1940s–1950s",
+  "mat": "Metal with decorative finish; base alloy unconfirmed",
+  "f": "Wellesley, Massachusetts · Found November 11, 2025",
+  "video": "https://www.youtube.com/shorts/eZcqqcyQUnc",
+  "photos": [
+   {
+    "src": "elgin-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The compact as found, held open on the ground, with its engraved powder lid and Elgin American nameplate already showing",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "elgin-cleaned-open.webp",
+    "tag": "Cleaned",
+    "cap": "The cleaned compact, open to show its engraved powder lid and the Elgin American nameplate",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "elgin-cleaned-lid.webp",
+    "tag": "Cleaned",
+    "cap": "The closed lid after cleaning, with traces of its white finish and scrolled pattern",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "d": [
+   "Bearing the Elgin American name, this rectangular powder compact is a reminder of a time when even everyday accessories were made with an eye for style. Compacts like this one rode in handbags for quick touch-ups. When first opened after its long burial, this example still carried the faint scent of makeup, a remarkable trace of the person who once used it. Though its finish has weathered, its shape and maker's name remain.",
+   "Elgin American was a subsidiary of the Illinois Watch Case Company of Elgin, Illinois, and entered the compact business in 1923. Its compacts were made through the 1940s and 1950s, bringing a touch of style to an ordinary daily routine, until the company closed in the early 1960s. Found in a mowed field in Wellesley, this well-worn compact has lost much of its polish, but it still connects us to the fashions and personal rituals of mid-century life."
+  ],
+  "model": "elgin.glb",
+  "row": 0,
+  "inches": 3,
+  "real": 3,
+  "exp": 0.42,
+  "gal": [
+   {
+    "src": "elgin-ref-1.webp",
+    "cap": "A similar Elgin American compact, opened to show its mirror and engraved powder lid",
+    "credit": "Rabbitcreek1 on eBay"
+   },
+   {
+    "src": "elgin-ref-2.webp",
+    "cap": "An Elgin American compact opened to show its powder puff, signed with the company name",
+    "credit": "GoosesTreasureShop on Etsy"
+   },
+   {
+    "src": "elgin-ref-3.webp",
+    "cap": "A December 1948 Elgin American advertisement, \"The Perfect Christmas Gift\"",
+    "credit": "GoAntiques"
+   },
+   {
+    "src": "elgin-ref-4.webp",
+    "cap": "A 1950 Elgin American advertisement showing compacts, lighters and dresser sets as Mother's Day gifts",
+    "credit": "SaraZen_Products on eBay"
+   },
+   {
+    "src": "elgin-ref-5.webp",
+    "cap": "An Elgin American Christmas gift advertisement from the 1950s",
+    "credit": "mirluck on eBay"
    }
   ]
  }

@@ -171,9 +171,9 @@ function loadBar(){if(!NM)return;let t=0;prog.forEach(v=>t+=v);const p=Math.min(
  if(BK.length){const sum=BK.reduce((s,a)=>s+wd(a),0),n=BK.length,span=Math.min(6.8,Math.max(6,sum+.3*(n-1))),g=n>1?Math.max(.08,(span-sum)/(n-1)):0;let x=-(sum+g*(n-1))/2;BK.forEach(a=>{a.x=x+wd(a)/2;x+=wd(a)+g})}
  const FL=A.filter(a=>!a.tray&&!a.back&&a.x===undefined),n=FL.length;
  /* floor relics: one evenly spaced zig-zag, back row / front row alternating in catalogue order, so neighbours never sit in each other's way */
- if(n){const RR=3.15,st=[];for(let i=0;i<n-1;i++)st.push(Math.max(.46,.55*(wd(FL[i])+wd(FL[i+1]))));
+ if(n){const RR=3.3,st=[];for(let i=0;i<n-1;i++)st.push(Math.max(.46,.55*(wd(FL[i])+wd(FL[i+1]))));
   const tot=st.reduce((s,v)=>s+v,0),f=n>1?Math.min(1.3,(2*RR-.3)/tot):0;let x=-tot*f/2;
-  FL.forEach((a,i)=>{a.x=n>1?x:0;if(i<n-1)x+=st[i]*f;a.z=n<=5?.3:(i%2?.52:.08)})}})();
+  FL.forEach((a,i)=>{a.x=n>1?x:0;if(i<n-1)x+=st[i]*f;a.z=n<=5?.3:(a.row!==undefined?(a.row?.52:.08):(i%2?.52:.08))})}})();
 A.forEach((a,i)=>{a.no=i+1;
  if(a.tray){a.x=(TR.indexOf(a)-(TR.length-1)/2)*TSP;a.z=TZ-.08;a.lv=TH+.006;a.pz=TZ+.17;a.ry=a.ry??0}else if(a.back){a.lv=a.lift??.45;a.z=a.zz??(a.lift!==undefined?-1.07:-.75);a.pz=-.38}else{a.lv=0;a.z=a.z??.5;a.pz=a.z+.2;a.ry=a.ry??0}
  if(a.st){const p=new T.Mesh(new T.CylinderGeometry(.2,.22,.06,40),stand);p.position.set(a.x,a.lv+.03,a.z);p.castShadow=p.receiveShadow=true;scene.add(p)}
