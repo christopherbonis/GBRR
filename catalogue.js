@@ -94,8 +94,8 @@ window.CATALOGUE = [
   "model": "plate.glb",
   "inches": 7,
   "exp": 0.4,
-  "x": -2.35,
-  "lift": 0.72,
+  "x": -2.5,
+  "lift": 0.85,
   "ry": 0.18,
   "tilt": -0.12,
   "back": 1,
@@ -179,7 +179,7 @@ window.CATALOGUE = [
   "modelHi": "ox-shoe-hi.glb",
   "inches": 4.5,
   "exp": 0.42,
-  "x": -2.7,
+  "x": -2.55,
   "ry": 0,
   "back": 1
  },
@@ -308,7 +308,7 @@ window.CATALOGUE = [
   "modelHi": "model-t-hubcap-hi.glb",
   "native": 1,
   "exp": 0.45,
-  "x": -1.45,
+  "x": -1.325,
   "ry": 0,
   "back": 1
  },
@@ -367,7 +367,7 @@ window.CATALOGUE = [
   "modelHi": "bank-hi.glb",
   "inches": 3.5,
   "exp": 0.3,
-  "x": 1.95,
+  "x": 2.65,
   "ry": 0,
   "back": 1,
   "s": "Coin Bank"
@@ -624,7 +624,7 @@ window.CATALOGUE = [
   "model": "boat.glb",
   "inches": 6,
   "exp": 0.5,
-  "x": 0.1,
+  "x": 1.225,
   "ry": 1.5708,
   "back": 1,
   "iry": 1.5708
@@ -1338,7 +1338,7 @@ window.CATALOGUE = [
   "inches": 5,
   "real": 5,
   "back": 1,
-  "lift": 0.85,
+  "lift": 1.1,
   "x": 2.5,
   "zz": -0.75,
   "tilt": -0.9,
@@ -1430,8 +1430,8 @@ window.CATALOGUE = [
  }
  ,{
   "n": "Park Sherman Silent Butler",
-  "s": "Park Sherman Butler",
-  "sub": "A Silent Butler from Springfield, Illinois",
+  "s": "Silent Butler",
+  "sub": "A Crumb Catcher for the Mid-Century Dinner Table",
   "per": "Mid-20th century, c. 1930–1960",
   "mat": "Brass-colored metal; base metal unconfirmed",
   "f": "Needham, Massachusetts · Found October 22, 2026",
@@ -1464,7 +1464,8 @@ window.CATALOGUE = [
   "inches": 3.5,
   "real": 3.5,
   "back": 1,
-  "x": -0.75,
+  "ry": 1.5708,
+  "x": -0.2,
   "exp": 0.6,
   "gal": [
    {
