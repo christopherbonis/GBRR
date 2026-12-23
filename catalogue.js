@@ -1458,4 +1458,58 @@ window.CATALOGUE = [
    }
   ]
  }
+ ,{
+  "n": "Pond's Milk Glass Cosmetic Jar",
+  "s": "Pond's Cream Jar",
+  "sub": "A Milk Glass Cream Jar with Its Lid Still On",
+  "per": "Mid-20th century, probably c. 1940–1960",
+  "mat": "Opaque white milk glass; corroded metal lid",
+  "f": "Newton, Massachusetts · Found July 30, 2026",
+  "video": "https://www.youtube.com/shorts/BCo-oH9icFs",
+  "photos": [
+   {
+    "src": "ponds-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The jar as found in the woods, still dusted with soil and fallen-leaf debris",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "ponds-cleaned-side.webp",
+    "tag": "Cleaned",
+    "cap": "The cleaned jar, with its corroded metal lid still in place",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "ponds-cleaned-top.webp",
+    "tag": "Cleaned",
+    "cap": "The lid after cleaning, with the raised PONDS lettering",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "d": [
+   "This small white milk-glass jar once held a Pond's face cream, part of a line of cosmetics that became a familiar sight on dressing tables and bathroom shelves. Cold Cream and Vanishing Cream were the company's best-known products: Cold Cream cleansed the skin and lifted away makeup, while the lighter Vanishing Cream served as a base for face powder. Raised letters spelling PONDS are still legible on the corroded metal lid.",
+   "Found in the woods of Newton, the jar recalls a period when personal grooming involved a collection of small, purpose-made glass containers. Milk glass jars like this one were made in huge numbers, mostly from the 1920s to the 1950s. By the 1960s, plastic was increasingly replacing glass for many household and cosmetic products, making a jar like this a small reminder of an earlier era."
+  ],
+  "placeholder": "jar",
+  "inches": 1.75,
+  "real": 1.75,
+  "gal": [
+   {
+    "src": "ponds-ref-1.webp",
+    "cap": "A 1950 Pond's Cold Cream advertisement, showing the white jar with its metal lid",
+    "credit": "The Australian Women's Weekly"
+   },
+   {
+    "src": "ponds-ref-2.webp",
+    "cap": "A 1950 Pond's Vanishing Cream advertisement, pitching it as a powder base",
+    "credit": "Internet Archive"
+   },
+   {
+    "src": "ponds-ref-3.webp",
+    "cap": "A second 1950 Pond's Cold Cream advertisement, with the jar beside the \"blush-cleanse\" routine",
+    "credit": "Internet Archive"
+   }
+  ]
+ }
 ];

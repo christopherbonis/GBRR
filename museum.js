@@ -57,6 +57,21 @@ const B={
   const mk=sx=>{const m=mesh(new T.ExtrudeGeometry(sh,{depth:.02,bevelEnabled:true,bevelSize:.006,bevelThickness:.005,curveSegments:28}),MT.iron,.004,9);m.rotation.x=-PI/2;m.scale.x=sx;m.position.x=sx*.12;return m};return grp(mk(1),mk(-1))},
  bell:()=>{const p=[[.17,0],[.165,.03],[.15,.1],[.12,.2],[.09,.29],[.06,.35],[.04,.38],[0,.39],[0,.375],[.035,.365],[.055,.335],[.085,.27],[.115,.18],[.14,.1],[.153,.03],[.158,0]];
   const b=mesh(lathe(p,48),MT.brass,.004,12);const l=mesh(new T.TorusGeometry(.04,.012,8,16),MT.brass,.002);l.position.y=.43;return grp(b,l)},
+ jar:()=>{const gl=new T.MeshPhysicalMaterial({color:0xcdc9bd,roughness:.34,metalness:0,clearcoat:.5,clearcoatRoughness:.3,envMapIntensity:.55,side:T.DoubleSide});
+  if(!MT.cap){MT.cap=mat('#4a3a2e',['#c9c6bd','#8a5a30','#2a1e16','#b8b4aa','#6a3d1c'],{roughness:.75,metalness:.55});
+   const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');x.fillStyle='#33271f';x.fillRect(0,0,256,256);
+   for(let i=0;i<1400;i++){x.globalAlpha=.25+Math.random()*.5;x.fillStyle=['#cfcdc4','#a9a69c','#8a5a30','#1c140f','#7a4a22'][i%5];x.beginPath();x.arc(Math.random()*256,Math.random()*256,.6+Math.random()*Math.random()*5,0,7);x.fill()}
+   x.globalAlpha=1;x.fillStyle='#d9d6cc';x.font='bold 40px Arial,Helvetica,sans-serif';x.textAlign='center';x.textBaseline='middle';if(x.letterSpacing!==undefined)x.letterSpacing='5px';x.fillText('PONDS',128,138);
+   for(let i=0;i<260;i++){x.globalAlpha=.55;x.fillStyle=i%2?'#33271f':'#8a5a30';x.beginPath();x.arc(60+Math.random()*140,115+Math.random()*50,.8+Math.random()*2.2,0,7);x.fill()}
+   const sc=document.createElement('canvas');sc.width=512;sc.height=120;const y=sc.getContext('2d');y.fillStyle='#4a392c';y.fillRect(0,0,512,120);
+   for(let i=0;i<1100;i++){y.globalAlpha=.3+Math.random()*.5;y.fillStyle=['#c9c6bd','#a9a69c','#8a5a30','#1c140f','#6a3d1c'][i%5];y.beginPath();y.arc(Math.random()*512,Math.random()*120,.5+Math.random()*Math.random()*2.6,0,7);y.fill()}
+   const st=new T.CanvasTexture(sc);st.encoding=T.sRGBEncoding;st.wrapS=T.RepeatWrapping;MT.capSide=new T.MeshStandardMaterial({map:st,roughness:.75,metalness:.5});
+   const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=4;MT.capTop=new T.MeshStandardMaterial({map:t,roughness:.7,metalness:.5})}
+  /* 1.75 in wide milk-glass cream jar, about 2.15 in tall with its metal cap (1 unit = 5 in) */
+  const body=mesh(lathe([[0,0],[.165,0],[.175,.012],[.175,.3],[.172,.325],[.15,.338],[.125,.342],[.118,.36],[0,.36]],64),gl,0);
+  const cap=mesh(lathe([[.118,.33],[.136,.336],[.137,.358],[.122,.362],[.12,.4],[.128,.405],[.128,.426],[.122,.431]],64),MT.capSide,0);
+  const top=new T.Mesh(new T.CircleGeometry(.121,48),MT.capTop);top.rotation.x=-PI/2;top.position.y=.4312;
+  return grp(body,cap,top)},
  frame:()=>{const pts=[[-.2,-.12],[-.08,-.16],[.08,-.14],[.2,-.1],[.22,0],[.2,.1],[.08,.15],[-.08,.13],[-.2,.1],[-.23,0]];const t=mesh(tube(pts.map(q=>[q[0],0,q[1]]),.024,true,80,10),MT.brass,.006,10);t.scale.y=.55;return grp(t)},
  flat:()=>{const s=mesh(new T.SphereGeometry(.12,36,22),MT.lead,.012,8);s.scale.set(1.25,.32,1);s.rotation.y=.5;return grp(s)},
  iron:()=>grp(mesh(tube([[-.3,0,0],[-.12,.03,.1],[.1,0,.12],[.3,.06,-.02]],.04,false,60,10),MT.iron,.012,9),(()=>{const e=mesh(new T.BoxGeometry(.14,.025,.12,8,2,8),MT.iron,.012,9);e.position.set(.33,.05,-.02);return e})()),
