@@ -590,10 +590,12 @@ window.CATALOGUE = [
     "full": 1,
     "cap": "The warship as found, held in the hand just after recovery",
     "credit": "Greater Boston Relic Recovery"
-   },
+   }
+  ],
+  "flat": [
    {
     "src": "boat-cleaned-side.webp",
-    "tag": "Cleaned · side",
+    "tag": "Side",
     "cap": "The warship after cleaning, in side profile, with traces of red paint on its funnels and bridge",
     "credit": "Greater Boston Relic Recovery"
    }
@@ -1312,16 +1314,18 @@ window.CATALOGUE = [
     "full": 1,
     "cap": "The spur as found, held in the hand just after recovery",
     "credit": "Greater Boston Relic Recovery"
-   },
+   }
+  ],
+  "flat": [
    {
     "src": "spur-cleaned-1.webp",
-    "tag": "Cleaned · top",
+    "tag": "Top",
     "cap": "The spur after cleaning, seen from above, with both slotted strap terminals and the shank",
     "credit": "Greater Boston Relic Recovery"
    },
    {
     "src": "spur-cleaned-2.webp",
-    "tag": "Cleaned · side",
+    "tag": "Side",
     "cap": "The spur after cleaning, in profile, showing the flat band and the stub of the shank",
     "credit": "Greater Boston Relic Recovery"
    }
@@ -1336,6 +1340,7 @@ window.CATALOGUE = [
   "back": 1,
   "lift": 0.85,
   "x": 2.5,
+  "zz": -0.75,
   "tilt": -0.9,
   "ry": 0.3,
   "exp": 0.6,
@@ -1395,21 +1400,15 @@ window.CATALOGUE = [
     "tag": "Muzzle",
     "cap": "The muzzle end, showing the twin barrel openings",
     "credit": "Greater Boston Relic Recovery"
-   },
-   {
-    "src": "nichols-cleaned-top.webp",
-    "tag": "Edge",
-    "cap": "The gun seen edge-on after cleaning, showing the corroded frame",
-    "credit": "Greater Boston Relic Recovery"
    }
   ],
-  "model": "nichols-derringer.glb",
+  "model": "nichols-scan.glb",
   "inches": 3.75,
   "real": 3.75,
-  "tilt": -1.3,
+  "tilt": 0,
   "ry": 0,
   "exp": 0.6,
-  "x": -3.0,
+  "x": -3.18,
   "z": 0.85,
   "gal": [
    {
