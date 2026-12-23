@@ -72,6 +72,25 @@ const B={
   const cap=mesh(lathe([[.118,.33],[.136,.336],[.137,.358],[.122,.362],[.12,.4],[.128,.405],[.128,.426],[.122,.431]],64),MT.capSide,0);
   const top=new T.Mesh(new T.CircleGeometry(.121,48),MT.capTop);top.rotation.x=-PI/2;top.position.y=.4312;
   return grp(body,cap,top)},
+ compact:()=>{if(!MT.stork){
+   const c=document.createElement('canvas');c.width=c.height=512;const x=c.getContext('2d');x.fillStyle='#5a5638';x.fillRect(0,0,512,512);
+   for(let i=0;i<2200;i++){x.globalAlpha=.25+Math.random()*.45;x.fillStyle=['#8fa070','#a2623e','#4d4b30','#b8a86c','#6d6a46'][i%5];x.beginPath();x.arc(Math.random()*512,Math.random()*512,.8+Math.random()*Math.random()*7,0,7);x.fill()}
+   x.globalAlpha=.95;x.strokeStyle='#23220f';x.fillStyle='#2e2d17';x.lineWidth=7;x.lineCap='round';
+   x.beginPath();x.ellipse(235,285,72,34,-.25,0,7);x.fill();                 /* body */
+   x.beginPath();x.moveTo(170,275);x.quadraticCurveTo(120,290,100,335);x.quadraticCurveTo(150,320,185,305);x.fill(); /* tail feathers */
+   x.beginPath();x.moveTo(290,262);x.quadraticCurveTo(340,250,335,190);x.quadraticCurveTo(332,160,322,140);x.stroke(); /* neck */
+   x.beginPath();x.moveTo(322,140);x.lineTo(342,248);x.lineWidth=5;x.stroke();x.lineWidth=7;                                  /* long bill, held like a cane */
+   x.fillRect(312,92,34,38);x.fillRect(304,128,50,9);                                                                       /* top hat */
+   x.beginPath();x.moveTo(236,318);x.lineTo(256,420);x.moveTo(236,318);x.lineTo(222,360);x.lineTo(248,372);x.stroke();        /* legs */
+   x.font='italic bold 46px Georgia,serif';x.textAlign='center';x.fillText('STORK CLUB',256,462);
+   x.globalAlpha=.55;for(let i=0;i<900;i++){x.fillStyle=['#7a7650','#9aa97c','#a2623e'][i%3];x.beginPath();x.arc(Math.random()*512,Math.random()*512,.8+Math.random()*3,0,7);x.fill()}
+   const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=4;
+   MT.stork=new T.MeshStandardMaterial({map:t,color:0x7a7a6e,roughness:.9,metalness:.15,envMapIntensity:.25});MT.storkSide=new T.MeshStandardMaterial({color:0x2e2b1c,roughness:.9,metalness:.2,envMapIntensity:.25})}
+  /* 2.5 in wide round powder compact, about 0.4 in thick (1 unit = 5 in) */
+  const body=mesh(lathe([[0,0],[.244,0],[.25,.01],[.25,.08],[.246,.09],[0,.09]],72),MT.storkSide,0);
+  const top=new T.Mesh(new T.CircleGeometry(.246,64),MT.stork);top.rotation.x=-PI/2;top.position.y=.0906;
+  const tab=mesh(new T.BoxGeometry(.07,.012,.03),MT.storkSide,0);tab.position.set(0,.085,-.255);
+  return grp(body,top,tab)},
  frame:()=>{const pts=[[-.2,-.12],[-.08,-.16],[.08,-.14],[.2,-.1],[.22,0],[.2,.1],[.08,.15],[-.08,.13],[-.2,.1],[-.23,0]];const t=mesh(tube(pts.map(q=>[q[0],0,q[1]]),.024,true,80,10),MT.brass,.006,10);t.scale.y=.55;return grp(t)},
  flat:()=>{const s=mesh(new T.SphereGeometry(.12,36,22),MT.lead,.012,8);s.scale.set(1.25,.32,1);s.rotation.y=.5;return grp(s)},
  iron:()=>grp(mesh(tube([[-.3,0,0],[-.12,.03,.1],[.1,0,.12],[.3,.06,-.02]],.04,false,60,10),MT.iron,.012,9),(()=>{const e=mesh(new T.BoxGeometry(.14,.025,.12,8,2,8),MT.iron,.012,9);e.position.set(.33,.05,-.02);return e})()),

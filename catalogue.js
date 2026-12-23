@@ -1492,6 +1492,7 @@ window.CATALOGUE = [
    "Found in the woods of Newton, the jar recalls a period when personal grooming involved a collection of small, purpose-made glass containers. Milk glass jars like this one were made in huge numbers, mostly from the 1920s to the 1950s. By the 1960s, plastic was increasingly replacing glass for many household and cosmetic products, making a jar like this a small reminder of an earlier era."
   ],
   "placeholder": "jar",
+  "back": 1,
   "inches": 1.75,
   "real": 1.75,
   "gal": [
@@ -1509,6 +1510,81 @@ window.CATALOGUE = [
     "src": "ponds-ref-3.webp",
     "cap": "A second 1950 Pond's Cold Cream advertisement, with the jar beside the \"blush-cleanse\" routine",
     "credit": "Internet Archive"
+   }
+  ]
+ }
+ ,{
+  "n": "Vintage Stork Club Powder Compact",
+  "s": "Stork Club Compact",
+  "sub": "A Top-Hatted Stork from a Famous Manhattan Nightclub",
+  "per": "Mid-20th century, probably 1940s–1950s",
+  "mat": "Metal, with decorative finish; base alloy unconfirmed",
+  "f": "Wellesley, Massachusetts · Found July 5, 2026",
+  "video": "https://www.youtube.com/shorts/Rxg3p5WKAd0",
+  "photos": [
+   {
+    "src": "stork-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The compact as found, with the stork and club name just visible through the soil",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "stork-cleaned-front.webp",
+    "tag": "Cleaned",
+    "cap": "The lid after cleaning, with the top-hatted stork and the club's name",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "stork-cleaned-inside-1.webp",
+    "tag": "Cleaned",
+    "cap": "The inside of the compact after cleaning",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "stork-cleaned-inside-2.webp",
+    "tag": "Cleaned",
+    "cap": "An orange disc inside the compact, with faint Stork Club lettering",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "d": [
+   "This compact was made as a souvenir of Manhattan's celebrated Stork Club, its name and emblem tying an everyday powder case to one of America's best-known nightspots. Compacts like this one held pressed powder for quick touch-ups. At least some Stork Club compacts were made by Cigogne Inc., a name that means \"stork\" in French. This one is worn and patinated, but its top-hatted stork and the club's name are still there.",
+   "Sherman Billingsley opened the Stork Club in 1929, and it became a gathering place for movie stars, politicians, writers and New York society. He was known for lavish hospitality, and for giving favored patrons gifts such as perfume and gold compacts. Found along the Crosstown Trail in Wellesley, Massachusetts, this small compact carries the name of a Manhattan institution whose glittering nightlife has long since disappeared."
+  ],
+  "placeholder": "compact",
+  "inches": 2.5,
+  "real": 2.5,
+  "gal": [
+   {
+    "src": "stork-ref-1.webp",
+    "cap": "A Stork Club compact with its stork and club name in enamel",
+    "credit": "1stDibs"
+   },
+   {
+    "src": "stork-ref-2.webp",
+    "cap": "The same style of compact opened, showing its mirror and pressed powder",
+    "credit": "1stDibs"
+   },
+   {
+    "src": "stork-ref-3.webp",
+    "cap": "Gifts that Stork Club owner Sherman Billingsley presented to favored patrons, in a 1944 feature",
+    "credit": "Life Magazine"
+   },
+   {
+    "src": "stork-ref-4.webp",
+    "cap": "The Cub Room at the Stork Club in November 1944",
+    "credit": "Time Inc."
+   },
+   {
+    "src": "stork-ref-5.webp",
+    "cap": "A Stork Club promotional card from its early years on East 51st Street, naming its entertainers",
+    "credit": "The Stork Club"
+   },
+   {
+    "src": "stork-ref-6.webp",
+    "cap": "Sherman Billingsley at the Stork Club in 1951, in an advertisement",
+    "credit": "Liggett & Myers"
    }
   ]
  }
