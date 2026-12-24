@@ -1200,6 +1200,48 @@ window.CATALOGUE = [
   ]
  },
  {
+  "n": "S. H. Frost Identification Tag",
+  "s": "S. H. Frost Tag",
+  "sub": "A Brass Tag That Points to a Natick Soldier",
+  "per": "19th century, possibly Civil War era",
+  "mat": "Copper alloy, probably brass",
+  "f": "Natick, Massachusetts · Found May 7, 2025",
+  "photos": [
+   {
+    "src": "frost-tag-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The tag as found, held in the hand just after recovery",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "d": [
+   "Stamped with the name \"S. H. Frost,\" the words \"Natick, Mass.,\" and the number 370, this slim plate was made to mark something as his. A hole at one end and a rivet at the other suggest it was fastened to a larger object, perhaps a trunk, a piece of luggage, or a shoe case sent out of town. Its precise purpose remains unknown, but the markings point toward Sylvester H. Frost, a West Natick shoemaker born in 1842 who owned his own shop.",
+   "Frost enlisted in the 13th Massachusetts Volunteer Infantry on June 29, 1861, fought at Antietam, rose from private to sergeant, and mustered out in 1864. The only record found that lists him by initials, Natick's 1861 militia enrollment, places \"S. H. Frost\" at roughly the position of this number, a tantalizing match the imperfect handwritten list cannot confirm. The tag may even have traveled with him later, as a member of the Grand Army of the Republic. Found just over a mile from his grave, it connects us to a local man whose life bridged Natick's shoemaking trade and the Civil War. The full research behind the identification is presented in the video linked below."
+  ],
+  "flat": [
+   {
+    "src": "frost-tag-cleaned-front.webp",
+    "tag": "Front",
+    "cap": "The front of the tag, stamped \"S. H. Frost, Natick, Mass., No. 370\"",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "frost-tag-cleaned-back.webp",
+    "tag": "Back",
+    "cap": "The back of the tag, showing the rivet and a worn, plain brass surface",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "model": "frost-tag.glb",
+  "inches": 4,
+  "real": 4,
+  "tilt": -1.3,
+  "ry": 0,
+  "exp": 0.3,
+  "video": "https://www.youtube.com/watch?v=Iq_9HuL0UXI"
+ },
+ {
   "n": "H.H. Saggahew Sporting Goods Emblem",
   "s": "Saggahew Emblem",
   "sub": "An Emblem from a Haverhill Sporting Goods Brand",
