@@ -108,7 +108,7 @@ const glass=new T.MeshPhysicalMaterial({color:0xffffff,roughness:.03,metalness:0
 const box=(w,h,d,m,x,y,z,sh=true)=>{const o=new T.Mesh(new T.BoxGeometry(w,h,d),m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=sh;scene.add(o);return o};
 box(W+.4,.9,D+.4,walnut,0,-.45,0);box(W+.6,.12,D+.6,frameM,0,-.84,0);
 const fl=new T.Mesh(new T.PlaneGeometry(W,D),velvet);fl.rotation.x=-PI/2;fl.position.y=.002;fl.receiveShadow=true;scene.add(fl);
-box(W-.2,.45,.9,velvet,0,.225,-.75-DZ);
+box(W-.2,.45,.9,velvet,0,.225,-.75-DZ);const MH=.2,PF=-.3-DZ;box(W-.4,MH,1,velvet,0,MH/2,PF+.5);box(W-.4,.03,.025,frameM,0,MH-.012,PF+1,false);
 box(W,H,.05,walnut,0,H/2,-D/2+.025);
 [[-1,-1],[1,-1],[-1,1],[1,1]].forEach(([sx,sz])=>box(.07,H,.07,frameM,sx*W/2,H/2,sz*D/2,false));
 [0,H].forEach(y=>{box(W,.06,.07,frameM,0,y,D/2,false);box(W,.06,.07,frameM,0,y,-D/2,false);box(.07,.06,D,frameM,-W/2,y,0,false);box(.07,.06,D,frameM,W/2,y,0,false)});
@@ -152,13 +152,18 @@ function loadBar(){if(!NM)return;let t=0;prog.forEach(v=>t+=v);const p=Math.min(
 (()=>{const R=3.1,wd=a=>a.inches?a.inches/5:(a.size||.5);
  const BK=A.filter(a=>a.back&&a.lift===undefined&&a.x===undefined&&!a.tray);
  if(BK.length){const sum=BK.reduce((s,a)=>s+wd(a),0),n=BK.length,span=Math.min(6.8,Math.max(6,sum+.3*(n-1))),g=n>1?Math.max(.08,(span-sum)/(n-1)):0;let x=-(sum+g*(n-1))/2;BK.forEach(a=>{a.x=x+wd(a)/2;x+=wd(a)+g})}
+ /* floor relics sit in tiers: the largest on the middle platform (two rows), the smallest on the floor (two rows), biggest at the back and smallest at the front.
+    Inside each row they are grouped by "type" (plate, container, other) and then by size. Give an entry its own "x" (and "z") to place it by hand. */
  const FL=A.filter(a=>!a.tray&&!a.back&&a.x===undefined),n=FL.length;
- /* floor relics: one evenly spaced zig-zag, back row / front row alternating in catalogue order, so neighbours never sit in each other's way */
- if(n){const RR=4.05,st=[];for(let i=0;i<n-1;i++)st.push(Math.max(.46,.55*(wd(FL[i])+wd(FL[i+1]))));
-  const tot=st.reduce((s,v)=>s+v,0),f=n>1?Math.min(1.45,(2*RR-.3)/tot):0;let x=-tot*f/2;
-  FL.forEach((a,i)=>{a.x=n>1?x:0;if(i<n-1)x+=st[i]*f;a.z=n<=5?.3:[-.32,.08,.48,.88][i%4]})}})();
+ if(n){const TY={plate:0,container:1},ty=a=>TY[a.type]??2,sz=a=>a.inches||a.size*5||2;
+  const rows=[{z:PF+.36,lv:MH},{z:PF+.78,lv:MH},{z:.38,lv:0},{z:.74,lv:0}],nr=n<=5?1:4,SP=7.8;
+  const srt=FL.slice().sort((p,q)=>sz(q)-sz(p)||ty(p)-ty(q));let k=0;
+  for(let r=0;r<nr;r++){const cnt=nr===1?n:Math.round(n*(r+1)/nr)-Math.round(n*r/nr),rowItems=srt.slice(k,k+cnt);k+=cnt;
+   rowItems.sort((p,q)=>ty(p)-ty(q)||sz(q)-sz(p));
+   const sum=rowItems.reduce((t,a)=>t+wd(a),0),m=rowItems.length,g=m>1?Math.min(.9,Math.max(.1,(SP-sum)/(m-1))):0;let x=-(sum+g*(m-1))/2;
+   rowItems.forEach(a=>{a.x=x+wd(a)/2;x+=wd(a)+g;a.z=nr===1?.3:rows[r].z;a.tierLv=nr===1?0:rows[r].lv})}}})();
 A.forEach((a,i)=>{a.no=i+1;
- if(a.tray){a.x=(TR.indexOf(a)-(TR.length-1)/2)*TSP;a.z=TZ-.08;a.lv=TH+.006;a.pz=TZ+.17;a.ry=a.ry??0}else if(a.back){a.lv=a.lift??.45;a.z=a.zz??(a.lift!==undefined?-1.07-DZ:-.75-DZ);a.pz=-.38-DZ}else{a.lv=0;a.z=a.z??.5;a.pz=a.z+(a.placeholder==='compact'?.33:.2);a.ry=a.ry??0}
+ if(a.tray){a.x=(TR.indexOf(a)-(TR.length-1)/2)*TSP;a.z=TZ-.08;a.lv=TH+.006;a.pz=TZ+.17;a.ry=a.ry??0}else if(a.back){a.lv=a.lift??.45;a.z=a.zz??(a.lift!==undefined?-1.07-DZ:-.75-DZ);a.pz=-.38-DZ}else{a.lv=a.tierLv||0;a.z=a.z??.5;a.pz=a.z+(a.placeholder==='compact'?.33:.2);a.ry=a.ry??0}
  if(a.st){const p=new T.Mesh(new T.CylinderGeometry(.2,.22,.06,40),stand);p.position.set(a.x,a.lv+.03,a.z);p.castShadow=p.receiveShadow=true;scene.add(p)}
  const g=grp((B[a.placeholder]||B.balls)());if(a.model)g.children[0].visible=false;Object.defineProperty(g.userData,'a',{value:a,enumerable:false});a.g=g;place(g,a);scene.add(g);groups.push(g);plaque(a);loadModel(a)});
 

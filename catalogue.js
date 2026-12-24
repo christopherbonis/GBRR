@@ -443,7 +443,8 @@ window.CATALOGUE = [
   "inches": 3,
   "exp": 0.45,
   "ry": 0,
-  "tilt": -1.3
+  "tilt": -1.3,
+  "type": "plate"
  },
  {
   "n": "Colonial Shoe Buckle Frame",
@@ -511,7 +512,8 @@ window.CATALOGUE = [
   "inches": 1.75,
   "exp": 0.22,
   "ry": 0.2,
-  "tilt": 1
+  "tilt": 1,
+  "type": "other"
  },
  {
   "n": "Leigh Chemist Milk Glass Jar Lid",
@@ -565,7 +567,8 @@ window.CATALOGUE = [
   "inches": 2.25,
   "exp": 0.45,
   "ry": 0.1,
-  "tilt": -0.9
+  "tilt": -0.9,
+  "type": "container"
  },
  {
   "n": "Pond's Milk Glass Cosmetic Jar",
@@ -622,7 +625,8 @@ window.CATALOGUE = [
     "cap": "The lid after cleaning, with the raised PONDS lettering",
     "credit": "Greater Boston Relic Recovery"
    }
-  ]
+  ],
+  "type": "container"
  },
  {
   "n": "Tootsietoy Toy Warship",
@@ -749,7 +753,8 @@ window.CATALOGUE = [
   "inches": 1.85,
   "exp": 0.38,
   "placeholder": "bell",
-  "ry": 0
+  "ry": 0,
+  "type": "other"
  },
  {
   "n": "Wilson No. 3 Wooden Golf Club Sole Plate",
@@ -814,7 +819,8 @@ window.CATALOGUE = [
   "inches": 2.62,
   "exp": 0.45,
   "ry": 0.1,
-  "tilt": -0.9
+  "tilt": -0.9,
+  "type": "plate"
  },
  {
   "n": "Eley Brothers 12-Bore Pinfire Shotgun Cartridge",
@@ -1020,7 +1026,8 @@ window.CATALOGUE = [
     "cap": "A similar tin opened to show its original contents",
     "credit": "ruthu-4813 (eBay)"
    }
-  ]
+  ],
+  "type": "container"
  },
  {
   "n": "Tower \"Scientific\" Navy Type Earphone",
@@ -1082,7 +1089,8 @@ window.CATALOGUE = [
     "cap": "A full Tower advertisement pairing the Scientific headphones with the Eiffel Tower, headed \"The World's Greatest Headset Value\" and describing \"polished aluminum cases\"",
     "credit": "Radiomuseum"
    }
-  ]
+  ],
+  "type": "other"
  },
  {
   "n": "F. W. Farley Maple Hill Farm Brass Tag",
@@ -1145,7 +1153,8 @@ window.CATALOGUE = [
     "cap": "The house at 701 Lincoln Street in Waltham, the former Maple Hill Farm, as seen today from Smith Street",
     "credit": "Google Maps"
    }
-  ]
+  ],
+  "type": "plate"
  },
  {
   "n": "Woodbury, Bent & Hall No. 15 Metal Tag",
@@ -1209,7 +1218,8 @@ window.CATALOGUE = [
     "cap": "An 1905 advertisement for the Cobweb Cafe in Honolulu, promoting meals, wines, and liquors",
     "credit": "Restaurant-ing through History"
    }
-  ]
+  ],
+  "type": "plate"
  },
  {
   "n": "S. H. Frost Identification Tag",
@@ -1252,7 +1262,8 @@ window.CATALOGUE = [
   "ry": 0,
   "exp": 0.26,
   "video": "https://www.youtube.com/watch?v=Iq_9HuL0UXI",
-  "env": 0.12
+  "env": 0.12,
+  "type": "plate"
  },
  {
   "n": "Boston & Worcester and Boston & Albany Railroad Baggage Checks",
@@ -1361,7 +1372,8 @@ window.CATALOGUE = [
     "credit": "Railroadiana Online"
    }
   ],
-  "env": 0.12
+  "env": 0.12,
+  "type": "plate"
  },
  {
   "n": "H.H. Saggahew Sporting Goods Emblem",
@@ -1424,7 +1436,8 @@ window.CATALOGUE = [
     "cap": "A closer view of the Saggahew \"Quality\" label on a snowshoe crossbar",
     "credit": "Vintage Winter"
    }
-  ]
+  ],
+  "type": "plate"
  },
  {
   "n": "Ferd. F. French & Co. Carriage Plate",
@@ -1493,7 +1506,8 @@ window.CATALOGUE = [
     "cap": "An 1902 advertisement for the French Carriage Co., 83–85 Summer Street, claiming forty years of carriage manufacturing",
     "credit": "Period Paper"
    }
-  ]
+  ],
+  "type": "plate"
  },
  {
   "n": "Riding Spur",
@@ -1621,7 +1635,8 @@ window.CATALOGUE = [
     "cap": "A Nichols Derringer with two shells and a box of Stallion round caps",
     "credit": "Nichols Cap Guns"
    }
-  ]
+  ],
+  "type": "other"
  },
  {
   "n": "Park Sherman Silent Butler",
@@ -1755,7 +1770,8 @@ window.CATALOGUE = [
     "cap": "An orange disc inside the compact, with faint Stork Club lettering",
     "credit": "Greater Boston Relic Recovery"
    }
-  ]
+  ],
+  "type": "container"
  },
  {
   "n": "Elgin American Powder Compact",
@@ -1821,6 +1837,7 @@ window.CATALOGUE = [
     "cap": "An Elgin American Christmas gift advertisement from the 1950s",
     "credit": "mirluck on eBay"
    }
-  ]
+  ],
+  "type": "container"
  }
 ];
