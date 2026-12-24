@@ -57,38 +57,21 @@ const B={
   const mk=sx=>{const m=mesh(new T.ExtrudeGeometry(sh,{depth:.02,bevelEnabled:true,bevelSize:.006,bevelThickness:.005,curveSegments:28}),MT.iron,.004,9);m.rotation.x=-PI/2;m.scale.x=sx;m.position.x=sx*.12;return m};return grp(mk(1),mk(-1))},
  bell:()=>{const p=[[.17,0],[.165,.03],[.15,.1],[.12,.2],[.09,.29],[.06,.35],[.04,.38],[0,.39],[0,.375],[.035,.365],[.055,.335],[.085,.27],[.115,.18],[.14,.1],[.153,.03],[.158,0]];
   const b=mesh(lathe(p,48),MT.brass,.004,12);const l=mesh(new T.TorusGeometry(.04,.012,8,16),MT.brass,.002);l.position.y=.43;return grp(b,l)},
- jar:()=>{const gl=new T.MeshPhysicalMaterial({color:0xcdc9bd,roughness:.34,metalness:0,clearcoat:.5,clearcoatRoughness:.3,envMapIntensity:.55,side:T.DoubleSide});
-  if(!MT.cap){MT.cap=mat('#4a3a2e',['#c9c6bd','#8a5a30','#2a1e16','#b8b4aa','#6a3d1c'],{roughness:.75,metalness:.55});
-   const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');x.fillStyle='#33271f';x.fillRect(0,0,256,256);
-   for(let i=0;i<1400;i++){x.globalAlpha=.25+Math.random()*.5;x.fillStyle=['#cfcdc4','#a9a69c','#8a5a30','#1c140f','#7a4a22'][i%5];x.beginPath();x.arc(Math.random()*256,Math.random()*256,.6+Math.random()*Math.random()*5,0,7);x.fill()}
-   x.globalAlpha=1;x.fillStyle='#d9d6cc';x.font='bold 40px Arial,Helvetica,sans-serif';x.textAlign='center';x.textBaseline='middle';if(x.letterSpacing!==undefined)x.letterSpacing='5px';x.fillText('PONDS',128,138);
-   for(let i=0;i<260;i++){x.globalAlpha=.55;x.fillStyle=i%2?'#33271f':'#8a5a30';x.beginPath();x.arc(60+Math.random()*140,115+Math.random()*50,.8+Math.random()*2.2,0,7);x.fill()}
-   const sc=document.createElement('canvas');sc.width=512;sc.height=120;const y=sc.getContext('2d');y.fillStyle='#4a392c';y.fillRect(0,0,512,120);
-   for(let i=0;i<1100;i++){y.globalAlpha=.3+Math.random()*.5;y.fillStyle=['#c9c6bd','#a9a69c','#8a5a30','#1c140f','#6a3d1c'][i%5];y.beginPath();y.arc(Math.random()*512,Math.random()*120,.5+Math.random()*Math.random()*2.6,0,7);y.fill()}
-   const st=new T.CanvasTexture(sc);st.encoding=T.sRGBEncoding;st.wrapS=T.RepeatWrapping;MT.capSide=new T.MeshStandardMaterial({map:st,roughness:.75,metalness:.5});
-   const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=4;MT.capTop=new T.MeshStandardMaterial({map:t,roughness:.7,metalness:.5})}
-  /* 1.75 in wide milk-glass cream jar, about 2.15 in tall with its metal cap (1 unit = 5 in) */
-  const body=mesh(lathe([[0,0],[.165,0],[.175,.012],[.175,.3],[.172,.325],[.15,.338],[.125,.342],[.118,.36],[0,.36]],64),gl,0);
-  const cap=mesh(lathe([[.118,.33],[.136,.336],[.137,.358],[.122,.362],[.12,.4],[.128,.405],[.128,.426],[.122,.431]],64),MT.capSide,0);
-  const top=new T.Mesh(new T.CircleGeometry(.121,48),MT.capTop);top.rotation.x=-PI/2;top.position.y=.4312;
+ jar:()=>{if(!MT.jarOK){MT.jarOK=1;const L=new T.TextureLoader(),tx=(u,r,o,m)=>{const t=L.load(u);t.encoding=T.sRGBEncoding;t.anisotropy=4;t.repeat.set(r[0],r[1]);t.offset.set(o[0],o[1]);if(m){t.wrapS=T.MirroredRepeatWrapping}return t};
+   /* real photo textures: cap top from ponds-cleaned-top, cap band from ponds-cleaned-side (alpha bbox crops) */
+   MT.capTop=new T.MeshStandardMaterial({map:tx('ponds-cleaned-top.webp',[925/1124,939/1077],[130/1124,1-1008/1077]),roughness:.8,metalness:.25,color:0xd8d8d8,envMapIntensity:.3});
+   MT.capSide=new T.MeshStandardMaterial({map:tx('ponds-cleaned-side.webp',[.33,.2],[.17,.5],1),roughness:.8,metalness:.25,color:0xd8d8d8,envMapIntensity:.3});
+   MT.glass=new T.MeshPhysicalMaterial({color:0xe9e6dc,roughness:.34,metalness:0,clearcoat:.5,clearcoatRoughness:.3,envMapIntensity:.5,side:T.DoubleSide})}
+  /* 1.75 in tall milk-glass cream jar (longest edge), body about 1.2 in wide, cap nearly as wide as the body, as in the photos (1 unit = 5 in) */
+  const body=mesh(lathe([[0,0],[.112,0],[.12,.01],[.12,.232],[.116,.246],[.1,.252],[.092,.254],[0,.254]],64),MT.glass,0);
+  const cap=mesh(lathe([[.092,.246],[.1,.25],[.1,.266],[.106,.27],[.108,.275],[.108,.347],[.104,.35]],64),MT.capSide,0);
+  const top=new T.Mesh(new T.CircleGeometry(.104,64),MT.capTop);top.rotation.x=-PI/2;top.position.y=.3503;
   return grp(body,cap,top)},
- compact:()=>{if(!MT.stork){
-   const c=document.createElement('canvas');c.width=c.height=512;const x=c.getContext('2d');x.fillStyle='#5a5638';x.fillRect(0,0,512,512);
-   for(let i=0;i<2200;i++){x.globalAlpha=.25+Math.random()*.45;x.fillStyle=['#8fa070','#a2623e','#4d4b30','#b8a86c','#6d6a46'][i%5];x.beginPath();x.arc(Math.random()*512,Math.random()*512,.8+Math.random()*Math.random()*7,0,7);x.fill()}
-   x.globalAlpha=.95;x.strokeStyle='#23220f';x.fillStyle='#2e2d17';x.lineWidth=7;x.lineCap='round';
-   x.beginPath();x.ellipse(235,285,72,34,-.25,0,7);x.fill();                 /* body */
-   x.beginPath();x.moveTo(170,275);x.quadraticCurveTo(120,290,100,335);x.quadraticCurveTo(150,320,185,305);x.fill(); /* tail feathers */
-   x.beginPath();x.moveTo(290,262);x.quadraticCurveTo(340,250,335,190);x.quadraticCurveTo(332,160,322,140);x.stroke(); /* neck */
-   x.beginPath();x.moveTo(322,140);x.lineTo(342,248);x.lineWidth=5;x.stroke();x.lineWidth=7;                                  /* long bill, held like a cane */
-   x.fillRect(312,92,34,38);x.fillRect(304,128,50,9);                                                                       /* top hat */
-   x.beginPath();x.moveTo(236,318);x.lineTo(256,420);x.moveTo(236,318);x.lineTo(222,360);x.lineTo(248,372);x.stroke();        /* legs */
-   x.font='italic bold 46px Georgia,serif';x.textAlign='center';x.fillText('STORK CLUB',256,462);
-   x.globalAlpha=.55;for(let i=0;i<900;i++){x.fillStyle=['#7a7650','#9aa97c','#a2623e'][i%3];x.beginPath();x.arc(Math.random()*512,Math.random()*512,.8+Math.random()*3,0,7);x.fill()}
-   const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=4;
-   MT.stork=new T.MeshStandardMaterial({map:t,color:0x7a7a6e,roughness:.9,metalness:.15,envMapIntensity:.25});MT.storkSide=new T.MeshStandardMaterial({color:0x2e2b1c,roughness:.9,metalness:.2,envMapIntensity:.25})}
-  /* 2.5 in wide round powder compact, about 0.4 in thick (1 unit = 5 in) */
+ compact:()=>{if(!MT.stork){const t=new T.TextureLoader().load('stork-cleaned-front.webp');t.encoding=T.sRGBEncoding;t.anisotropy=4;t.repeat.set(1073/1223,1075/1225);t.offset.set(75/1223,1-1150/1225);
+   MT.stork=new T.MeshStandardMaterial({map:t,color:0xc8c8c8,roughness:.85,metalness:.2,envMapIntensity:.3});MT.storkSide=new T.MeshStandardMaterial({color:0x6a634c,roughness:.8,metalness:.3,envMapIntensity:.3})}
+  /* 2.5 in wide round powder compact, about 0.45 in thick; top is the real cleaned photo (1 unit = 5 in) */
   const body=mesh(lathe([[0,0],[.244,0],[.25,.01],[.25,.08],[.246,.09],[0,.09]],72),MT.storkSide,0);
-  const top=new T.Mesh(new T.CircleGeometry(.246,64),MT.stork);top.rotation.x=-PI/2;top.position.y=.0906;
+  const top=new T.Mesh(new T.CircleGeometry(.248,72),MT.stork);top.rotation.x=-PI/2;top.position.y=.0906;
   const tab=mesh(new T.BoxGeometry(.07,.012,.03),MT.storkSide,0);tab.position.set(0,.085,-.255);
   return grp(body,top,tab)},
  frame:()=>{const pts=[[-.2,-.12],[-.08,-.16],[.08,-.14],[.2,-.1],[.22,0],[.2,.1],[.08,.15],[-.08,.13],[-.2,.1],[-.23,0]];const t=mesh(tube(pts.map(q=>[q[0],0,q[1]]),.024,true,80,10),MT.brass,.006,10);t.scale.y=.55;return grp(t)},
@@ -109,11 +92,11 @@ const A=window.CATALOGUE;
 
 /* ---------- main scene ---------- */
 const scene=new T.Scene();scene.background=new T.Color(0x070605);scene.fog=new T.FogExp2(0x070605,.045);scene.environment=ENV;
-const cam=new T.PerspectiveCamera(38,1,.1,100);cam.position.set(0,1.9,innerWidth<innerHeight?15.5:10.2);
-const ctl=new T.OrbitControls(cam,R.domElement);ctl.target.set(0,.95,0);ctl.enableDamping=true;ctl.dampingFactor=.07;ctl.minDistance=1.6;ctl.maxDistance=12;ctl.maxPolarAngle=PI*.53;
+const cam=new T.PerspectiveCamera(38,1,.1,100);cam.position.set(0,1.9,innerWidth<innerHeight?18.5:12.2);
+const ctl=new T.OrbitControls(cam,R.domElement);ctl.target.set(0,.95,0);ctl.enableDamping=true;ctl.dampingFactor=.07;ctl.minDistance=1.6;ctl.maxDistance=15;ctl.maxPolarAngle=PI*.53;
 const lo=new T.Vector3(-3,0,-2),hi=new T.Vector3(3,2.2,2);ctl.addEventListener('change',()=>ctl.target.clamp(lo,hi));
 
-const W=7.2,D=2.6,H=2.6;
+const W=8.8,D=2.6,H=2.6;
 const wc=document.createElement('canvas');wc.width=wc.height=512;const wx=wc.getContext('2d');wx.fillStyle='#35210f';wx.fillRect(0,0,512,512);
 for(let i=0;i<260;i++){wx.strokeStyle=`rgba(${Math.random()<.5?'10,5,0':'120,80,40'},${.05+Math.random()*.12})`;wx.lineWidth=1+Math.random()*3;wx.beginPath();const y=Math.random()*512,ph=Math.random()*6,am=2+Math.random()*6;for(let x=0;x<=512;x+=16)wx.lineTo(x,y+Math.sin(x*.02+ph)*am);wx.stroke()}
 const wt=new T.CanvasTexture(wc);wt.encoding=T.sRGBEncoding;wt.wrapS=wt.wrapT=T.RepeatWrapping;
@@ -171,9 +154,9 @@ function loadBar(){if(!NM)return;let t=0;prog.forEach(v=>t+=v);const p=Math.min(
  if(BK.length){const sum=BK.reduce((s,a)=>s+wd(a),0),n=BK.length,span=Math.min(6.8,Math.max(6,sum+.3*(n-1))),g=n>1?Math.max(.08,(span-sum)/(n-1)):0;let x=-(sum+g*(n-1))/2;BK.forEach(a=>{a.x=x+wd(a)/2;x+=wd(a)+g})}
  const FL=A.filter(a=>!a.tray&&!a.back&&a.x===undefined),n=FL.length;
  /* floor relics: one evenly spaced zig-zag, back row / front row alternating in catalogue order, so neighbours never sit in each other's way */
- if(n){const RR=3.3,st=[];for(let i=0;i<n-1;i++)st.push(Math.max(.46,.55*(wd(FL[i])+wd(FL[i+1]))));
-  const tot=st.reduce((s,v)=>s+v,0),f=n>1?Math.min(1.3,(2*RR-.3)/tot):0;let x=-tot*f/2;
-  FL.forEach((a,i)=>{a.x=n>1?x:0;if(i<n-1)x+=st[i]*f;a.z=n<=5?.3:(a.row!==undefined?(a.row?.52:.08):(i%2?.52:.08))})}})();
+ if(n){const RR=4.05,st=[];for(let i=0;i<n-1;i++)st.push(Math.max(.46,.55*(wd(FL[i])+wd(FL[i+1]))));
+  const tot=st.reduce((s,v)=>s+v,0),f=n>1?Math.min(1.45,(2*RR-.3)/tot):0;let x=-tot*f/2;
+  FL.forEach((a,i)=>{a.x=n>1?x:0;if(i<n-1)x+=st[i]*f;a.z=n<=5?.3:[-.02,.28,.58][i%3]})}})();
 A.forEach((a,i)=>{a.no=i+1;
  if(a.tray){a.x=(TR.indexOf(a)-(TR.length-1)/2)*TSP;a.z=TZ-.08;a.lv=TH+.006;a.pz=TZ+.17;a.ry=a.ry??0}else if(a.back){a.lv=a.lift??.45;a.z=a.zz??(a.lift!==undefined?-1.07:-.75);a.pz=-.38}else{a.lv=0;a.z=a.z??.5;a.pz=a.z+.2;a.ry=a.ry??0}
  if(a.st){const p=new T.Mesh(new T.CylinderGeometry(.2,.22,.06,40),stand);p.position.set(a.x,a.lv+.03,a.z);p.castShadow=p.receiveShadow=true;scene.add(p)}

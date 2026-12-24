@@ -582,18 +582,6 @@ window.CATALOGUE = [
     "full": 1,
     "cap": "The jar as found in the woods, still dusted with soil and fallen-leaf debris",
     "credit": "Greater Boston Relic Recovery"
-   },
-   {
-    "src": "ponds-cleaned-side.webp",
-    "tag": "Cleaned",
-    "cap": "The cleaned jar, with its corroded metal lid still in place",
-    "credit": "Greater Boston Relic Recovery"
-   },
-   {
-    "src": "ponds-cleaned-top.webp",
-    "tag": "Cleaned",
-    "cap": "The lid after cleaning, with the raised PONDS lettering",
-    "credit": "Greater Boston Relic Recovery"
    }
   ],
   "d": [
@@ -619,6 +607,20 @@ window.CATALOGUE = [
     "src": "ponds-ref-3.webp",
     "cap": "A second 1950 Pond's Cold Cream advertisement, with the jar beside the \"blush-cleanse\" routine",
     "credit": "Internet Archive"
+   }
+  ],
+  "flat": [
+   {
+    "src": "ponds-cleaned-side.webp",
+    "tag": "Side",
+    "cap": "The cleaned jar, with its corroded metal lid still in place",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "ponds-cleaned-top.webp",
+    "tag": "Lid",
+    "cap": "The lid after cleaning, with the raised PONDS lettering",
+    "credit": "Greater Boston Relic Recovery"
    }
   ]
  },
@@ -1528,24 +1530,6 @@ window.CATALOGUE = [
     "full": 1,
     "cap": "The compact as found, with the stork and club name just visible through the soil",
     "credit": "Greater Boston Relic Recovery"
-   },
-   {
-    "src": "stork-cleaned-front.webp",
-    "tag": "Cleaned",
-    "cap": "The lid after cleaning, with the top-hatted stork and the club's name",
-    "credit": "Greater Boston Relic Recovery"
-   },
-   {
-    "src": "stork-cleaned-inside-1.webp",
-    "tag": "Cleaned",
-    "cap": "The inside of the compact after cleaning",
-    "credit": "Greater Boston Relic Recovery"
-   },
-   {
-    "src": "stork-cleaned-inside-2.webp",
-    "tag": "Cleaned",
-    "cap": "An orange disc inside the compact, with faint Stork Club lettering",
-    "credit": "Greater Boston Relic Recovery"
    }
   ],
   "d": [
@@ -1586,6 +1570,26 @@ window.CATALOGUE = [
     "src": "stork-ref-6.webp",
     "cap": "Sherman Billingsley at the Stork Club in 1951, in an advertisement",
     "credit": "Liggett & Myers"
+   }
+  ],
+  "flat": [
+   {
+    "src": "stork-cleaned-front.webp",
+    "tag": "Front",
+    "cap": "The lid after cleaning, with the top-hatted stork and the club's name",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "stork-cleaned-inside-1.webp",
+    "tag": "Inside",
+    "cap": "The inside of the compact after cleaning",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "stork-cleaned-inside-2.webp",
+    "tag": "Inside",
+    "cap": "An orange disc inside the compact, with faint Stork Club lettering",
+    "credit": "Greater Boston Relic Recovery"
    }
   ]
  },
