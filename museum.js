@@ -57,6 +57,9 @@ const B={
   const mk=sx=>{const m=mesh(new T.ExtrudeGeometry(sh,{depth:.02,bevelEnabled:true,bevelSize:.006,bevelThickness:.005,curveSegments:28}),MT.iron,.004,9);m.rotation.x=-PI/2;m.scale.x=sx;m.position.x=sx*.12;return m};return grp(mk(1),mk(-1))},
  bell:()=>{const p=[[.17,0],[.165,.03],[.15,.1],[.12,.2],[.09,.29],[.06,.35],[.04,.38],[0,.39],[0,.375],[.035,.365],[.055,.335],[.085,.27],[.115,.18],[.14,.1],[.153,.03],[.158,0]];
   const b=mesh(lathe(p,48),MT.brass,.004,12);const l=mesh(new T.TorusGeometry(.04,.012,8,16),MT.brass,.002);l.position.y=.43;return grp(b,l)},
+ pencil:()=>{if(!MT.penOK){MT.penOK=1;const t=new T.TextureLoader().load('wahl-pencil-full.webp');t.encoding=T.sRGBEncoding;t.anisotropy=8;t.repeat.set(.1,.877);t.offset.set(.45,.0613);MT.pen=new T.MeshStandardMaterial({map:t,roughness:.5,metalness:.25,color:0xa89c7c,envMapIntensity:.25})}
+  const L=1.05,p=[];for(let i=0;i<=60;i++){const u=i/60;let r=u<.12?.004+.022*u/.12:.026;if(u>.8&&u<.86)r=.026+.003*Math.sin((u-.8)/.06*Math.PI);if(u>=.86&&u<.92)r=.027;if(u>=.92)r=.027+.011*Math.min(1,(u-.92)/.04)-(u>.985?.004:0);if(u>.995)r=.0;p.push([r,u*L])}
+  const m=mesh(lathe(p,40),MT.pen,.002);m.rotation.z=-Math.PI/2;m.position.set(.525,.04,0);return grp(m)},
  jar:()=>{if(!MT.jarOK){MT.jarOK=1;const L=new T.TextureLoader(),tx=(u,r,o,m)=>{const t=L.load(u);t.encoding=T.sRGBEncoding;t.anisotropy=4;t.repeat.set(r[0],r[1]);t.offset.set(o[0],o[1]);if(m){t.wrapS=T.MirroredRepeatWrapping}return t};
    /* real photo textures: cap top from ponds-cleaned-top, cap band from ponds-cleaned-side (alpha bbox crops) */
    MT.capTop=new T.MeshStandardMaterial({map:tx('ponds-cleaned-top.webp',[925/1124,939/1077],[130/1124,1-1008/1077]),roughness:.8,metalness:.25,color:0xd8d8d8,envMapIntensity:.3});
@@ -158,10 +161,10 @@ function loadBar(){if(!NM)return;let t=0;prog.forEach(v=>t+=v);const p=Math.min(
  if(n){const TY={plate:0,container:1},ty=a=>TY[a.type]??2,sz=a=>a.inches||a.size*5||2;
   const rows=[{z:PF+.36,lv:MH},{z:PF+.78,lv:MH},{z:.38,lv:0},{z:.74,lv:0}],nr=n<=5?1:4,SP=7.8;
   const srt=FL.slice().sort((p,q)=>sz(q)-sz(p)||ty(p)-ty(q));let k=0;
-  for(let r=0;r<nr;r++){const cnt=nr===1?n:Math.round(n*(r+1)/nr)-Math.round(n*r/nr),rowItems=srt.slice(k,k+cnt);k+=cnt;
-   rowItems.sort((p,q)=>ty(p)-ty(q)||sz(q)-sz(p));
-   const sum=rowItems.reduce((t,a)=>t+wd(a),0),m=rowItems.length,g=m>1?Math.min(.9,Math.max(.1,(SP-sum)/(m-1))):0;let x=-(sum+g*(m-1))/2;
-   rowItems.forEach(a=>{a.x=x+wd(a)/2;x+=wd(a)+g;a.z=nr===1?.3:rows[r].z;a.tierLv=nr===1?0:rows[r].lv})}}})();
+  const R=[];for(let r=0;r<nr;r++){const cnt=nr===1?n:Math.round(n*(r+1)/nr)-Math.round(n*r/nr);R.push(srt.slice(k,k+cnt).sort((p,q)=>ty(p)-ty(q)||sz(q)-sz(p)));k+=cnt}
+  /* rows come in pairs (back, front); the front row of each pair is staggered so every item sits in a gap of the row behind it */
+  R.forEach((it,r)=>{const m=it.length,front=nr>1&&r%2===1,bk=front?R[r-1].length:m,pb=SP/bk;
+   it.forEach((a,i)=>{a.x=front?(-SP/2+(i+1)*(m>=bk?SP/(m+1):pb)):(-SP/2+(i+.5)*SP/m);a.z=nr===1?.3:rows[r].z;a.tierLv=nr===1?0:rows[r].lv})})}})();
 A.forEach((a,i)=>{a.no=i+1;
  if(a.tray){a.x=(TR.indexOf(a)-(TR.length-1)/2)*TSP;a.z=TZ-.08;a.lv=TH+.006;a.pz=TZ+.17;a.ry=a.ry??0}else if(a.back){a.lv=a.lift??.45;a.z=a.zz??(a.lift!==undefined?-1.07-DZ:-.75-DZ);a.pz=-.38-DZ}else{a.lv=a.tierLv||0;a.z=a.z??.5;a.pz=a.z+(a.placeholder==='compact'?.33:.2);a.ry=a.ry??0}
  if(a.st){const p=new T.Mesh(new T.CylinderGeometry(.2,.22,.06,40),stand);p.position.set(a.x,a.lv+.03,a.z);p.castShadow=p.receiveShadow=true;scene.add(p)}
