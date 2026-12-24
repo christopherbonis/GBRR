@@ -1242,6 +1242,114 @@ window.CATALOGUE = [
   "video": "https://www.youtube.com/watch?v=Iq_9HuL0UXI"
  },
  {
+  "n": "Boston & Worcester and Boston & Albany Railroad Baggage Checks",
+  "s": "Railroad Baggage Checks",
+  "sub": "Brass Claim Checks from Wellesley's Railroad Days",
+  "per": "Mid-to-late 19th century, probably c. 1860s–1880s",
+  "mat": "Brass, probably",
+  "mfr": "J. Robbins Manufacturing Company, Boston, Massachusetts",
+  "f": "Wellesley, Massachusetts · Found January 10 and December 8, 2025",
+  "video": "https://www.youtube.com/shorts/brPD3MNi5tc",
+  "photos": [
+   {
+    "src": "baggage-check-3916-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The Wellesley check (No. 3916) as found, with soil still caked on its strap remnant",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "baggage-check-74-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The shield-shaped New York to Wellesley check (No. 74) as found",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "baggage-check-379-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The South Framingham check (No. 379) as found",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "d": [
+   "These numbered brass tags were used to identify passengers' luggage on nineteenth-century railroad journeys. Two bear the initials of the Boston & Worcester Railroad, with destinations of Wellesley and South Framingham. The third is marked for travel from New York to Wellesley by way of the Fall River Line, the Boston & Albany Railroad and South Framingham. Baggage checks like these were typically made in pairs, one fastened to the trunk or suitcase and the other kept by the passenger to reclaim it. A surviving scrap of leather on the Wellesley check offers a glimpse of how it was attached. All three were made by J. Robbins of Boston, though they are marked differently because he changed his insignia over time.",
+   "The tags also reflect a period of change in Massachusetts railroad history. The Boston & Worcester merged with the Western Railroad in 1867 to form the Boston & Albany, expanding the network connecting Boston with destinations farther west. Found in the woods of Wellesley, alongside coins and other railroad-related relics, these checks recall an era when railway travel was transforming the movement of people and their belongings."
+  ],
+  "flat": [
+   {
+    "src": "baggage-check-3916-front.webp",
+    "tag": "No. 3916 · Front",
+    "cap": "The Wellesley check, stamped \"Wellesley, 3916, B&WRR\" and still holding a scrap of its leather strap",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "baggage-check-3916-back.webp",
+    "tag": "No. 3916 · Back",
+    "cap": "The back of the Wellesley check, plain apart from the strap remnant",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "baggage-check-379-front.webp",
+    "tag": "No. 379 · Front",
+    "cap": "The South Framingham check, stamped \"South Framingham, 379, B&WRR\" with a faint Robbins, Boston mark",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "baggage-check-379-back.webp",
+    "tag": "No. 379 · Back",
+    "cap": "The back of the South Framingham check",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "baggage-check-74-front.webp",
+    "tag": "No. 74 · Front",
+    "cap": "The shield-shaped check, stamped \"New York to Wellesley via Fall River Line & B. & Alb. R.R., 74, via So. Fram.\" by J. Robbins Mfg. Co., Boston",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "baggage-check-74-back.webp",
+    "tag": "No. 74 · Back",
+    "cap": "The plain back of the shield-shaped check",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "model": "baggage-checks.glb",
+  "inches": 5.3,
+  "real": 5.3,
+  "tilt": -1.3,
+  "ry": 0,
+  "exp": 0.3,
+  "gal": [
+   {
+    "src": "baggage-ref-1.webp",
+    "cap": "The Boston & Worcester Rail Road station on Beach Street, Boston, in an 1852 view",
+    "credit": "And This Is Good Old Boston"
+   },
+   {
+    "src": "baggage-ref-2.webp",
+    "cap": "Wellesley Square station, built in 1889 to replace the much older station where these checks would have been used",
+    "credit": "Wellesley History"
+   },
+   {
+    "src": "baggage-ref-3.webp",
+    "cap": "An early Boston and Worcester Railroad advertisement, from before the 1860s, announcing passenger cars to Newton",
+    "credit": "Newton Villages Alliance"
+   },
+   {
+    "src": "baggage-ref-4.webp",
+    "cap": "A Boston and Worcester Railroad timetable broadside from September 1843, noting that all baggage travels at the owner's risk",
+    "credit": "Buckingham Books"
+   },
+   {
+    "src": "baggage-ref-5.webp",
+    "cap": "A selection of brass railroad baggage checks, showing the range of shapes and stampings",
+    "credit": "Railroadiana Online"
+   }
+  ]
+ },
+ {
   "n": "H.H. Saggahew Sporting Goods Emblem",
   "s": "Saggahew Emblem",
   "sub": "An Emblem from a Haverhill Sporting Goods Brand",

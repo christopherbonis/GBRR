@@ -68,11 +68,11 @@ const B={
   const top=new T.Mesh(new T.CircleGeometry(.104,64),MT.capTop);top.rotation.x=-PI/2;top.position.y=.3503;
   return grp(body,cap,top)},
  compact:()=>{if(!MT.stork){const t=new T.TextureLoader().load('stork-cleaned-front.webp');t.encoding=T.sRGBEncoding;t.anisotropy=4;t.repeat.set(1073/1223,1075/1225);t.offset.set(75/1223,1-1150/1225);
-   MT.stork=new T.MeshStandardMaterial({map:t,color:0xc8c8c8,roughness:.85,metalness:.2,envMapIntensity:.3});MT.storkSide=new T.MeshStandardMaterial({color:0x6a634c,roughness:.8,metalness:.3,envMapIntensity:.3})}
+   MT.stork=new T.MeshStandardMaterial({map:t,color:0x74746a,roughness:.95,metalness:.1,envMapIntensity:.12});MT.storkSide=new T.MeshStandardMaterial({color:0x4a4636,roughness:.9,metalness:.2,envMapIntensity:.12})}
   /* 2.5 in wide round powder compact, about 0.45 in thick; top is the real cleaned photo (1 unit = 5 in) */
-  const body=mesh(lathe([[0,0],[.244,0],[.25,.01],[.25,.08],[.246,.09],[0,.09]],72),MT.storkSide,0);
-  const top=new T.Mesh(new T.CircleGeometry(.248,72),MT.stork);top.rotation.x=-PI/2;top.position.y=.0906;
-  const tab=mesh(new T.BoxGeometry(.07,.012,.03),MT.storkSide,0);tab.position.set(0,.085,-.255);
+  const body=mesh(lathe([[0,0],[.244,0],[.25,.008],[.25,.05],[.246,.056],[0,.056]],72),MT.storkSide,0);
+  const top=new T.Mesh(new T.CircleGeometry(.248,72),MT.stork);top.rotation.x=-PI/2;top.position.y=.0566;
+  const tab=mesh(new T.BoxGeometry(.07,.012,.03),MT.storkSide,0);tab.position.set(0,.048,-.255);
   return grp(body,top,tab)},
  frame:()=>{const pts=[[-.2,-.12],[-.08,-.16],[.08,-.14],[.2,-.1],[.22,0],[.2,.1],[.08,.15],[-.08,.13],[-.2,.1],[-.23,0]];const t=mesh(tube(pts.map(q=>[q[0],0,q[1]]),.024,true,80,10),MT.brass,.006,10);t.scale.y=.55;return grp(t)},
  flat:()=>{const s=mesh(new T.SphereGeometry(.12,36,22),MT.lead,.012,8);s.scale.set(1.25,.32,1);s.rotation.y=.5;return grp(s)},
@@ -96,7 +96,7 @@ const cam=new T.PerspectiveCamera(38,1,.1,100);cam.position.set(0,1.9,innerWidth
 const ctl=new T.OrbitControls(cam,R.domElement);ctl.target.set(0,.95,0);ctl.enableDamping=true;ctl.dampingFactor=.07;ctl.minDistance=1.6;ctl.maxDistance=15;ctl.maxPolarAngle=PI*.53;
 const lo=new T.Vector3(-3,0,-2),hi=new T.Vector3(3,2.2,2);ctl.addEventListener('change',()=>ctl.target.clamp(lo,hi));
 
-const W=8.8,D=2.6,H=2.6;
+const W=8.8,D=3.6,H=2.6,DZ=(D-2.6)/2;
 const wc=document.createElement('canvas');wc.width=wc.height=512;const wx=wc.getContext('2d');wx.fillStyle='#35210f';wx.fillRect(0,0,512,512);
 for(let i=0;i<260;i++){wx.strokeStyle=`rgba(${Math.random()<.5?'10,5,0':'120,80,40'},${.05+Math.random()*.12})`;wx.lineWidth=1+Math.random()*3;wx.beginPath();const y=Math.random()*512,ph=Math.random()*6,am=2+Math.random()*6;for(let x=0;x<=512;x+=16)wx.lineTo(x,y+Math.sin(x*.02+ph)*am);wx.stroke()}
 const wt=new T.CanvasTexture(wc);wt.encoding=T.sRGBEncoding;wt.wrapS=wt.wrapT=T.RepeatWrapping;
@@ -108,7 +108,7 @@ const glass=new T.MeshPhysicalMaterial({color:0xffffff,roughness:.03,metalness:0
 const box=(w,h,d,m,x,y,z,sh=true)=>{const o=new T.Mesh(new T.BoxGeometry(w,h,d),m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=sh;scene.add(o);return o};
 box(W+.4,.9,D+.4,walnut,0,-.45,0);box(W+.6,.12,D+.6,frameM,0,-.84,0);
 const fl=new T.Mesh(new T.PlaneGeometry(W,D),velvet);fl.rotation.x=-PI/2;fl.position.y=.002;fl.receiveShadow=true;scene.add(fl);
-box(W-.2,.45,.9,velvet,0,.225,-.75);
+box(W-.2,.45,.9,velvet,0,.225,-.75-DZ);
 box(W,H,.05,walnut,0,H/2,-D/2+.025);
 [[-1,-1],[1,-1],[-1,1],[1,1]].forEach(([sx,sz])=>box(.07,H,.07,frameM,sx*W/2,H/2,sz*D/2,false));
 [0,H].forEach(y=>{box(W,.06,.07,frameM,0,y,D/2,false);box(W,.06,.07,frameM,0,y,-D/2,false);box(.07,.06,D,frameM,-W/2,y,0,false);box(.07,.06,D,frameM,W/2,y,0,false)});
@@ -128,7 +128,7 @@ const fill=new T.PointLight(0xffd9aa,.6,5);fill.position.set(0,H-.2,.3);scene.ad
 /* ---------- place artifacts, plinths, plaques ---------- */
 const groups=[];
 /* small-relics tray: front and centre. Any catalogue entry with "tray":1 sits on it automatically, evenly spaced, in catalogue order */
-const TR=A.filter(a=>a.tray),TZ=1.08,TH=.07,TSP=.88,TW=Math.max(1.5,TR.length*TSP+.4),TD=.5,trayPick=[];
+const TR=A.filter(a=>a.tray),TZ=1.08+DZ,TH=.07,TSP=.88,TW=Math.max(1.5,TR.length*TSP+.4),TD=.5,trayPick=[];
 if(TR.length){const gold=new T.MeshStandardMaterial({color:0xb8964e,roughness:.35,metalness:.7});
  trayPick.push(box(TW,TH,TD,walnut,0,TH/2,TZ),box(TW-.1,.012,TD-.1,velvet,0,TH+.004,TZ));trayPick[1].castShadow=false;
  [[TW,.014,.018,0,TZ-TD/2+.012],[TW,.014,.018,0,TZ+TD/2-.012],[.018,.014,TD,-TW/2+.012,TZ],[.018,.014,TD,TW/2-.012,TZ]].forEach(([w,h,d,x,z])=>box(w,h,d,gold,x,TH+.008,z,false))}
@@ -156,9 +156,9 @@ function loadBar(){if(!NM)return;let t=0;prog.forEach(v=>t+=v);const p=Math.min(
  /* floor relics: one evenly spaced zig-zag, back row / front row alternating in catalogue order, so neighbours never sit in each other's way */
  if(n){const RR=4.05,st=[];for(let i=0;i<n-1;i++)st.push(Math.max(.46,.55*(wd(FL[i])+wd(FL[i+1]))));
   const tot=st.reduce((s,v)=>s+v,0),f=n>1?Math.min(1.45,(2*RR-.3)/tot):0;let x=-tot*f/2;
-  FL.forEach((a,i)=>{a.x=n>1?x:0;if(i<n-1)x+=st[i]*f;a.z=n<=5?.3:[-.02,.28,.58][i%3]})}})();
+  FL.forEach((a,i)=>{a.x=n>1?x:0;if(i<n-1)x+=st[i]*f;a.z=n<=5?.3:[-.32,.08,.48,.88][i%4]})}})();
 A.forEach((a,i)=>{a.no=i+1;
- if(a.tray){a.x=(TR.indexOf(a)-(TR.length-1)/2)*TSP;a.z=TZ-.08;a.lv=TH+.006;a.pz=TZ+.17;a.ry=a.ry??0}else if(a.back){a.lv=a.lift??.45;a.z=a.zz??(a.lift!==undefined?-1.07:-.75);a.pz=-.38}else{a.lv=0;a.z=a.z??.5;a.pz=a.z+.2;a.ry=a.ry??0}
+ if(a.tray){a.x=(TR.indexOf(a)-(TR.length-1)/2)*TSP;a.z=TZ-.08;a.lv=TH+.006;a.pz=TZ+.17;a.ry=a.ry??0}else if(a.back){a.lv=a.lift??.45;a.z=a.zz??(a.lift!==undefined?-1.07-DZ:-.75-DZ);a.pz=-.38-DZ}else{a.lv=0;a.z=a.z??.5;a.pz=a.z+(a.placeholder==='compact'?.33:.2);a.ry=a.ry??0}
  if(a.st){const p=new T.Mesh(new T.CylinderGeometry(.2,.22,.06,40),stand);p.position.set(a.x,a.lv+.03,a.z);p.castShadow=p.receiveShadow=true;scene.add(p)}
  const g=grp((B[a.placeholder]||B.balls)());if(a.model)g.children[0].visible=false;Object.defineProperty(g.userData,'a',{value:a,enumerable:false});a.g=g;place(g,a);scene.add(g);groups.push(g);plaque(a);loadModel(a)});
 
