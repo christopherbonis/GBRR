@@ -642,9 +642,21 @@ window.CATALOGUE = [
   ],
   "flat": [
    {
-    "src": "boat-cleaned-side.webp",
+    "src": "boat-cleaned-side-red.webp",
     "tag": "Side",
-    "cap": "The warship after cleaning, in side profile, with traces of red paint on its funnels and bridge",
+    "cap": "The warship after cleaning, in side profile, with a bright fleck of red paint beside the funnel",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "boat-cleaned-side.webp",
+    "tag": "Other side",
+    "cap": "The opposite side, with traces of red paint on the funnel and bridge",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "boat-cleaned-top.webp",
+    "tag": "Top",
+    "cap": "The ship from above, showing its open gun wells and funnel",
     "credit": "Greater Boston Relic Recovery"
    }
   ],
