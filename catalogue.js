@@ -1234,12 +1234,13 @@ window.CATALOGUE = [
    }
   ],
   "model": "frost-tag.glb",
-  "inches": 4,
-  "real": 4,
+  "inches": 3.6,
+  "real": 3.6,
   "tilt": -1.3,
   "ry": 0,
-  "exp": 0.3,
-  "video": "https://www.youtube.com/watch?v=Iq_9HuL0UXI"
+  "exp": 0.26,
+  "video": "https://www.youtube.com/watch?v=Iq_9HuL0UXI",
+  "env": 0.12
  },
  {
   "n": "Boston & Worcester and Boston & Albany Railroad Baggage Checks",
@@ -1316,11 +1317,11 @@ window.CATALOGUE = [
    }
   ],
   "model": "baggage-checks.glb",
-  "inches": 5.3,
-  "real": 5.3,
+  "inches": 4.8,
+  "real": 4.8,
   "tilt": -1.3,
   "ry": 0,
-  "exp": 0.3,
+  "exp": 0.26,
   "gal": [
    {
     "src": "baggage-ref-1.webp",
@@ -1347,7 +1348,8 @@ window.CATALOGUE = [
     "cap": "A selection of brass railroad baggage checks, showing the range of shapes and stampings",
     "credit": "Railroadiana Online"
    }
-  ]
+  ],
+  "env": 0.12
  },
  {
   "n": "H.H. Saggahew Sporting Goods Emblem",
