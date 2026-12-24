@@ -69,9 +69,9 @@ const B={
   const body=mesh(lathe([[0,0],[.112,0],[.12,.01],[.12,.232],[.116,.246],[.1,.252],[.092,.254],[0,.254]],64),MT.glass,0);
   const cap=mesh(lathe([[.092,.246],[.1,.25],[.1,.266],[.106,.27],[.108,.275],[.108,.347],[.104,.35]],64),MT.capSide,0);
   const top=new T.Mesh(new T.CircleGeometry(.104,64),MT.capTop);top.rotation.x=-PI/2;top.position.y=.3503;
-  return grp(body,cap,top)},
+  const jg=grp(body,cap,top);jg.scale.set(1.3,1,1.3);return jg},
  compact:()=>{if(!MT.stork){const t=new T.TextureLoader().load('stork-cleaned-front.webp');t.encoding=T.sRGBEncoding;t.anisotropy=4;t.repeat.set(1073/1223,1075/1225);t.offset.set(75/1223,1-1150/1225);
-   MT.stork=new T.MeshStandardMaterial({map:t,color:0x74746a,roughness:.95,metalness:.1,envMapIntensity:.12});MT.storkSide=new T.MeshStandardMaterial({color:0x4a4636,roughness:.9,metalness:.2,envMapIntensity:.12})}
+   MT.stork=new T.MeshStandardMaterial({map:t,color:0x55554c,roughness:.95,metalness:.1,envMapIntensity:.08});MT.storkSide=new T.MeshStandardMaterial({color:0x4a4636,roughness:.9,metalness:.2,envMapIntensity:.12})}
   /* 2.5 in wide round powder compact, about 0.45 in thick; top is the real cleaned photo (1 unit = 5 in) */
   const body=mesh(lathe([[0,0],[.244,0],[.25,.008],[.25,.05],[.246,.056],[0,.056]],72),MT.storkSide,0);
   const top=new T.Mesh(new T.CircleGeometry(.248,72),MT.stork);top.rotation.x=-PI/2;top.position.y=.0566;
@@ -95,8 +95,8 @@ const A=window.CATALOGUE;
 
 /* ---------- main scene ---------- */
 const scene=new T.Scene();scene.background=new T.Color(0x070605);scene.fog=new T.FogExp2(0x070605,.045);scene.environment=ENV;
-const cam=new T.PerspectiveCamera(38,1,.1,100);cam.position.set(0,1.9,innerWidth<innerHeight?18.5:12.2);
-const ctl=new T.OrbitControls(cam,R.domElement);ctl.target.set(0,.95,0);ctl.enableDamping=true;ctl.dampingFactor=.07;ctl.minDistance=1.6;ctl.maxDistance=15;ctl.maxPolarAngle=PI*.53;
+const cam=new T.PerspectiveCamera(38,1,.1,100);const FD=innerWidth<innerHeight?Math.max(18.5,5.3/(.344*innerWidth/innerHeight)):12.2;cam.position.set(0,innerWidth<innerHeight?FD*.14:1.9,FD);
+const ctl=new T.OrbitControls(cam,R.domElement);ctl.target.set(0,.95,0);ctl.enableDamping=true;ctl.dampingFactor=.07;ctl.minDistance=1.6;ctl.maxDistance=Math.max(15,FD*1.25);ctl.maxPolarAngle=PI*.53;
 const lo=new T.Vector3(-3,0,-2),hi=new T.Vector3(3,2.2,2);ctl.addEventListener('change',()=>ctl.target.clamp(lo,hi));
 
 const W=8.8,D=3.6,H=2.6,DZ=(D-2.6)/2;
@@ -159,12 +159,16 @@ function loadBar(){if(!NM)return;let t=0;prog.forEach(v=>t+=v);const p=Math.min(
     Inside each row they are grouped by "type" (plate, container, other) and then by size. Give an entry its own "x" (and "z") to place it by hand. */
  const FL=A.filter(a=>!a.tray&&!a.back&&a.x===undefined),n=FL.length;
  if(n){const TY={plate:0,container:1},ty=a=>TY[a.type]??2,sz=a=>a.inches||a.size*5||2;
-  const rows=[{z:PF+.36,lv:MH},{z:PF+.78,lv:MH},{z:.38,lv:0},{z:.74,lv:0}],nr=n<=5?1:4,SP=7.8;
+  const rows=[{z:PF+.3,lv:MH},{z:PF+.78,lv:MH},{z:.34,lv:0},{z:.8,lv:0}],nr=n<=5?1:4,SP=7.8;
   const srt=FL.slice().sort((p,q)=>sz(q)-sz(p)||ty(p)-ty(q));let k=0;
   const R=[];for(let r=0;r<nr;r++){const cnt=nr===1?n:Math.round(n*(r+1)/nr)-Math.round(n*r/nr);R.push(srt.slice(k,k+cnt).sort((p,q)=>ty(p)-ty(q)||sz(q)-sz(p)));k+=cnt}
   /* rows come in pairs (back, front); the front row of each pair is staggered so every item sits in a gap of the row behind it */
   R.forEach((it,r)=>{const m=it.length,front=nr>1&&r%2===1,bk=front?R[r-1].length:m,pb=SP/bk;
    it.forEach((a,i)=>{a.x=front?(-SP/2+(i+1)*(m>=bk?SP/(m+1):pb)):(-SP/2+(i+.5)*SP/m);a.z=nr===1?.3:rows[r].z;a.tierLv=nr===1?0:rows[r].lv})})}})();
+/* numbering follows the display: back to front, left to right (wall, back plinth, middle platform rows, floor rows, tray) */
+{const fz=[...new Set(A.filter(a=>!a.tray&&!a.back).map(a=>Math.round((a.z??.5)*100)))].sort((p,q)=>p-q),
+ rk=a=>a.tray?99:a.back?(a.lift!==undefined?0:1):2+fz.indexOf(Math.round((a.z??.5)*100));
+ A.sort((p,q)=>rk(p)-rk(q)||(p.x??0)-(q.x??0))}
 A.forEach((a,i)=>{a.no=i+1;
  if(a.tray){a.x=(TR.indexOf(a)-(TR.length-1)/2)*TSP;a.z=TZ-.08;a.lv=TH+.006;a.pz=TZ+.17;a.ry=a.ry??0}else if(a.back){a.lv=a.lift??.45;a.z=a.zz??(a.lift!==undefined?-1.07-DZ:-.75-DZ);a.pz=-.38-DZ}else{a.lv=a.tierLv||0;a.z=a.z??.5;a.pz=a.z+(a.placeholder==='compact'?.33:.2);a.ry=a.ry??0}
  if(a.st){const p=new T.Mesh(new T.CylinderGeometry(.2,.22,.06,40),stand);p.position.set(a.x,a.lv+.03,a.z);p.castShadow=p.receiveShadow=true;scene.add(p)}
@@ -197,7 +201,7 @@ function openA(a){if(busy)return;swap(()=>{tb.classList.remove('on');curA=a;navS
  if(cur)iS.remove(cur);const g=a.g.clone(true);g.position.set(0,0,0);g.rotation.set(a.itilt||0,a.iry||0,0);g.updateMatrixWorld(true);
  const b=new T.Box3().setFromObject(g),c=b.getCenter(new T.Vector3()),s=b.getSize(new T.Vector3()).length();
  g.position.sub(c);cur=a.flat?grp():grp(g);cur.scale.setScalar(1.6/s);iS.add(cur);if(a.modelHi&&loader&&!a.flat)loadHi(a,g);
- const fl=$('flat');fl.textContent='';fl.classList.toggle('on',!!a.flat);setFull(false);pn.classList.toggle('flat',!!a.flat);$('rst').style.display=a.flat?'none':'';
+ const fl=$('flat');fl.textContent='';fl.classList.toggle('on',!!a.flat);setFull(false);pn.classList.toggle('flat',!!a.flat);
  (a.flat||[]).forEach((g,_k,L)=>{const f=document.createElement('figure');const i=new Image();i.src=g.src;i.alt=g.cap;i.title=g.cap;i.onclick=()=>lbOpen(g,L);f.appendChild(i);if(g.tag){const t=document.createElement('figcaption');t.textContent=g.tag;f.appendChild(t)}fl.appendChild(f)});
  iC.position.set(0,1.25,2.3);iCtl.target.set(0,0,0);iCtl.update();
  $('pNo').textContent='Cat. No. '+String(a.no).padStart(3,'0');$('pName').textContent=a.n;$('pPer').textContent=a.per||'—';$('pMat').textContent=a.mat||'—';$('pFound').textContent=a.f||'—';$('pCond').textContent=a.cond||'';$('pMfr').textContent=a.mfr||'';$('pMfrT').style.display=$('pMfr').style.display=a.mfr?'':'none';$('pCondT').style.display=$('pCond').style.display=a.cond?'':'none';$('pSub').textContent=a.sub||'';const pd=$('pDesc');pd.textContent='';(Array.isArray(a.d)?a.d:(a.d||'').split('\n')).forEach(t=>{const e=document.createElement('span');e.textContent=t;pd.appendChild(e)});
@@ -229,7 +233,7 @@ const lbUp=e=>{lpt.delete(e.pointerId)};lbI.addEventListener('pointerup',lbUp);l
 lbI.addEventListener('click',e=>e.stopPropagation());
 lbI.addEventListener('dblclick',e=>{e.stopPropagation();lz>1?(lz=1,lbApply()):lbZoomAt(3,e.clientX,e.clientY)});
 lb.onclick=e=>{if(e.target===lbI)return;lb.classList.remove('on')};
-$('rst').onclick=()=>{if(cur){cur.quaternion.identity();iC.position.set(0,1.25,2.3);iCtl.target.set(0,0,0);iCtl.update()}};
+
 $('close').onclick=closeA;addEventListener('keydown',e=>{if(lb.classList.contains('on')&&lbL.length>1&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){e.preventDefault();lbShow(lbN+(e.key==='ArrowRight'?1:-1));return}if(e.key==='Escape'){if(lb.classList.contains('on'))lb.classList.remove('on');else closeA()}});
 
 /* ---------- picking ---------- */
@@ -285,7 +289,7 @@ addEventListener('resize',rs);rs();
 R.setAnimationLoop(()=>{if(mode==='inspect'){iCtl.update();R.render(iS,iC)}else{ctl.update();trayWatch();R.render(scene,cam)}});
 /* mobile bottom sheet: swipe the label up to read full-screen, down to return to the object */
 const mq=matchMedia('(max-width:800px)');
-function setFull(v){pn.classList.toggle('full',!!v);$('flat').classList.toggle('off',!!v);if(!v)pn.scrollTop=0}
+function setFull(v){$('spin').style.visibility=v?'hidden':'';pn.classList.toggle('full',!!v);$('flat').classList.toggle('off',!!v);if(!v)pn.scrollTop=0}
 (function(){const g=$('grab');let y0=null,t0=0;
  g.addEventListener('click',()=>{if(mq.matches)setFull(!pn.classList.contains('full'))});
  pn.addEventListener('touchstart',e=>{y0=e.touches[0].clientY;t0=pn.scrollTop},{passive:true});

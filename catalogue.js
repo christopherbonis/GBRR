@@ -443,7 +443,7 @@ window.CATALOGUE = [
   "inches": 3,
   "exp": 0.45,
   "ry": 0,
-  "tilt": -1.3,
+  "tilt": -0.9,
   "type": "plate"
  },
  {
@@ -1007,7 +1007,7 @@ window.CATALOGUE = [
   "model": "tin.glb",
   "inches": 2,
   "real": 2,
-  "tilt": -1.3,
+  "tilt": -0.9,
   "ry": 0.1,
   "exp": 0.3,
   "gal": [
@@ -1129,7 +1129,7 @@ window.CATALOGUE = [
   "model": "farley-tag.glb",
   "inches": 2,
   "real": 2,
-  "tilt": -1.3,
+  "tilt": -0.9,
   "ry": 0,
   "exp": 0.3,
   "gal": [
@@ -1193,7 +1193,7 @@ window.CATALOGUE = [
   "model": "wbh-tag.glb",
   "inches": 1.5,
   "real": 1.5,
-  "tilt": -1.3,
+  "tilt": -0.9,
   "ry": 0,
   "exp": 0.3,
   "video": "https://youtube.com/shorts/HA2nohyrr_w",
@@ -1258,11 +1258,11 @@ window.CATALOGUE = [
   "model": "frost-tag.glb",
   "inches": 3.6,
   "real": 3.6,
-  "tilt": -1.3,
+  "tilt": -0.9,
   "ry": 0,
-  "exp": 0.26,
+  "exp": 0.15,
   "video": "https://www.youtube.com/watch?v=Iq_9HuL0UXI",
-  "env": 0.12,
+  "env": 0.06,
   "type": "plate"
  },
  {
@@ -1342,7 +1342,7 @@ window.CATALOGUE = [
   "model": "baggage-checks.glb",
   "inches": 4.8,
   "real": 4.8,
-  "tilt": -1.3,
+  "tilt": -0.9,
   "ry": 0,
   "exp": 0.26,
   "gal": [
@@ -1412,7 +1412,7 @@ window.CATALOGUE = [
   "model": "sag-emblem.glb",
   "inches": 2,
   "real": 2,
-  "tilt": -1.3,
+  "tilt": -0.9,
   "ry": 0,
   "exp": 0.3,
   "gal": [
@@ -1476,7 +1476,7 @@ window.CATALOGUE = [
   "model": "french-plate.glb",
   "inches": 2.75,
   "real": 2.75,
-  "tilt": -1.3,
+  "tilt": -0.9,
   "ry": 0,
   "exp": 0.3,
   "video": "https://www.youtube.com/shorts/wV409CP0yA0",
@@ -1759,16 +1759,9 @@ window.CATALOGUE = [
     "credit": "Greater Boston Relic Recovery"
    },
    {
-    "src": "stork-cleaned-inside-1.webp",
+    "src": "stork-cleaned-inside-open.webp",
     "tag": "Inside",
-    "cap": "The inside of the compact after cleaning",
-    "credit": "Greater Boston Relic Recovery"
-   },
-   {
-    "src": "stork-cleaned-inside-2.webp",
-    "tag": "Inside",
-    "cap": "An orange disc inside the compact, with faint Stork Club lettering",
-    "credit": "Greater Boston Relic Recovery"
+    "cap": "The compact opened: the lid that held the mirror above, the pan that held the makeup below"
    }
   ],
   "type": "container"
@@ -1839,5 +1832,73 @@ window.CATALOGUE = [
    }
   ],
   "type": "container"
+ },
+ {
+  "n": "Wahl-Eversharp Gold-Filled Mechanical Pencil",
+  "s": "Wahl-Eversharp Pencil",
+  "sub": "A Gold-Filled Writing Tool Lost in the Woods",
+  "per": "Early 20th century, probably late 1910s to 1920s",
+  "mat": "Gold-filled metal, with a darker metal writing tip",
+  "mfr": "Wahl Company (Eversharp), Chicago, Illinois, probably",
+  "f": "Wellesley, Massachusetts · Found July 22, 2026",
+  "video": "https://www.youtube.com/shorts/87TPLeFPODw",
+  "photos": [
+   {
+    "src": "wahl-pencil-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The pencil as found, still caked in woodland soil",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "flat": [
+   {
+    "src": "wahl-pencil-full.webp",
+    "tag": "Full length",
+    "cap": "The whole pencil, cleaned"
+   },
+   {
+    "src": "wahl-pencil-top.webp",
+    "tag": "Cap",
+    "cap": "The ornate cap band, with green corrosion in the engraving"
+   },
+   {
+    "src": "wahl-pencil-detail.webp",
+    "tag": "Engraving",
+    "cap": "Worn engraving on the barrel, with the word \"PATENT\" still legible"
+   }
+  ],
+  "d": [
+   "This slender mechanical pencil is gold-filled, with an ornate engraved band at the cap and a darker metal writing tip. The worn engraving on the barrel still shows the word \"PATENT,\" along with a few letters that appear to read \"Wahl,\" which points to Wahl-Eversharp, one of America's most influential early makers of modern writing instruments. Its lead could be advanced mechanically and replaced when it ran out, making it a reusable alternative to a wooden pencil and, in its day, a polished personal accessory.",
+   "The Eversharp was invented by Charles Rood Keeran in 1913, and Wahl took over its manufacture in late 1915. The pencil sold in the millions, with more than 12 million made by 1921, and Wahl adopted the Wahl-Eversharp name by the end of the 1920s. Gold-filled models were among the more refined offerings, and the slim, streamlined barrel with its long engraved panel fits the Art Deco taste of the 1920s, while the scrolling cap band is a holdover of older, more Victorian ornament. Found in the woods of Wellesley, it still gleams under the dirt, a small reminder of an era when even the simplest tools of daily life were being reinvented."
+  ],
+  "placeholder": "pencil",
+  "tilt": 0,
+  "ry": 0,
+  "type": "other",
+  "inches": 5.25,
+  "gal": [
+   {
+    "src": "wahl-ref-1.webp",
+    "cap": "A gold-filled mechanical pencil of the same era in its original box, with a tube of leads and a directions sheet",
+    "credit": "eBay"
+   },
+   {
+    "src": "wahl-ref-2.webp",
+    "cap": "A 1920s Wahl Company directions sheet for Eversharp pencils with tight-gripping rifled tips",
+    "credit": "PenHero.com"
+   },
+   {
+    "src": "wahl-ref-3.webp",
+    "cap": "A 1920s Wahl brochure for the \"New Perfected Eversharp,\" showing a gold-filled pencil with a Grecian border design",
+    "credit": "PenHero.com"
+   },
+   {
+    "src": "wahl-ref-4.webp",
+    "cap": "The cover of the same 1920s brochure, with a gold Eversharp set against Art Deco patterning",
+    "credit": "PenHero.com"
+   }
+  ],
+  "real": 5.25
  }
 ];
