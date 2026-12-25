@@ -118,24 +118,6 @@ box(W,H,.05,walnut,0,H/2,-D/2+.025);
 const pane=(w,h,x,y,z,ry,rx)=>{const o=new T.Mesh(new T.PlaneGeometry(w,h),glass);o.position.set(x,y,z);o.rotation.set(rx||0,ry||0,0);o.renderOrder=5;scene.add(o)};
 pane(W,H,0,H/2,D/2);pane(D,H,-W/2,H/2,0,PI/2);pane(D,H,W/2,H/2,0,PI/2);pane(W,D,0,H,0,0,PI/2);
 const room=new T.Mesh(new T.CircleGeometry(16,64),new T.MeshStandardMaterial({color:0x0b0908,roughness:.5,metalness:.1}));room.rotation.x=-PI/2;room.position.y=-.9;room.receiveShadow=true;scene.add(room);
-/* ---------- gallery atmosphere: plaster walls with wainscot, a pool of light on the floor, drifting dust ---------- */
-{const c=document.createElement('canvas');c.width=1024;c.height=512;const x=c.getContext('2d');
- x.fillStyle='#2a2119';x.fillRect(0,0,1024,512);
- for(let i=0;i<5000;i++){x.fillStyle=`rgba(${Math.random()<.5?'0,0,0':'255,220,170'},${Math.random()*.04})`;x.fillRect(Math.random()*1024,Math.random()*512,2,2)}
- const g=x.createLinearGradient(0,0,0,512);g.addColorStop(0,'rgba(0,0,0,.55)');g.addColorStop(.45,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.35)');x.fillStyle=g;x.fillRect(0,0,1024,512);
- x.fillStyle='#17110c';x.fillRect(0,330,1024,182);               /* wainscot */
- for(let p=0;p<8;p++){x.strokeStyle='rgba(200,160,100,.16)';x.lineWidth=2;x.strokeRect(p*128+14,352,100,138)}
- x.fillStyle='#4a3822';x.fillRect(0,322,1024,9);x.fillStyle='#120c08';x.fillRect(0,331,1024,4);   /* chair rail */
- x.fillStyle='#120c08';x.fillRect(0,498,1024,14);
- const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.wrapS=T.RepeatWrapping;t.repeat.set(5,1);t.anisotropy=4;
- const wall=new T.Mesh(new T.CylinderGeometry(15,15,7.2,48,1,true),new T.MeshBasicMaterial({map:t,side:T.BackSide,fog:false,color:0x8a8478}));wall.position.y=-.9+3.6;scene.add(wall);
- const f=document.createElement('canvas');f.width=f.height=256;const fx=f.getContext('2d');const rg=fx.createRadialGradient(128,128,0,128,128,128);rg.addColorStop(0,'rgba(255,214,150,.55)');rg.addColorStop(.5,'rgba(255,200,130,.16)');rg.addColorStop(1,'rgba(0,0,0,0)');fx.fillStyle=rg;fx.fillRect(0,0,256,256);
- const pool=new T.Mesh(new T.PlaneGeometry(17,13),new T.MeshBasicMaterial({map:new T.CanvasTexture(f),transparent:true,blending:T.AdditiveBlending,depthWrite:false,fog:false,opacity:.2}));pool.rotation.x=-PI/2;pool.position.y=-.895;scene.add(pool)}
-const DUST=(()=>{const n=240,pos=new Float32Array(n*3),ph=[];for(let i=0;i<n;i++){pos[i*3]=(Math.random()-.5)*13;pos[i*3+1]=-.4+Math.random()*4;pos[i*3+2]=(Math.random()-.5)*8+.5;ph.push([Math.random()*6.28,.15+Math.random()*.35,Math.random()*6.28])}
- const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(pos,3));
- const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d');const r=x.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,'rgba(255,235,200,1)');r.addColorStop(.4,'rgba(255,220,170,.35)');r.addColorStop(1,'rgba(255,220,170,0)');x.fillStyle=r;x.fillRect(0,0,64,64);
- const p=new T.Points(g,new T.PointsMaterial({map:new T.CanvasTexture(c),size:.07,transparent:true,opacity:.55,depthWrite:false,blending:T.AdditiveBlending,sizeAttenuation:true}));p.frustumCulled=false;scene.add(p);
- return t=>{const a=g.attributes.position.array;for(let i=0;i<n;i++){const q=ph[i];a[i*3]+=Math.sin(t*q[1]+q[0])*.0012;a[i*3+1]+=Math.sin(t*q[1]*.7+q[2])*.0007-.00035;a[i*3+2]+=Math.cos(t*q[1]+q[2])*.0012;if(a[i*3+1]<-.5)a[i*3+1]=3.4}g.attributes.position.needsUpdate=true}})();
 
 
 scene.add(new T.HemisphereLight(0xffe6c0,0x1a120a,.4));
@@ -206,7 +188,7 @@ iS.add(new T.HemisphereLight(0xffe6c0,0x5a4a3a,.6));
 const key=new T.DirectionalLight(0xffd8a0,1.5);key.position.set(1.5,2,1);const fil=new T.DirectionalLight(0xffe2bc,.9);fil.position.set(-2,-1,1);iC.add(key,fil);iS.add(iC); /* lights ride on the camera, so whichever side you turn toward you stays evenly lit */
 const rim=new T.DirectionalLight(0xcdb690,.8);rim.position.set(-3,1.5,-2.5);iS.add(rim);
 let cur=null,curA=null,mode='main',busy=false;
-const fd=$('fade'),pn=$('panel'),ui=[$('title'),$('hint')];
+const fd=$('fade'),pn=$('panel'),ui=[$('title'),$('hint'),$('snd')];
 const swap=fn=>{busy=true;fd.style.opacity=1;setTimeout(()=>{try{fn()}catch(err){console.error(err)}fd.style.opacity=0;setTimeout(()=>busy=false,320)},330)};
 /* close-up only: swap the light model for the full-detail scan once it has downloaded */
 function loadHi(a,g){const tag=$('detail');
@@ -307,7 +289,7 @@ function rs(){const w=innerWidth,h=innerHeight;R.setSize(w,h);cam.aspect=iC.aspe
 addEventListener('resize',rs);rs();
 
 /* ---------- ambient sound: a quiet, generative smooth-jazz trio (electric piano, bass, brushes) synthesized in the browser, no audio files; off until the visitor turns it on ---------- */
-const SND=(()=>{let ac,master,wet,on=false,iv,flag=0,beat=0,nextT=0;try{flag=localStorage.getItem('gbrrSound')==='1'}catch(e){}
+const SND=(()=>{let ac,master,wet,on=false,iv,flag=1,beat=0,nextT=0;try{flag=localStorage.getItem('gbrrSound')!=='0'}catch(e){}
  const BPM=68,SPB=60/BPM,mf=n=>440*Math.pow(2,(n-69)/12);
  /* eight bars: chord tones (EP voicing), bass root, scale for the occasional vibes line */
  const BARS=[{c:[53,57,60,64],r:38,s:[62,64,65,67,69,72]},{c:[53,59,64,69],r:43,s:[62,64,67,69,71,74]},{c:[52,55,59,62],r:48,s:[64,67,69,71,72,76]},{c:[55,59,60,64],r:45,s:[64,67,69,72,74,76]},
@@ -340,18 +322,22 @@ const SND=(()=>{let ac,master,wet,on=false,iv,flag=0,beat=0,nextT=0;try{flag=loc
   if(Math.random()<.6){const m=1+Math.floor(Math.random()*3);for(let i=0;i<m;i++)vibes(t+SPB*(1+Math.random()*2.4),B.s[Math.floor(Math.random()*B.s.length)]+12,.028)}};
  const tick=()=>{while(nextT<ac.currentTime+1.2){bar(nextT,beat++);nextT+=SPB*4}};
  const tone=(f0,f1,dur,vol)=>{const t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f1,t+dur);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g);send(g,.6);o.start(t);o.stop(t+dur+.1)};
+const trk=(()=>{try{const a=new Audio('ambient-jazz.mp3');a.loop=true;a.preload='none';a.volume=0;a.addEventListener('error',()=>{trkBad=1;if(on)synthOn()});return a}catch(e){return null}})();let trkBad=0,fto;
+ const fade=(to,cb)=>{clearInterval(fto);fto=setInterval(()=>{const d=to-trk.volume;if(Math.abs(d)<.02){trk.volume=to;clearInterval(fto);cb&&cb()}else trk.volume=Math.max(0,Math.min(1,trk.volume+Math.sign(d)*.02))},60)};
+ const synthOn=()=>{if(!iv&&ac){nextT=ac.currentTime+.2;iv=setInterval(tick,250);tick()}};
  const api={
   get on(){return on},
   set(v){on=v;try{localStorage.setItem('gbrrSound',v?'1':'0')}catch(e){}
-   if(v){init();ac.resume();master.gain.cancelScheduledValues(ac.currentTime);master.gain.linearRampToValueAtTime(.8,ac.currentTime+1.5);if(!iv){nextT=ac.currentTime+.2;iv=setInterval(tick,250);tick()}}
-   else if(ac){master.gain.cancelScheduledValues(ac.currentTime);master.gain.linearRampToValueAtTime(0,ac.currentTime+.9);const x=iv;setTimeout(()=>{if(!on&&iv===x){clearInterval(iv);iv=0}},1200)}
+   if(v){init();ac.resume();master.gain.cancelScheduledValues(ac.currentTime);master.gain.linearRampToValueAtTime(.8,ac.currentTime+1.5);
+    if(trk&&!trkBad){trk.play().then(()=>fade(.4)).catch(e=>{if(!(e&&e.name==='NotAllowedError')){trkBad=1;synthOn()}})}else synthOn()}
+   else if(ac){master.gain.cancelScheduledValues(ac.currentTime);master.gain.linearRampToValueAtTime(0,ac.currentTime+.9);if(trk){fade(0,()=>{if(!on)trk.pause()})}const x=iv;setTimeout(()=>{if(!on&&iv===x){clearInterval(iv);iv=0}},1200)}
    const b=document.getElementById('snd');if(b){b.classList.toggle('on',v);b.setAttribute('aria-pressed',v);b.querySelector('span').textContent=v?'Sound on':'Sound off'}},
   fx(k){if(!on||!ac)return;if(k==='open'){tone(784,880,.9,.025);tone(1175,1175,1.1,.012)}else if(k==='close'){tone(587,523,.8,.02)}}};
- document.addEventListener('visibilitychange',()=>{if(!ac)return;if(document.hidden)ac.suspend();else if(on){ac.resume();nextT=Math.max(nextT,ac.currentTime+.2)}});
+ document.addEventListener('visibilitychange',()=>{if(trk&&on&&!trkBad){document.hidden?trk.pause():trk.play().catch(()=>{})}if(!ac)return;if(document.hidden)ac.suspend();else if(on){ac.resume();nextT=Math.max(nextT,ac.currentTime+.2)}});
  const b=document.getElementById('snd');if(b){b.onclick=()=>api.set(!on)}
- if(flag){const go=()=>{api.set(true);removeEventListener('pointerdown',go,true);removeEventListener('keydown',go,true)};addEventListener('pointerdown',go,true);addEventListener('keydown',go,true)}
+ if(flag){api.set(true);const go=()=>{if(on)api.set(true);['pointerdown','keydown','touchstart'].forEach(t=>removeEventListener(t,go,true))};['pointerdown','keydown','touchstart'].forEach(t=>addEventListener(t,go,true))}
  return api})();
-R.setAnimationLoop(()=>{if(mode==='inspect'){iCtl.update();R.render(iS,iC)}else{ctl.update();trayWatch();DUST(performance.now()/1000);R.render(scene,cam)}});
+R.setAnimationLoop(()=>{if(mode==='inspect'){iCtl.update();R.render(iS,iC)}else{ctl.update();trayWatch();R.render(scene,cam)}});
 /* mobile bottom sheet: swipe the label up to read full-screen, down to return to the object */
 const mq=matchMedia('(max-width:800px)');
 function vidOpen(id,short){const b=$('vb'),f=$('vbF');f.className=short?'short':'';f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1" title="Discovery video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';b.classList.add('on')}
