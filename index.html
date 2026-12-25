@@ -15,7 +15,7 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 #title small{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
 #title h1{font:500 30px/1.15 var(--serif);margin:6px 0 4px;letter-spacing:.02em}
 #title p{margin:0;font-size:12px;color:var(--mute);font-weight:300}
-#hint{position:fixed;left:0;right:0;bottom:calc(22px + env(safe-area-inset-bottom));text-align:center;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);pointer-events:none;transition:opacity .4s}
+#hint{position:fixed;left:0;right:0;bottom:calc(22px + env(safe-area-inset-bottom));text-align:center;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#d9ceb8;text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 10px rgba(0,0,0,.7);pointer-events:none;transition:opacity .4s}
 #tip{position:fixed;pointer-events:none;opacity:0;padding:5px 10px;font:italic 15px var(--serif);background:rgba(10,8,6,.88);border:1px solid var(--line);transform:translate(14px,14px);transition:opacity .15s;white-space:nowrap}
 #vig{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 45% 50%,transparent 45%,rgba(0,0,0,.65));opacity:.7}
 #loading .lw{text-align:center}#loadBar{width:260px;height:3px;margin:20px auto 10px;background:rgba(255,255,255,.1);border-radius:2px;overflow:hidden}#loadFill{display:block;height:100%;width:0;background:#b8964e;transition:width .25s}#loadPct{font:normal 11px var(--sans,sans-serif);letter-spacing:.2em;color:var(--mute)}
@@ -79,7 +79,7 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 <div id="vig"></div>
 <div id="title"><small>Greater Boston Relic Recovery</small><h1>Virtual Relic Display</h1><p>Recovered 2024 to 2026 in Massachusetts</p></div>
 <button id="snd" aria-pressed="false" aria-label="Toggle ambient sound" title="Music: Relaxing Jazz Coffee Shop Music via Jaguar Internet Radio, Internet Archive"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="w" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg><span>Sound off</span></button>
-<div id="hint">Drag to orbit · Scroll to zoom · Right-drag to pan · Click an object to inspect</div>
+<div id="hint">Drag to orbit · Scroll to zoom · Right-drag to pan · Click an object to inspect and learn</div>
 <div id="tip"></div><button id="trayBack">← Back to full display</button>
 <aside id="panel"><div id="grab" aria-label="Expand or collapse label"><i></i></div><button id="close">← Return to display</button><button id="navN" aria-label="Next relic">Next relic →</button>
 <div class="no" id="pNo"></div><h2 id="pName"></h2>

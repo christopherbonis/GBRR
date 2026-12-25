@@ -588,8 +588,8 @@ window.CATALOGUE = [
    }
   ],
   "d": [
-   "This small white milk-glass jar once held a Pond's face cream, part of a line of cosmetics that became a familiar sight on dressing tables and bathroom shelves. Cold Cream and Vanishing Cream were the company's best-known products, one made to cleanse the skin and lift away makeup, the other a light, non-greasy base for face powder. Their distinctive white glass jars made these everyday preparations recognizable in homes across America.",
-   "Found in the woods of Newton, the jar recalls a time when personal grooming meant a collection of small, purpose-made glass containers. Milk glass was a favorite for creams and cosmetics for decades, and raised letters spelling PONDS are still legible on this jar's corroded metal lid. By the 1960s, plastic was increasingly replacing glass for many household and cosmetic products, making a jar like this a small reminder of an earlier era."
+   "This small white milk-glass jar once held a Pond's face cream, part of a line that became a familiar sight on dressing tables and bathroom shelves. Cold Cream and Vanishing Cream were the best known, one made to cleanse the skin and lift away makeup, the other a light base for face powder. Their distinctive white jars made these everyday preparations recognizable in homes across America.",
+   "Found in the woods of Newton, the jar recalls a time when personal grooming meant a collection of small, purpose-made glass containers. Raised letters spelling PONDS are still legible on its corroded metal lid. By the 1960s, plastic was increasingly replacing glass for cosmetic products, making a jar like this a small reminder of an earlier era."
   ],
   "placeholder": "jar",
   "row": 0,
@@ -655,12 +655,6 @@ window.CATALOGUE = [
     "src": "boat-cleaned-side.webp",
     "tag": "Other side",
     "cap": "The opposite side, with traces of red paint on the funnel and bridge",
-    "credit": "Greater Boston Relic Recovery"
-   },
-   {
-    "src": "boat-cleaned-top.webp",
-    "tag": "Top",
-    "cap": "The ship from above, showing its open gun wells and funnel",
     "credit": "Greater Boston Relic Recovery"
    }
   ],
@@ -1052,8 +1046,8 @@ window.CATALOGUE = [
    }
   ],
   "d": [
-   "This is the metal back of a single earphone from a pair of Tower \"Scientific\" headphones, manufactured by the Tower Manufacturing Corporation of Boston and stamped \"Navy Type.\" Inside the complete earphone, a magnet and coil of fine wire worked together to vibrate a thin metal diaphragm, converting radio signals into sound. This design allowed listeners to hear broadcasts without a separate power supply, making headphones an essential part of early radio equipment.",
-   "In the 1920s, listening to the radio was often a solitary experience, with broadcasts heard through headphones rather than loudspeakers. A period advertisement priced Tower's Scientific model at $2.95, roughly $56 in today's money. Despite its \"Navy Type\" marking, the designation appears to identify a model rather than establish military use. Recovered in the woods of Newton, this surviving earphone case is a small remnant of early radio."
+   "This is the metal back of a single earphone from a pair of Tower \"Scientific\" headphones, made by the Tower Manufacturing Corporation of Boston and stamped \"Navy Type.\" Inside the complete earphone, a magnet and coil of fine wire vibrated a thin metal diaphragm, converting radio signals into sound without a separate power supply, which made headphones an essential part of early radio equipment.",
+   "In the 1920s, listening to the radio was often solitary, with broadcasts heard through headphones rather than loudspeakers. A period advertisement priced Tower's Scientific model at $2.95, roughly $56 in today's money. Despite its \"Navy Type\" marking, the designation appears to identify a model rather than establish military use. Recovered in the woods of Newton, this surviving earphone case is a small remnant of early radio."
   ],
   "model": "earphone.glb",
   "inches": 1.8,
@@ -1298,8 +1292,8 @@ window.CATALOGUE = [
    }
   ],
   "d": [
-   "These numbered brass tags were used to identify passengers' luggage on nineteenth-century railroad journeys. Two bear the initials of the Boston & Worcester Railroad, with destinations of Wellesley and South Framingham. The third is marked for travel from New York to Wellesley by way of the Fall River Line, the Boston & Albany Railroad and South Framingham. Baggage checks like these were typically made in pairs, one fastened to the trunk or suitcase and the other kept by the passenger to reclaim it. A surviving scrap of leather on the Wellesley check offers a glimpse of how it was attached. All three were made by J. Robbins of Boston, though they are marked differently because he changed his insignia over time.",
-   "The tags also reflect a period of change in Massachusetts railroad history. The Boston & Worcester merged with the Western Railroad in 1867 to form the Boston & Albany, expanding the network connecting Boston with destinations farther west. Found in the woods of Wellesley, alongside coins and other railroad-related relics, these checks recall an era when railway travel was transforming the movement of people and their belongings."
+   "These numbered brass tags identified passengers' luggage on nineteenth-century railroad journeys. Two bear the initials of the Boston & Worcester Railroad, with destinations of Wellesley and South Framingham; the third is marked for travel from New York to Wellesley by way of the Fall River Line, the Boston & Albany Railroad and South Framingham. Checks like these were typically made in pairs, one fastened to the baggage and one kept by the passenger. A scrap of leather on the Wellesley check shows how it was attached.",
+   "All three were made by J. Robbins of Boston, though they are marked differently because he changed his insignia over time. The Boston & Worcester merged with the Western Railroad in 1867 to form the Boston & Albany. Found in the woods of Wellesley, alongside coins and other railroad-related relics, these checks recall an era when railway travel was transforming how people and their belongings moved."
   ],
   "flat": [
    {
@@ -1540,8 +1534,8 @@ window.CATALOGUE = [
    }
   ],
   "d": [
-   "This riding spur was made to be strapped to the heel of a rider's boot. Its curved band ends in two broad terminals, each pierced with two slots for the leather straps that held it in place. A short shank once carried a rowel, the toothed wheel that let the rider urge a horse onward, but the iron rowel has long since corroded away, leaving rust at the end of the shank that may be all that remains of its fitting.",
-   "Before the automobile, horses powered transportation, farming, and military life, and spurs were everyday equipment, as ordinary to a rider as a good pair of boots. The plain, flat-banded form and slotted strap plates suggest a nineteenth- or early twentieth-century date, though plain spurs like this were made over a long period. Found near a pond in Natick, this spur is a small surviving piece of the gear that riders once carried across the New England landscape."
+   "This riding spur was made to be strapped to the heel of a rider's boot. Its curved band ends in two broad terminals, each pierced with two slots for the leather straps. A short shank once carried a rowel, the toothed wheel that urged a horse onward, but the iron rowel has long since corroded away, leaving only rust at the end of the shank.",
+   "Before the automobile, horses powered transportation, farming, and military life, and spurs were everyday equipment. The plain, flat-banded form and slotted strap plates suggest a nineteenth- or early twentieth-century date, though plain spurs like this were made over a long period. Found near a pond in Natick, it is a small surviving piece of the gear riders once carried across the New England landscape."
   ],
   "model": "spur.glb",
   "inches": 5,
@@ -1796,8 +1790,8 @@ window.CATALOGUE = [
    }
   ],
   "d": [
-   "Bearing the Elgin American name, this rectangular powder compact is a reminder of a time when even everyday accessories were made with an eye for style. Compacts like this one rode in handbags for quick touch-ups. When first opened after its long burial, this example still carried the faint scent of makeup, a remarkable trace of the person who once used it. Though its finish has weathered, its shape and maker's name remain.",
-   "Elgin American was a subsidiary of the Illinois Watch Case Company of Elgin, Illinois, and entered the compact business in 1923. Its compacts were made through the 1940s and 1950s, bringing a touch of style to an ordinary daily routine, until the company closed in the early 1960s. Found in a mowed field in Wellesley, this well-worn compact has lost much of its polish, but it still connects us to the fashions and personal rituals of mid-century life."
+   "Bearing the Elgin American name, this rectangular powder compact is a reminder of a time when even everyday accessories were made with an eye for style. Compacts like this rode in handbags for quick touch-ups. When first opened after its long burial, this one still carried the faint scent of makeup, a remarkable trace of the person who once used it.",
+   "Elgin American was a subsidiary of the Illinois Watch Case Company of Elgin, Illinois, and entered the compact business in 1923. Its compacts were made through the 1940s and 1950s until the company closed in the early 1960s. Found in a mowed field in Wellesley, this well-worn compact has lost much of its polish, but it still connects us to the fashions and rituals of mid-century life."
   ],
   "model": "elgin.glb",
   "row": 0,
@@ -1869,8 +1863,8 @@ window.CATALOGUE = [
    }
   ],
   "d": [
-   "This slender mechanical pencil is gold-filled, with an ornate engraved band at the cap and a darker metal writing tip. The worn engraving on the barrel still shows the word \"PATENT,\" along with a few letters that appear to read \"Wahl,\" which points to Wahl-Eversharp, one of America's most influential early makers of modern writing instruments. Its lead could be advanced mechanically and replaced when it ran out, making it a reusable alternative to a wooden pencil and, in its day, a polished personal accessory.",
-   "The Eversharp was invented by Charles Rood Keeran in 1913, and Wahl took over its manufacture in late 1915. The pencil sold in the millions, with more than 12 million made by 1921, and Wahl adopted the Wahl-Eversharp name by the end of the 1920s. Gold-filled models were among the more refined offerings, and the slim, streamlined barrel with its long engraved panel fits the Art Deco taste of the 1920s, while the scrolling cap band is a holdover of older, more Victorian ornament. Found in the woods of Wellesley, it still gleams under the dirt, a small reminder of an era when even the simplest tools of daily life were being reinvented."
+   "This slender gold-filled mechanical pencil has an ornate engraved band at the cap and a darker metal writing tip. The worn barrel engraving still shows the word \"PATENT\" and a few letters that appear to read \"Wahl,\" pointing to Wahl-Eversharp, one of America's most influential early makers of writing instruments. Its lead advanced mechanically and could be replaced, making it a reusable alternative to the wooden pencil.",
+   "Charles Rood Keeran invented the Eversharp in 1913, and Wahl took over its manufacture in late 1915. More than 12 million had sold by 1921. Gold-filled models were among the finest, and this one's slim, streamlined barrel fits the Art Deco taste of the 1920s, while its scrolling cap band recalls older ornament. Found near a pond in Wellesley, it still gleams under the dirt."
   ],
   "placeholder": "pencil",
   "tilt": 0,
