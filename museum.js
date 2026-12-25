@@ -59,7 +59,7 @@ const B={
   const b=mesh(lathe(p,48),MT.brass,.004,12);const l=mesh(new T.TorusGeometry(.04,.012,8,16),MT.brass,.002);l.position.y=.43;return grp(b,l)},
  pencil:()=>{if(!MT.penOK){MT.penOK=1;const t=new T.TextureLoader().load('wahl-pencil-full.webp');t.encoding=T.sRGBEncoding;t.anisotropy=8;t.repeat.set(.1,.877);t.offset.set(.45,.0613);MT.pen=new T.MeshStandardMaterial({map:t,roughness:.5,metalness:.25,color:0xa89c7c,envMapIntensity:.25})}
   const L=1.05,p=[];for(let i=0;i<=60;i++){const u=i/60;let r=u<.12?.004+.022*u/.12:.026;if(u>.8&&u<.86)r=.026+.003*Math.sin((u-.8)/.06*Math.PI);if(u>=.86&&u<.92)r=.027;if(u>=.92)r=.027+.011*Math.min(1,(u-.92)/.04)-(u>.985?.004:0);if(u>.995)r=.0;p.push([r,u*L])}
-  const m=mesh(lathe(p,40),MT.pen,.002);m.rotation.z=-Math.PI/2;m.position.set(.525,.04,0);return grp(m)},
+  const m=mesh(lathe(p,40),MT.pen,.002);m.rotation.z=-Math.PI/2;m.position.set(-.525,.04,0);return grp(m)},
  jar:()=>{if(!MT.jarOK){MT.jarOK=1;const L=new T.TextureLoader(),tx=(u,r,o,m)=>{const t=L.load(u);t.encoding=T.sRGBEncoding;t.anisotropy=4;t.repeat.set(r[0],r[1]);t.offset.set(o[0],o[1]);if(m){t.wrapS=T.MirroredRepeatWrapping}return t};
    /* real photo textures: cap top from ponds-cleaned-top, cap band from ponds-cleaned-side (alpha bbox crops) */
    MT.capTop=new T.MeshStandardMaterial({map:tx('ponds-cleaned-top.webp',[925/1124,939/1077],[130/1124,1-1008/1077]),roughness:.8,metalness:.25,color:0xd8d8d8,envMapIntensity:.3});
@@ -207,7 +207,7 @@ function openA(a){if(busy)return;swap(()=>{tb.classList.remove('on');curA=a;navS
  $('pNo').textContent='Cat. No. '+String(a.no).padStart(3,'0');$('pName').textContent=a.n;$('pPer').textContent=a.per||'—';$('pMat').textContent=a.mat||'—';$('pFound').textContent=a.f||'—';$('pCond').textContent=a.cond||'';$('pMfr').textContent=a.mfr||'';$('pMfrT').style.display=$('pMfr').style.display=a.mfr?'':'none';$('pCondT').style.display=$('pCond').style.display=a.cond?'':'none';$('pSub').textContent=a.sub||'';const pd=$('pDesc');pd.textContent='';(Array.isArray(a.d)?a.d:(a.d||'').split('\n')).forEach(t=>{const e=document.createElement('span');e.textContent=t;pd.appendChild(e)});
  const gl=$('pGal');gl.textContent='';(a.gal||[]).forEach((g,_k,L)=>{const i=new Image();i.src=g.src;i.alt=g.cap;i.title=g.cap;i.onclick=()=>lbOpen(g,L);gl.appendChild(i)});$('pGalT').style.display=a.gal?'block':'none';pn.scrollTop=0;
  const ph=$('pPhotos');ph.textContent='';(a.photos||[]).forEach((g,_k,L)=>{const f=document.createElement('figure');f.className='ph'+(g.full?' full':'');const i=new Image();i.src=g.src;i.alt=g.cap;i.title=g.cap;i.onclick=()=>lbOpen(g,L);f.appendChild(i);if(g.tag){const t=document.createElement('figcaption');t.textContent=g.tag;f.appendChild(t)}ph.appendChild(f)});ph.style.display=a.photos?'grid':'none';
- const v=$('pVid');if(a.video){v.href=a.video;v.style.display='block'}else v.style.display='none';
+ const v=$('pVid');if(a.video){v.href=a.video;v.style.display='block'}else v.style.display='none';v.onclick=e=>{const m=(a.video||'').match(/(?:shorts\/|v=|youtu\.be\/|embed\/)([\w-]{11})/);if(!m||e.ctrlKey||e.metaKey)return;e.preventDefault();vidOpen(m[1],/shorts\//.test(a.video))};
  pn.classList.add('on');ui.forEach(e=>e.style.opacity=0);ctl.enabled=false;iCtl.enabled=true;mode='inspect';tip.style.opacity=0})}
 function closeA(){if(busy||mode!=='inspect')return;swap(()=>{curA=null;$('spin').style.opacity=0;$('flat').classList.remove('on');setFull(false);pn.classList.remove('on');ui.forEach(e=>e.style.opacity=1);iCtl.enabled=false;ctl.enabled=true;mode='main';if(trayView){$('title').style.opacity=0;tb.classList.add('on')}const bk=window.GBRR.back;if(bk){window.GBRR.back=null;bk()}})}
 /* previous / next relic while inspecting (wraps around) */
@@ -289,6 +289,10 @@ addEventListener('resize',rs);rs();
 R.setAnimationLoop(()=>{if(mode==='inspect'){iCtl.update();R.render(iS,iC)}else{ctl.update();trayWatch();R.render(scene,cam)}});
 /* mobile bottom sheet: swipe the label up to read full-screen, down to return to the object */
 const mq=matchMedia('(max-width:800px)');
+function vidOpen(id,short){const b=$('vb'),f=$('vbF');f.className=short?'short':'';f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1" title="Discovery video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';b.classList.add('on')}
+function vidClose(){$('vb').classList.remove('on');$('vbF').innerHTML=''}
+$('vbX').onclick=vidClose;$('vb').onclick=e=>{if(e.target.id==='vb')vidClose()};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&$('vb').classList.contains('on')){e.stopImmediatePropagation();vidClose()}},true);
 function setFull(v){$('spin').style.visibility=v?'hidden':'';pn.classList.toggle('full',!!v);$('flat').classList.toggle('off',!!v);if(!v)pn.scrollTop=0}
 (function(){const g=$('grab');let y0=null,t0=0;
  g.addEventListener('click',()=>{if(mq.matches)setFull(!pn.classList.contains('full'))});
