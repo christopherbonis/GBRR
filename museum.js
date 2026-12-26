@@ -145,7 +145,10 @@ function plaque(a){const c=document.createElement('canvas');c.width=704;c.height
  x.fillStyle='#1d1812';x.fillRect(0,0,352,128);x.strokeStyle='#b8964e';x.lineWidth=3;x.strokeRect(7,7,338,114);x.fillStyle='#f3ead4';x.textAlign='center';
  x.font='700 34px Georgia';x.fillText(String(a.no).padStart(2,'0'),176,48);let fs=30;do{x.font=`italic 600 ${fs--}px Georgia`}while(x.measureText(a.s||a.n).width>310&&fs>10);x.fillText(a.s||a.n,176,94);
  const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=8;
- const m=new T.Mesh(new T.PlaneGeometry(.44,.16),new T.MeshStandardMaterial({map:t,color:(a.back&&a.lift===undefined?0x8a8a8a:0xb4b4b4),roughness:1,metalness:0,envMapIntensity:.25}));if(a.lift!==undefined){m.rotation.x=-.05;m.position.set(a.x+(a.pdx||0),a.lv-.12+(a.pdy||0),a.zz!==undefined?-1.01:a.z+.06)}else{m.rotation.x=-1.2;m.position.set(a.x,a.lv+.035,a.pz)}m.receiveShadow=true;scene.add(m)}
+ const m=new T.Mesh(new T.PlaneGeometry(.44,.16),new T.MeshStandardMaterial({map:t,color:(a.back&&a.lift===undefined?0x8a8a8a:0xb4b4b4),roughness:1,metalness:0,envMapIntensity:.25}));if(a.lift!==undefined){m.rotation.x=-.05;m.position.set(a.x+(a.pdx||0),a.lv-.12+(a.pdy||0),a.zz!==undefined?-1.01:a.z+.06)}else{m.rotation.x=-1.2;m.position.set(a.x,a.lv+.035,a.pz)}m.receiveShadow=true;scene.add(m);a.pm=m;fixPl(a)}
+/* keep every floor plaque clear of its relic: sit it just in front of the relic's real front edge */
+function fixPl(a){if(!a.pm||a.lift!==undefined||!a.g)return;const b=new T.Box3(),t=new T.Box3();a.g.updateMatrixWorld(true);a.g.traverse(o=>{if(!o.isMesh)return;for(let p=o;p&&p!==a.g.parent;p=p.parent)if(!p.visible)return;b.union(t.setFromObject(o))});if(b.isEmpty())return;a.pm.position.z=Math.max(a.pz,b.max.z+.1)}
+const place0=place;place=function(g,a){place0(g,a);fixPl(a)};
 const loader=T.GLTFLoader?new T.GLTFLoader():null;let pend=0;const prog=new Map(),NM=A.filter(a=>a.model).length;
 function loadBar(){if(!NM)return;let t=0;prog.forEach(v=>t+=v);const p=Math.min(100,Math.round(t/NM*100));const f=$('loadFill'),n=$('loadPct');if(f)f.style.width=p+'%';const L=$('loading');if(L)L.style.setProperty('--p',p/100);if(n)n.textContent=p+'%'}
 /* ---------- automatic layout ----------
