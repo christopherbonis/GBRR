@@ -179,8 +179,7 @@ window.CATALOGUE = [
   "modelHi": "ox-shoe-hi.glb",
   "inches": 4.5,
   "exp": 0.42,
-  "ry": 0,
-  "back": 1
+  "ry": 0
  },
  {
   "n": "Disston & Sons Handsaw Blade",
@@ -307,8 +306,7 @@ window.CATALOGUE = [
   "modelHi": "model-t-hubcap-hi.glb",
   "native": 1,
   "exp": 0.45,
-  "ry": 0,
-  "back": 1
+  "ry": 0
  },
  {
   "n": "Traveling Teller Coin Bank",
@@ -366,7 +364,6 @@ window.CATALOGUE = [
   "inches": 3.5,
   "exp": 0.3,
   "ry": 0,
-  "back": 1,
   "s": "Coin Bank"
  },
  {
@@ -448,6 +445,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Colonial Shoe Buckle Frame",
+  "tray": 1,
   "s": "Shoe Buckle",
   "sub": "A Familiar Fastener from Colonial New England",
   "per": "Mid-to-late 18th century, c. 1750–1800",
@@ -572,6 +570,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Pond's Milk Glass Cosmetic Jar",
+  "tray": 1,
   "s": "Cream Jar",
   "sub": "A Milk Glass Cream Jar with Its Lid Still On",
   "per": "Mid-20th century, probably c. 1940–1960",
@@ -683,7 +682,6 @@ window.CATALOGUE = [
   "inches": 6,
   "exp": 0.5,
   "ry": 1.5708,
-  "back": 1,
   "iry": 1.5708
  },
  {
@@ -1025,6 +1023,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Tower \"Scientific\" Navy Type Earphone",
+  "tray": 1,
   "s": "Radio Headphones",
   "sub": "A Boston-Made Radio Earphone from the 1920s",
   "per": "Early 20th century, c. 1925",
@@ -1088,7 +1087,7 @@ window.CATALOGUE = [
  },
  {
   "n": "F. W. Farley Maple Hill Farm Brass Tag",
-  "s": "Brass Tag",
+  "s": "Farm Tag",
   "sub": "A Brass Tag from a Waltham Dairy Farm",
   "per": "Early 20th century, c. 1900–1930",
   "mat": "Brass, probably",
@@ -1152,6 +1151,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Woodbury, Bent & Hall No. 15 Metal Tag",
+  "tray": 1,
   "s": "Chop House Tag",
   "sub": "A Numbered Tag from a Victorian Chop House",
   "per": "Late 19th to early 20th century, c. 1880–1920",
@@ -1540,13 +1540,7 @@ window.CATALOGUE = [
   "model": "spur.glb",
   "inches": 5,
   "real": 5,
-  "back": 1,
-  "lift": 1.1,
-  "x": 2.35,
-  "pdx": 0.85,
-  "pdy": 0.42,
-  "zz": -0.75,
-  "tilt": -0.9,
+  "tilt": 0,
   "ry": 0.3,
   "exp": 0.6,
   "gal": [
@@ -1668,7 +1662,6 @@ window.CATALOGUE = [
   "model": "butler.glb",
   "inches": 3.5,
   "real": 3.5,
-  "back": 1,
   "ry": 1.5708,
   "exp": 0.6,
   "gal": [
@@ -1946,7 +1939,6 @@ window.CATALOGUE = [
    }
   ],
   "placeholder": "band",
-  "front": 1,
   "tilt": -0.9,
   "ry": 0,
   "type": "other",
@@ -1955,6 +1947,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Needham Heights Dairy Milk Bottle Cap",
+  "tray": 1,
   "s": "Milk Cap",
   "sub": "A Vitamin D Milk Cap from Needham Heights",
   "per": "Mid-20th century, probably 1930s–1950s",
@@ -1998,7 +1991,6 @@ window.CATALOGUE = [
    }
   ],
   "placeholder": "milkcap",
-  "front": 1,
   "tilt": -0.9,
   "ry": 0,
   "type": "plate",
@@ -2095,11 +2087,47 @@ window.CATALOGUE = [
   ],
   "model": "watch.glb",
   "inches": 2.25,
-  "sortSize": 1.9,
   "real": 2,
   "ry": 0,
   "tilt": -0.25,
   "exp": 1,
   "type": "plate"
+ },
+ {
+  "n": "R. Wallace Extra Sectional Spoon",
+  "s": "Spoon",
+  "sub": "A Silverplated Spoon from Wallingford, Connecticut",
+  "per": "Late 19th to early 20th century, c. 1890–1920",
+  "mat": "Silver plate over base metal, probably nickel silver",
+  "mfr": "R. Wallace & Sons Mfg. Co., Wallingford, Connecticut",
+  "f": "Weston, Massachusetts · Found May 28, 2025",
+  "video": "https://youtube.com/shorts/otbw6Px8i74",
+  "d": [
+   "The maker's mark identifies this spoon as the work of R. Wallace & Sons of Wallingford, Connecticut, one of America's important silverware manufacturers. The words \"Extra Sectional\" describe its plating: additional silver was applied to the areas most likely to wear, helping the spoon withstand years of everyday use.",
+   "By the turn of the century, mass-produced silverplate had brought the appearance of fine silver within reach of ordinary households. Wallace had grown from Robert Wallace's spoon-making workshop into a major manufacturer, producing tableware on a remarkable scale. Found in a Weston park, this worn spoon is a small reminder of the everyday objects that once filled local homes and dining tables."
+  ],
+  "photos": [
+   {"src": "spoon-found.jpg","tag": "As found","full": 1,"wide": 1,"cap": "The spoon fresh from the ground, with soil still in its bowl","credit": "Greater Boston Relic Recovery"},
+   {"src": "spoon-mark.webp","tag": "Maker's mark","wide": 1,"cap": "The stamp on the handle, reading \"R. Wallace Extra Sectional\"","credit": "Greater Boston Relic Recovery"}
+  ],
+  "flat": [
+   {
+    "src": "spoon-front.webp",
+    "tag": "Bowl side",
+    "cap": "The bowl side after cleaning, softened and dented with age"
+   },
+   {
+    "src": "spoon-back.webp",
+    "tag": "Back",
+    "cap": "The back of the spoon, with its scratched handle"
+   }
+  ],
+  "gal": [{"src": "spoon-ref-4.webp", "cap": "An R. Wallace & Sons advertisement for its \"1835 R. Wallace\" silver plate, from the Wallingford, Connecticut factory", "credit": "Period Papers"}, {"src": "spoon-ref-2.webp", "cap": "An R. Wallace catalogue page of silver plated flatware, noting plating on 18 per cent nickel silver", "credit": "Palmetto Picker on Pinterest"}, {"src": "spoon-ref-3.webp", "cap": "An advertisement for a competing silver plate brand, \"1847 Rogers Bros.\"", "credit": "Period Papers"}, {"src": "spoon-ref-1.webp", "cap": "Another \"1847 Rogers Bros.\" advertisement, from the Meriden Britannia Company of Connecticut", "credit": "Motor City Magazines on eBay"}],
+  "placeholder": "spoon",
+  "tilt": -0.9,
+  "ry": 0,
+  "type": "other",
+  "inches": 6,
+  "real": 6
  }
 ];
