@@ -1894,5 +1894,62 @@ window.CATALOGUE = [
    }
   ],
   "real": 5.25
+ },
+ {
+  "n": "Pine Hill Poultry Farm Leg Band",
+  "s": "Pine Hill Poultry Band",
+  "sub": "A Numbered Band from a Weston Poultry Farm",
+  "per": "Probably late 1920s to 1930s",
+  "mat": "Thin metal, probably aluminum",
+  "f": "Weston, Massachusetts · Found October 30, 2026",
+  "photos": [
+   {
+    "src": "pine-band-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The band as found in a Weston field, still caked in soil",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "flat": [
+   {
+    "src": "pine-band-front.webp",
+    "tag": "Front",
+    "cap": "The stamped front: \"27 Pine Hill Poultry Farm, Weston, Mass.\" and the number A318"
+   },
+   {
+    "src": "pine-band-back.webp",
+    "tag": "Back",
+    "cap": "The reverse, with the number pressed through in mirror image beside the rivet"
+   }
+  ],
+  "d": [
+   "Stamped \"Pine Hill Poultry Farm, Weston, Mass.\" beside a boxed \"27\" and the number A318, this riveted metal strip was almost certainly a numbered leg band. Breeders used such bands to tell individual birds apart and to keep records of breeding, health and egg production, so each number pointed to one hen in the flock.",
+   "A 1931 Newton Graphic advertisement described Pine Hill, run by Francis E. Bowker, as a breeder of Single Comb Rhode Island Reds with official egg-production records. Found in a Weston field, this band may have slipped from one of his birds, a numbered trace of a hen whose name is otherwise lost."
+  ],
+  "gal": [
+   {
+    "src": "pine-ref-1.webp",
+    "cap": "A numbered metal strip of similar form, stamped by the Illinois Department of Agriculture and closed with a rivet",
+    "credit": "RockinOnRanch on Etsy"
+   },
+   {
+    "src": "pine-ref-2.webp",
+    "cap": "A pile of the same Illinois strips, showing the rivet fastener and square slots",
+    "credit": "RockinOnRanch on Etsy"
+   },
+   {
+    "src": "pine-ref-3.webp",
+    "cap": "More of the strips, shown curved as they would be when closed",
+    "credit": "RockinOnRanch on Etsy"
+   }
+  ],
+  "placeholder": "band",
+  "front": 1,
+  "tilt": -0.9,
+  "ry": 0,
+  "type": "other",
+  "inches": 2,
+  "real": 2
  }
 ];

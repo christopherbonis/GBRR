@@ -57,6 +57,8 @@ const B={
   const mk=sx=>{const m=mesh(new T.ExtrudeGeometry(sh,{depth:.02,bevelEnabled:true,bevelSize:.006,bevelThickness:.005,curveSegments:28}),MT.iron,.004,9);m.rotation.x=-PI/2;m.scale.x=sx;m.position.x=sx*.12;return m};return grp(mk(1),mk(-1))},
  bell:()=>{const p=[[.17,0],[.165,.03],[.15,.1],[.12,.2],[.09,.29],[.06,.35],[.04,.38],[0,.39],[0,.375],[.035,.365],[.055,.335],[.085,.27],[.115,.18],[.14,.1],[.153,.03],[.158,0]];
   const b=mesh(lathe(p,48),MT.brass,.004,12);const l=mesh(new T.TorusGeometry(.04,.012,8,16),MT.brass,.002);l.position.y=.43;return grp(b,l)},
+ band:()=>{if(!MT.band){const t=new T.TextureLoader().load('pine-band-front.webp');t.encoding=T.sRGBEncoding;t.anisotropy=4;MT.band=new T.MeshStandardMaterial({map:t,alphaTest:.5,side:T.DoubleSide,roughness:.9,metalness:.15,color:0x9a9a9a,envMapIntensity:.1})}
+  const w=.43,h=w*477/1528,p=new T.Mesh(new T.PlaneGeometry(w,h),MT.band);p.castShadow=true;return grp(p)},
  pencil:()=>{if(!MT.penOK){MT.penOK=1;const t=new T.TextureLoader().load('wahl-pencil-full.webp');t.encoding=T.sRGBEncoding;t.anisotropy=8;t.repeat.set(.1,.877);t.offset.set(.45,.0613);MT.pen=new T.MeshStandardMaterial({map:t,roughness:.5,metalness:.25,color:0xa89c7c,envMapIntensity:.25})}
   const L=1.05,p=[];for(let i=0;i<=60;i++){const u=i/60;let r=u<.12?.004+.022*u/.12:.026;if(u>.8&&u<.86)r=.026+.003*Math.sin((u-.8)/.06*Math.PI);if(u>=.86&&u<.92)r=.027;if(u>=.92)r=.027+.011*Math.min(1,(u-.92)/.04)-(u>.985?.004:0);if(u>.995)r=.0;p.push([r,u*L])}
   const m=mesh(lathe(p,40),MT.pen,.002);m.rotation.z=-Math.PI/2;m.position.set(-.525,.04,0);return grp(m)},
@@ -162,7 +164,7 @@ function loadBar(){if(!NM)return;let t=0;prog.forEach(v=>t+=v);const p=Math.min(
  /* floor relics sit in tiers: the largest on the middle platform (two rows), the smallest on the floor (two rows), biggest at the back and smallest at the front.
     Inside each row they are grouped by "type" (plate, container, other) and then by size. Give an entry its own "x" (and "z") to place it by hand. */
  const FL=A.filter(a=>!a.tray&&!a.back&&a.x===undefined),n=FL.length;
- if(n){const TY={plate:0,container:1},ty=a=>TY[a.type]??2,sz=a=>a.inches||a.size*5||2;
+ if(n){const TY={plate:0,container:1},ty=a=>TY[a.type]??2,sz=a=>a.front?0:(a.inches||a.size*5||2);
   const rows=[{z:PF+.3,lv:MH},{z:PF+.78,lv:MH},{z:.34,lv:0},{z:.8,lv:0}],nr=n<=5?1:4,SP=7.8;
   const srt=FL.slice().sort((p,q)=>sz(q)-sz(p)||ty(p)-ty(q));let k=0;
   const R=[];for(let r=0;r<nr;r++){const cnt=nr===1?n:Math.round(n*(r+1)/nr)-Math.round(n*r/nr);R.push(srt.slice(k,k+cnt).sort((p,q)=>ty(p)-ty(q)||sz(q)-sz(p)));k+=cnt}
