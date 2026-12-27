@@ -164,7 +164,7 @@ function loadBar(){if(!NM)return;let t=0;prog.forEach(v=>t+=v);const p=Math.min(
      (the front row steers clear of the small-relics tray). Give an entry its own "x" (and "z") to place it by hand. */
 (()=>{const R=3.1,wd=a=>a.inches?a.inches/5:(a.size||.5);
  const BK=A.filter(a=>a.back&&a.lift===undefined&&a.x===undefined&&!a.tray);
- if(BK.length){const sum=BK.reduce((s,a)=>s+wd(a),0),n=BK.length,span=Math.min(6.8,Math.max(6,sum+.3*(n-1))),g=n>1?Math.max(.08,(span-sum)/(n-1)):0;let x=-(sum+g*(n-1))/2;BK.forEach(a=>{a.x=x+wd(a)/2;x+=wd(a)+g})}
+ if(BK.length){const sum=BK.reduce((s,a)=>s+wd(a),0),n=BK.length,Wu=8.2,g=Math.max(.1,(Wu-sum)/(n+1));let x=-Wu/2+g;BK.forEach(a=>{a.x=x+wd(a)/2;x+=wd(a)+g})}
  /* floor relics sit in tiers: the largest on the middle platform (two rows), the smallest on the floor (two rows), biggest at the back and smallest at the front.
     Inside each row they are grouped by "type" (plate, container, other) and then by size. Give an entry its own "x" (and "z") to place it by hand. */
  const FL=A.filter(a=>!a.tray&&!a.back&&a.x===undefined),n=FL.length;
@@ -221,8 +221,8 @@ function openA(a){if(busy)return;SND.fx('open');if(tourOn)tourI=A.indexOf(a);swa
  if(cur)iS.remove(cur);const g=a.g.clone(true);g.position.set(0,0,0);g.rotation.set(a.itilt||0,a.iry||0,0);g.updateMatrixWorld(true);
  const b=new T.Box3().setFromObject(g),c=b.getCenter(new T.Vector3()),s=b.getSize(new T.Vector3()).length();
  g.position.sub(c);cur=a.flat?grp():grp(g);cur.scale.setScalar(1.6/s);iS.add(cur);if(a.modelHi&&loader&&!a.flat)loadHi(a,g);
- const fl=$('flat');fl.textContent='';fl.classList.toggle('on',!!a.flat);fl.classList.toggle('pairs',!!a.flat&&a.flat.length>=4&&a.flat.length%2==0&&a.flat.every((g,k)=>new RegExp(k%2?'back':'front','i').test(g.tag||'')));setFull(false);pn.classList.toggle('flat',!!a.flat);
- (a.flat||[]).forEach((g,_k,L)=>{const f=document.createElement('figure');const i=new Image();i.src=g.src;i.alt=g.cap;i.title=g.cap;i.onclick=()=>lbOpen(g,L);f.appendChild(i);if(g.tag){const t=document.createElement('figcaption');t.textContent=g.tag;f.appendChild(t)}fl.appendChild(f)});
+ const fl=$('flat');fl.textContent='';fl.classList.toggle('on',!!a.flat);fl.classList.toggle('wrap',!!a.flat&&a.flat.some(g=>g.wide));fl.classList.toggle('pairs',!!a.flat&&a.flat.length>=4&&a.flat.length%2==0&&a.flat.every((g,k)=>new RegExp(k%2?'back':'front','i').test(g.tag||'')));setFull(false);pn.classList.toggle('flat',!!a.flat);
+ (a.flat||[]).forEach((g,_k,L)=>{const f=document.createElement('figure');if(g.wide)f.className='wide';const i=new Image();i.src=g.src;i.alt=g.cap;i.title=g.cap;i.onclick=()=>lbOpen(g,L);f.appendChild(i);if(g.tag){const t=document.createElement('figcaption');t.textContent=g.tag;f.appendChild(t)}fl.appendChild(f)});
  iC.position.set(0,1.25,2.3);iCtl.target.set(0,0,0);iCtl.update();
  $('pNo').textContent='Cat. No. '+String(a.no).padStart(3,'0');$('pName').textContent=a.n;$('pPer').textContent=a.per||'—';$('pMat').textContent=a.mat||'—';$('pFound').textContent=a.f||'—';$('pCond').textContent=a.cond||'';$('pMfr').textContent=a.mfr||'';$('pMfrT').style.display=$('pMfr').style.display=a.mfr?'':'none';$('pCondT').style.display=$('pCond').style.display=a.cond?'':'none';$('pSub').textContent=a.sub||'';stopSpeak();const pd=$('pDesc');pd.textContent='';(Array.isArray(a.d)?a.d:(a.d||'').split('\n')).forEach(t=>{const e=document.createElement('span');e.textContent=t;pd.appendChild(e)});
  const gl=$('pGal');gl.textContent='';(a.gal||[]).forEach((g,_k,L)=>{const i=new Image();i.src=g.src;i.alt=g.cap;i.title=g.cap;i.onclick=()=>lbOpen(g,L);gl.appendChild(i)});$('pGalT').style.display=a.gal?'block':'none';pn.scrollTop=0;

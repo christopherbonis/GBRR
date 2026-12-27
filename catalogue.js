@@ -94,7 +94,7 @@ window.CATALOGUE = [
   "model": "plate.glb",
   "inches": 7,
   "exp": 0.4,
-  "x": -2.5,
+  "x": -2.33,
   "lift": 0.85,
   "ry": 0.18,
   "tilt": -0.12,
@@ -243,7 +243,7 @@ window.CATALOGUE = [
   "real": 18,
   "inches": 18,
   "exp": 0.45,
-  "x": 0,
+  "x": 1.24,
   "back": 1,
   "lift": 1.05,
   "pdy": 0.36
@@ -1257,7 +1257,8 @@ window.CATALOGUE = [
   "exp": 0.15,
   "video": "https://www.youtube.com/watch?v=Iq_9HuL0UXI",
   "env": 0.06,
-  "type": "plate"
+  "type": "plate",
+  "sortSize": 1.1
  },
  {
   "n": "Boston & Worcester and Boston & Albany Railroad Baggage Checks",
@@ -1502,7 +1503,8 @@ window.CATALOGUE = [
     "credit": "Period Paper"
    }
   ],
-  "type": "plate"
+  "type": "plate",
+  "sortSize": 1.1
  },
  {
   "n": "Riding Spur",
@@ -1542,7 +1544,7 @@ window.CATALOGUE = [
   "inches": 5,
   "real": 5,
   "tilt": 0,
-  "csk": 0.6,
+  "csk": 0.2,
   "ry": 0.3,
   "exp": 0.6,
   "gal": [
@@ -1662,6 +1664,8 @@ window.CATALOGUE = [
    "Silent butlers were the quiet helpers of the mid-century table, small hinged-lid trays for sweeping crumbs from the cloth or emptying an ashtray. This one was made by the Park Sherman Company of Springfield, Illinois, whose P S monogram and arrow are marked on its underside between four small round feet. Its lid and handle are missing, but two rivets mark where they once attached.",
    "Park Sherman set up shop in the early 1930s, when founder Jacob Sherman bought a former Shanklin Manufacturing plant in Springfield, and its lighters, bar sets and desk accessories were sold through the 1950s. A local newspaper once estimated that most Springfield residents owned a Park Sherman piece without realizing it. Found in the woods of Needham, Massachusetts, this tray is a reminder of the everyday objects that once filled mid-century homes."
   ],
+  "iry": 1.5708,
+  "itilt": 0.6,
   "model": "butler.glb",
   "inches": 3.5,
   "real": 3.5,
@@ -2110,8 +2114,7 @@ window.CATALOGUE = [
    "By the turn of the century, mass-produced silverplate had brought the appearance of fine silver within reach of ordinary households. Wallace had grown from Robert Wallace's spoon-making workshop into a major manufacturer, producing tableware on a remarkable scale. Found in a Weston park, this worn spoon is a small reminder of the everyday objects that once filled local homes and dining tables."
   ],
   "photos": [
-   {"src": "spoon-found.jpg","tag": "As found","full": 1,"wide": 1,"cap": "The spoon fresh from the ground, with soil still in its bowl","credit": "Greater Boston Relic Recovery"},
-   {"src": "spoon-mark.webp","tag": "Maker's mark","wide": 1,"cap": "The stamp on the handle, reading \"R. Wallace Extra Sectional\"","credit": "Greater Boston Relic Recovery"}
+   {"src": "spoon-found.jpg","tag": "As found","full": 1,"wide": 1,"cap": "The spoon fresh from the ground, with soil still in its bowl","credit": "Greater Boston Relic Recovery"}
   ],
   "flat": [
    {
@@ -2123,11 +2126,11 @@ window.CATALOGUE = [
     "src": "spoon-back.webp",
     "tag": "Back",
     "cap": "The back of the spoon, with its scratched handle"
-   }
+   },{"src":"spoon-mark.webp","tag":"Maker's mark","wide":1,"cap":"The stamp on the handle, reading \"R. Wallace Extra Sectional\""}
   ],
   "gal": [{"src": "spoon-ref-4.webp", "cap": "An R. Wallace & Sons advertisement for its \"1835 R. Wallace\" silver plate, from the Wallingford, Connecticut factory", "credit": "Period Papers"}, {"src": "spoon-ref-2.webp", "cap": "An R. Wallace catalogue page of silver plated flatware, noting plating on 18 per cent nickel silver", "credit": "Palmetto Picker on Pinterest"}, {"src": "spoon-ref-3.webp", "cap": "An advertisement for a competing silver plate brand, \"1847 Rogers Bros.\"", "credit": "Period Papers"}, {"src": "spoon-ref-1.webp", "cap": "Another \"1847 Rogers Bros.\" advertisement, from the Meriden Britannia Company of Connecticut", "credit": "Motor City Magazines on eBay"}],
   "placeholder": "spoon",
-  "tilt": -0.3,
+  "tilt": -1.2,
  "csk": 0.35,
   "ry": 0,
   "type": "other",
