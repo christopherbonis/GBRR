@@ -59,6 +59,8 @@ const B={
   const b=mesh(lathe(p,48),MT.brass,.004,12);const l=mesh(new T.TorusGeometry(.04,.012,8,16),MT.brass,.002);l.position.y=.43;return grp(b,l)},
  band:()=>{if(!MT.band){const t=new T.TextureLoader().load('pine-band-front.webp');t.encoding=T.sRGBEncoding;t.anisotropy=4;MT.band=new T.MeshStandardMaterial({map:t,alphaTest:.5,side:T.DoubleSide,roughness:.9,metalness:.15,color:0x9a9a9a,envMapIntensity:.1})}
   const w=.43,h=w*477/1528,p=new T.Mesh(new T.PlaneGeometry(w,h),MT.band);p.castShadow=true;return grp(p)},
+ milkcap:()=>{if(!MT.mcap){const t=new T.TextureLoader().load('milkcap-front.webp');t.encoding=T.sRGBEncoding;t.anisotropy=4;MT.mcap=new T.MeshStandardMaterial({map:t,alphaTest:.5,side:T.DoubleSide,roughness:.9,metalness:.15,color:0x9a9a9a,envMapIntensity:.1})}
+  const w=.35,p=new T.Mesh(new T.PlaneGeometry(w,w*1190/1157),MT.mcap);p.castShadow=true;return grp(p)},
  pencil:()=>{if(!MT.penOK){MT.penOK=1;const t=new T.TextureLoader().load('wahl-pencil-full.webp');t.encoding=T.sRGBEncoding;t.anisotropy=8;t.repeat.set(.1,.877);t.offset.set(.45,.0613);MT.pen=new T.MeshStandardMaterial({map:t,roughness:.5,metalness:.25,color:0xa89c7c,envMapIntensity:.25})}
   const L=1.05,p=[];for(let i=0;i<=60;i++){const u=i/60;let r=u<.12?.004+.022*u/.12:.026;if(u>.8&&u<.86)r=.026+.003*Math.sin((u-.8)/.06*Math.PI);if(u>=.86&&u<.92)r=.027;if(u>=.92)r=.027+.011*Math.min(1,(u-.92)/.04)-(u>.985?.004:0);if(u>.995)r=.0;p.push([r,u*L])}
   const m=mesh(lathe(p,40),MT.pen,.002);m.rotation.z=-Math.PI/2;m.position.set(-.525,.04,0);return grp(m)},

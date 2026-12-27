@@ -1951,5 +1951,57 @@ window.CATALOGUE = [
   "type": "other",
   "inches": 2,
   "real": 2
+ },
+ {
+  "n": "Needham Heights Dairy Milk Bottle Cap",
+  "s": "Needham Hts. Milk Cap",
+  "sub": "A Vitamin D Milk Cap from Needham Heights",
+  "per": "Mid-20th century, probably 1930s–1950s",
+  "mat": "Thin metal, probably aluminum",
+  "f": "Needham, Massachusetts · Found December 5, 2025",
+  "photos": [
+   {
+    "src": "milkcap-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The cap fresh from the ground, with its gold-colored coating still visible under the soil",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "flat": [
+   {
+    "src": "milkcap-front.webp",
+    "tag": "Printed side",
+    "cap": "The printed side: \"Standardized Milk,\" \"Homogenized,\" \"Vitamin D\" and \"Needham Hts., Mass.\""
+   },
+   {
+    "src": "milkcap-back.webp",
+    "tag": "Reverse",
+    "cap": "The plain reverse, crimped where it gripped the bottle's lip"
+   }
+  ],
+  "d": [
+   "This weathered metal cap once sealed a glass milk bottle, preserving the words \"Standardized Milk,\" \"Homogenized,\" \"Vitamin D,\" \"Fortified,\" and \"Pasteurized,\" along with the location \"Needham Hts., Mass.\" Faint lettering around the upper edge appears to include a dairy name, perhaps ending in \"Dairy,\" though too little survives to identify the business with confidence.",
+   "Dairy farming was once central to Needham's economy, and at least eight large commercial dairy farms operated in town around 1900. Even as residential development transformed the landscape, these farms remained among the last holdouts of Needham's agricultural past. Found in the woods near a pond, this discarded cap is a small reminder of a time when milk came from nearby farms and cows grazed fields that would eventually become part of the modern suburb."
+  ],
+  "gal": [
+   {
+    "src": "milkcap-ref-1.webp",
+    "cap": "Walker-Gordon's \"Rotolactor,\" the rotating milking platform, a version of which operated at its Needham farm from 1940 to 1960",
+    "credit": "Needham Local"
+   },
+   {
+    "src": "milkcap-ref-2.webp",
+    "cap": "A Walker-Gordon \"Dairyland\" visitor map of its Needham farm, between Fisher Street, Central Avenue and Charles River Street",
+    "credit": "Needham Local"
+   }
+  ],
+  "placeholder": "milkcap",
+  "front": 1,
+  "tilt": -0.9,
+  "ry": 0,
+  "type": "plate",
+  "inches": 1.5,
+  "real": 1.5
  }
 ];
