@@ -40,7 +40,7 @@
 window.CATALOGUE = [
  {
   "n": "1972 Massachusetts Motorcycle License Plate",
-  "s": "1972 Motorcycle Plate",
+  "s": "Motorcycle Plate",
   "sub": "An Echo of Massachusetts Motorcycling in the 1970s",
   "per": "Late 20th century, 1972",
   "mat": "Aluminum",
@@ -184,7 +184,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Disston & Sons Handsaw Blade",
-  "s": "Disston Handsaw Blade",
+  "s": "Handsaw Blade",
   "sub": "A Surviving Blade from a Famous Philadelphia Sawmaker",
   "per": "Late 19th century, c. 1871–1875",
   "mat": "Steel",
@@ -251,7 +251,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Ford Model T Front Hubcap",
-  "s": "Model T Hubcap",
+  "s": "Hubcap",
   "sub": "A Small Piece of the Automobile Age",
   "per": "Early 20th century, c. 1912–1916",
   "mat": "Brass, probably",
@@ -371,7 +371,7 @@ window.CATALOGUE = [
  },
  {
   "n": "General Electric Novalux Series Transformer Plate",
-  "s": "Novalux Transformer Plate",
+  "s": "Transformer Plate",
   "sub": "A Fragment of the Early Electric Streetlight Era",
   "per": "Early 20th century, c. 1920–1935",
   "mat": "Brass",
@@ -448,7 +448,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Colonial Shoe Buckle Frame",
-  "s": "Colonial Shoe Buckle",
+  "s": "Shoe Buckle",
   "sub": "A Familiar Fastener from Colonial New England",
   "per": "Mid-to-late 18th century, c. 1750–1800",
   "mat": "Copper alloy, probably brass",
@@ -517,7 +517,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Leigh Chemist Milk Glass Jar Lid",
-  "s": "Apothecary Lid",
+  "s": "Jar Lid",
   "sub": "A Glimpse into an Earlier Generation's Beauty Routine",
   "per": "Early 20th century, c. 1920s–1940s",
   "mat": "Tinplate, probably",
@@ -572,7 +572,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Pond's Milk Glass Cosmetic Jar",
-  "s": "Pond's Cream Jar",
+  "s": "Cream Jar",
   "sub": "A Milk Glass Cream Jar with Its Lid Still On",
   "per": "Mid-20th century, probably c. 1940–1960",
   "mat": "Opaque white milk glass; corroded metal lid",
@@ -630,7 +630,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Tootsietoy Toy Warship",
-  "s": "Tootsietoy Warship",
+  "s": "Toy Warship",
   "sub": "A Child's Toy Warship from Chicago's Dowst Company",
   "per": "Early to mid 20th century, c. 1930s–1940s",
   "mat": "Die-cast metal, probably zinc alloy",
@@ -688,7 +688,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Conestoga-Style Harness Bell",
-  "s": "Conestoga-style Bell",
+  "s": "Harness Bell",
   "sub": "The Sound of an Earlier Rural Landscape",
   "per": "19th century, c. 1800–1900",
   "mat": "Copper alloy, probably tombac",
@@ -818,7 +818,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Eley Brothers 12-Bore Pinfire Shotgun Cartridge",
-  "s": "Pinfire Shotgun Shell",
+  "s": "Shotgun Shell",
   "sub": "A Victorian Shotshell from an Earlier Age of Hunting",
   "per": "Mid-to-late 19th century, c. 1860–1874",
   "mat": "Brass, probably",
@@ -965,7 +965,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Dr. Robinson's Rx No. 333 Prophylactic Tin",
-  "s": "Dr. Robinson's Prophylactics",
+  "s": "Prophylactic Tin",
   "sub": "A Pharmacy Tin from an Era of Careful Wording",
   "per": "Early to mid 20th century, c. 1920s–1940s",
   "mat": "Lithographed tinplate, probably",
@@ -1025,7 +1025,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Tower \"Scientific\" Navy Type Earphone",
-  "s": "Early Radio Earphone",
+  "s": "Radio Headphones",
   "sub": "A Boston-Made Radio Earphone from the 1920s",
   "per": "Early 20th century, c. 1925",
   "mat": "Aluminum, probably",
@@ -1088,7 +1088,7 @@ window.CATALOGUE = [
  },
  {
   "n": "F. W. Farley Maple Hill Farm Brass Tag",
-  "s": "Maple Hill Farm Tag",
+  "s": "Brass Tag",
   "sub": "A Brass Tag from a Waltham Dairy Farm",
   "per": "Early 20th century, c. 1900–1930",
   "mat": "Brass, probably",
@@ -1152,7 +1152,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Woodbury, Bent & Hall No. 15 Metal Tag",
-  "s": "Woodbury Chop House Tag",
+  "s": "Chop House Tag",
   "sub": "A Numbered Tag from a Victorian Chop House",
   "per": "Late 19th to early 20th century, c. 1880–1920",
   "mat": "Brass, probably",
@@ -1217,7 +1217,7 @@ window.CATALOGUE = [
  },
  {
   "n": "S. H. Frost Identification Tag",
-  "s": "S. H. Frost Tag",
+  "s": "Identification Tag",
   "sub": "A Brass Tag That Points to a Natick Soldier",
   "per": "19th century, possibly Civil War era",
   "mat": "Copper alloy, probably brass",
@@ -1261,7 +1261,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Boston & Worcester and Boston & Albany Railroad Baggage Checks",
-  "s": "Railroad Baggage Checks",
+  "s": "Baggage Checks",
   "sub": "Brass Claim Checks from Wellesley's Railroad Days",
   "per": "Mid-to-late 19th century, probably c. 1860s–1880s",
   "mat": "Brass, probably",
@@ -1371,7 +1371,7 @@ window.CATALOGUE = [
  },
  {
   "n": "H.H. Saggahew Sporting Goods Emblem",
-  "s": "Saggahew Emblem",
+  "s": "Sporting Goods Emblem",
   "sub": "An Emblem from a Haverhill Sporting Goods Brand",
   "per": "Early 20th century, c. 1900–1930",
   "mat": "Brass, probably",
@@ -1435,7 +1435,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Ferd. F. French & Co. Carriage Plate",
-  "s": "French Carriage Plate",
+  "s": "Carriage Plate",
   "sub": "A Dealer's Plate from a Boston Carriage Builder",
   "per": "Late 19th to early 20th century, c. 1890–1910",
   "mat": "Brass, probably, with an unidentified plated finish",
@@ -1569,6 +1569,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Nichols Derringer Cap Gun",
+  "s": "Cap Gun",
   "sub": "A Toy Derringer from a Texas Cap Gun Maker",
   "per": "Early 1960s, c. 1961–1965",
   "mat": "Die-cast metal, probably zinc alloy",
@@ -1690,7 +1691,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Vintage Stork Club Powder Compact",
-  "s": "Stork Club Compact",
+  "s": "Powder Compact",
   "sub": "A Top-Hatted Stork from a Famous Manhattan Nightclub",
   "per": "Mid-20th century, probably 1940s–1950s",
   "mat": "Metal, with decorative finish; base alloy unconfirmed",
@@ -1762,7 +1763,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Elgin American Powder Compact",
-  "s": "Elgin American Compact",
+  "s": "Powder Compact",
   "sub": "A Handbag Companion That Still Wears Its Maker's Name",
   "per": "Mid-20th century, probably 1940s–1950s",
   "mat": "Metal with decorative finish; base alloy unconfirmed",
@@ -1829,7 +1830,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Wahl-Eversharp Gold-Filled Mechanical Pencil",
-  "s": "Wahl-Eversharp Pencil",
+  "s": "Mechanical Pencil",
   "sub": "A Gold-Filled Writing Tool Lost in the Woods",
   "per": "Early 20th century, probably late 1910s to 1920s",
   "mat": "Gold-filled metal, with a darker metal writing tip",
@@ -1897,7 +1898,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Pine Hill Poultry Farm Leg Band",
-  "s": "Pine Hill Poultry Band",
+  "s": "Chicken Leg Band",
   "sub": "A Numbered Band from a Weston Poultry Farm",
   "per": "Probably late 1920s to 1930s",
   "mat": "Thin metal, probably aluminum",
@@ -1954,7 +1955,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Needham Heights Dairy Milk Bottle Cap",
-  "s": "Needham Hts. Milk Cap",
+  "s": "Milk Cap",
   "sub": "A Vitamin D Milk Cap from Needham Heights",
   "per": "Mid-20th century, probably 1930s–1950s",
   "mat": "Thin metal, probably aluminum",
@@ -2003,5 +2004,102 @@ window.CATALOGUE = [
   "type": "plate",
   "inches": 1.5,
   "real": 1.5
+ },
+ {
+  "n": "Ingersoll Pocket Watch",
+  "s": "Pocket Watch",
+  "sub": "The Watch That Made the Dollar Famous",
+  "per": "Late 19th century, c. 1899",
+  "mat": "Metal case, composition unconfirmed",
+  "mfr": "Robt. H. Ingersoll & Bro., New York",
+  "f": "Wellesley, Massachusetts · Found November 12, 2026",
+  "d": [
+   "This pocket watch was made by Robt. H. Ingersoll & Bro., whose inexpensive timepieces helped bring personal watches within reach of ordinary Americans. Introduced in the 1890s, the famous one-dollar watch was marketed to adults and children alike. Though its dial and hands are gone, the surviving case preserves the form of a once-familiar everyday accessory. Inside, the movement is stamped \"Made in U.S.A.\" and still shows its balance wheel and hairspring beneath rust and verdigris.",
+   "The serial number on the internal movement dates this example to about 1899, when some 8,000 Ingersoll watches were being produced every day. The company put timepieces in the pockets of millions, and after its bankruptcy in 1921 the Ingersoll name continued under new ownership. Found in Wellesley's woods, this little watch recalls a turning point in American manufacturing and everyday life."
+  ],
+  "video": "https://www.youtube.com/shorts/marBKRyFznw",
+  "photos": [
+   {
+    "src": "watch-clean-back.jpg",
+    "before": "watch-found-back.jpg",
+    "tag": "Before / after",
+    "cap": "The cover side, as found and after cleaning. Drag to compare",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "watch-clean-front.jpg",
+    "before": "watch-found-front.jpg",
+    "tag": "Before / after",
+    "cap": "The movement side, as found and after cleaning. Drag to compare",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "watch-cut-movement.webp",
+    "tag": "Movement",
+    "cap": "The cleaned movement, with its rust and verdigris intact",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "watch-cut-open.webp",
+    "tag": "Open",
+    "cap": "The watch opened, with its hinged cover beside it",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "watch-cut-serial.webp",
+    "tag": "Serial number",
+    "cap": "A close view of the serial number stamped on the movement",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "watch-closeup-1.jpg",
+    "tag": "Gears",
+    "cap": "A close view of the gear train",
+    "credit": "Greater Boston Relic Recovery",
+    "full": 1
+   },
+   {
+    "src": "watch-closeup-2.jpg",
+    "tag": "Balance",
+    "cap": "The balance wheel and hairspring, with the \"Made in U.S.A.\" stamp",
+    "credit": "Greater Boston Relic Recovery",
+    "full": 1
+   }
+  ],
+  "gal": [
+   {
+    "src": "watch-ref-1.webp",
+    "cap": "An Ingersoll Yankee pocket watch of similar form, opened to show its movement",
+    "credit": "That Canon Guy on eBay"
+   },
+   {
+    "src": "watch-ref-2.webp",
+    "cap": "The dial of an Ingersoll Yankee of similar form",
+    "credit": "That Canon Guy on eBay"
+   },
+   {
+    "src": "watch-ref-3.webp",
+    "cap": "An Ingersoll Dollar Watch advertisement from Robt. H. Ingersoll & Bro., New York",
+    "credit": "Period Papers"
+   },
+   {
+    "src": "watch-ref-4.webp",
+    "cap": "An early Ingersoll Dollar Watch advertisement picturing the Yankee model",
+    "credit": "Hodinky 365"
+   },
+   {
+    "src": "watch-ref-5.webp",
+    "cap": "Vintage Ingersoll advertisements, factory views and shop fronts",
+    "credit": "Hodinky 365"
+   }
+  ],
+  "model": "watch.glb",
+  "inches": 2.25,
+  "sortSize": 1.9,
+  "real": 2,
+  "ry": 0,
+  "tilt": -0.25,
+  "exp": 1,
+  "type": "plate"
  }
 ];

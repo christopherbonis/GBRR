@@ -99,11 +99,11 @@ const A=window.CATALOGUE;
 
 /* ---------- main scene ---------- */
 const scene=new T.Scene();scene.background=new T.Color(0x070605);scene.fog=new T.FogExp2(0x070605,.045);scene.environment=ENV;
-const cam=new T.PerspectiveCamera(38,1,.1,100);const FD=innerWidth<innerHeight?Math.max(18.5,5.3/(.344*innerWidth/innerHeight)):12.2;cam.position.set(0,innerWidth<innerHeight?FD*.14:1.9,FD);
+const cam=new T.PerspectiveCamera(38,1,.1,100);const FD=innerWidth<innerHeight?Math.max(18.5,5.3/(.344*innerWidth/innerHeight)):12.2;cam.position.set(0,innerWidth<innerHeight?FD*.14:3.0,FD);
 const ctl=new T.OrbitControls(cam,R.domElement);ctl.target.set(0,.95,0);ctl.enableDamping=true;ctl.dampingFactor=.07;ctl.minDistance=1.6;ctl.maxDistance=Math.max(15,FD*1.25);ctl.maxPolarAngle=PI*.53;
-const lo=new T.Vector3(-4.6,0,-2.2),hi=new T.Vector3(4.6,2.6,2.2);ctl.addEventListener('change',()=>ctl.target.clamp(lo,hi));
+const lo=new T.Vector3(-4.6,0,-3.4),hi=new T.Vector3(4.6,2.6,3.4);ctl.addEventListener('change',()=>ctl.target.clamp(lo,hi));
 
-const W=8.8,D=3.6,H=2.6,DZ=(D-2.6)/2;
+const W=8.8,D=6.2,H=2.6,DZ=(D-2.6)/2;
 const wc=document.createElement('canvas');wc.width=wc.height=512;const wx=wc.getContext('2d');wx.fillStyle='#35210f';wx.fillRect(0,0,512,512);
 for(let i=0;i<260;i++){wx.strokeStyle=`rgba(${Math.random()<.5?'10,5,0':'120,80,40'},${.05+Math.random()*.12})`;wx.lineWidth=1+Math.random()*3;wx.beginPath();const y=Math.random()*512,ph=Math.random()*6,am=2+Math.random()*6;for(let x=0;x<=512;x+=16)wx.lineTo(x,y+Math.sin(x*.02+ph)*am);wx.stroke()}
 const wt=new T.CanvasTexture(wc);wt.encoding=T.sRGBEncoding;wt.wrapS=wt.wrapT=T.RepeatWrapping;
@@ -115,7 +115,7 @@ const glass=new T.MeshPhysicalMaterial({color:0xffffff,roughness:.03,metalness:0
 const box=(w,h,d,m,x,y,z,sh=true)=>{const o=new T.Mesh(new T.BoxGeometry(w,h,d),m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=sh;scene.add(o);return o};
 box(W+.4,.9,D+.4,walnut,0,-.45,0);box(W+.6,.12,D+.6,frameM,0,-.84,0);
 const fl=new T.Mesh(new T.PlaneGeometry(W,D),velvet);fl.rotation.x=-PI/2;fl.position.y=.002;fl.receiveShadow=true;scene.add(fl);
-box(W-.2,.45,.9,velvet,0,.225,-.75-DZ);const MH=.2,PF=-.3-DZ;box(W-.4,MH,1,velvet,0,MH/2,PF+.5);box(W-.4,.03,.025,frameM,0,MH-.012,PF+1,false);
+box(W-.2,.45,.9,velvet,0,.225,-.75-DZ);const MH=.2,PF=-.3-DZ;box(W-.4,MH,2.2,velvet,0,MH/2,PF+1.1);box(W-.4,.03,.025,frameM,0,MH-.012,PF+2.2,false);
 box(W,H,.05,walnut,0,H/2,-D/2+.025);
 [[-1,-1],[1,-1],[-1,1],[1,1]].forEach(([sx,sz])=>box(.07,H,.07,frameM,sx*W/2,H/2,sz*D/2,false));
 [0,H].forEach(y=>{box(W,.06,.07,frameM,0,y,D/2,false);box(W,.06,.07,frameM,0,y,-D/2,false);box(.07,.06,D,frameM,-W/2,y,0,false);box(.07,.06,D,frameM,W/2,y,0,false)});
@@ -166,8 +166,8 @@ function loadBar(){if(!NM)return;let t=0;prog.forEach(v=>t+=v);const p=Math.min(
  /* floor relics sit in tiers: the largest on the middle platform (two rows), the smallest on the floor (two rows), biggest at the back and smallest at the front.
     Inside each row they are grouped by "type" (plate, container, other) and then by size. Give an entry its own "x" (and "z") to place it by hand. */
  const FL=A.filter(a=>!a.tray&&!a.back&&a.x===undefined),n=FL.length;
- if(n){const TY={plate:0,container:1},ty=a=>TY[a.type]??2,sz=a=>a.front?0:(a.inches||a.size*5||2);
-  const rows=[{z:PF+.3,lv:MH},{z:PF+.78,lv:MH},{z:.34,lv:0},{z:.8,lv:0}],nr=n<=5?1:4,SP=7.8;
+ if(n){const TY={plate:0,container:1},ty=a=>TY[a.type]??2,sz=a=>a.front?0:(a.sortSize||a.inches||a.size*5||2);
+  const rows=[{z:PF+.55,lv:MH},{z:PF+1.5,lv:MH},{z:.7,lv:0},{z:1.65,lv:0}],nr=n<=5?1:4,SP=7.8;
   const srt=FL.slice().sort((p,q)=>sz(q)-sz(p)||ty(p)-ty(q));let k=0;
   const R=[];for(let r=0;r<nr;r++){const cnt=nr===1?n:Math.round(n*(r+1)/nr)-Math.round(n*r/nr);R.push(srt.slice(k,k+cnt).sort((p,q)=>ty(p)-ty(q)||sz(q)-sz(p)));k+=cnt}
   /* rows come in pairs (back, front); the front row of each pair is staggered so every item sits in a gap of the row behind it */
@@ -224,7 +224,7 @@ function openA(a){if(busy)return;SND.fx('open');if(tourOn)tourI=A.indexOf(a);swa
  iC.position.set(0,1.25,2.3);iCtl.target.set(0,0,0);iCtl.update();
  $('pNo').textContent='Cat. No. '+String(a.no).padStart(3,'0');$('pName').textContent=a.n;$('pPer').textContent=a.per||'—';$('pMat').textContent=a.mat||'—';$('pFound').textContent=a.f||'—';$('pCond').textContent=a.cond||'';$('pMfr').textContent=a.mfr||'';$('pMfrT').style.display=$('pMfr').style.display=a.mfr?'':'none';$('pCondT').style.display=$('pCond').style.display=a.cond?'':'none';$('pSub').textContent=a.sub||'';stopSpeak();const pd=$('pDesc');pd.textContent='';(Array.isArray(a.d)?a.d:(a.d||'').split('\n')).forEach(t=>{const e=document.createElement('span');e.textContent=t;pd.appendChild(e)});
  const gl=$('pGal');gl.textContent='';(a.gal||[]).forEach((g,_k,L)=>{const i=new Image();i.src=g.src;i.alt=g.cap;i.title=g.cap;i.onclick=()=>lbOpen(g,L);gl.appendChild(i)});$('pGalT').style.display=a.gal?'block':'none';pn.scrollTop=0;
- const ph=$('pPhotos');ph.textContent='';(a.photos||[]).forEach((g,_k,L)=>{const f=document.createElement('figure');f.className='ph'+(g.full?' full':'');const i=new Image();i.src=g.src;i.alt=g.cap;i.title=g.cap;i.onclick=()=>lbOpen(g,L);f.appendChild(i);if(g.tag){const t=document.createElement('figcaption');t.textContent=g.tag;f.appendChild(t)}ph.appendChild(f)});ph.style.display=a.photos?'grid':'none';
+ const ph=$('pPhotos');ph.textContent='';(a.photos||[]).forEach((g,_k,L)=>{const f=document.createElement('figure');f.className='ph'+(g.full?' full':'')+(g.before?' cmp':'');const i=new Image();i.src=g.src;i.alt=g.cap;i.title=g.cap;if(!g.before)i.onclick=()=>lbOpen(g,L);f.appendChild(i);if(g.before){const b=new Image();b.src=g.before;b.alt='Before';b.className='bf';f.appendChild(b);const hd=document.createElement('div');hd.className='hd';f.appendChild(hd);[['Before','l'],['After','r']].forEach(([t,c])=>{const e=document.createElement('span');e.className='lb '+c;e.textContent=t;f.appendChild(e)});const setP=p=>{p=Math.max(2,Math.min(98,p));b.style.clipPath='inset(0 '+(100-p)+'% 0 0)';hd.style.left=p+'%'};setP(50);let dr=0;const mv=e=>{const r=f.getBoundingClientRect();setP((e.clientX-r.left)/r.width*100)};f.addEventListener('pointerdown',e=>{dr=1;f.setPointerCapture(e.pointerId);mv(e)});f.addEventListener('pointermove',e=>{if(dr)mv(e)});f.addEventListener('pointerup',()=>dr=0);f.addEventListener('pointercancel',()=>dr=0)}if(g.tag){const t=document.createElement('figcaption');t.textContent=g.tag;f.appendChild(t)}ph.appendChild(f)});ph.style.display=a.photos?'grid':'none';
  const v=$('pVid');if(a.video){v.href=a.video;v.style.display='block'}else v.style.display='none';v.onclick=e=>{const m=(a.video||'').match(/(?:shorts\/|v=|youtu\.be\/|embed\/)([\w-]{11})/);if(!m||e.ctrlKey||e.metaKey)return;e.preventDefault();vidOpen(m[1],/shorts\//.test(a.video))};
  pn.classList.add('on');ui.forEach(e=>e.style.opacity=0);ctl.enabled=false;iCtl.enabled=true;mode='inspect';tip.style.opacity=0})}
 function closeA(){if(busy||mode!=='inspect')return;stopSpeak();SND.fx('close');swap(()=>{curA=null;$('spin').style.opacity=0;$('flat').classList.remove('on');setFull(false);pn.classList.remove('on');ui.forEach(e=>e.style.opacity=1);iCtl.enabled=false;ctl.enabled=true;mode='main';if(trayView){$('title').style.opacity=0;tb.classList.add('on')}const bk=window.GBRR.back;if(bk){window.GBRR.back=null;bk()}if(tourOn)setTimeout(()=>tourFocus(tourI,true),60)})}
@@ -284,7 +284,7 @@ function tourFocus(i,quiet){tourI=(i+A.length)%A.length;const a=A[tourI],bx=reli
  if(tw)return;if(!quiet)SND.fx('step');tween(p,t,1.0)}
 function tourStart(){if(mode!=='main'||busy||tw||trayView)return;tourOn=true;tourHome={p:cam.position.clone(),t:ctl.target.clone()};tbar.classList.add('on');$('tourBtn').classList.add('on');$('tourBtn').querySelector('span').textContent='Exit tour';tourFocus(0,true)}
 let tourHome=null;
-function tourEnd(){if(!tourOn)return;tourOn=false;tbar.classList.remove('on');$('tourBtn').classList.remove('on');$('tourBtn').querySelector('span').textContent='Start tour';if(!tw&&tourHome)tween(new T.Vector3(0,innerWidth<innerHeight?FD*.14:1.9,FD),new T.Vector3(0,.95,0),1.6)}
+function tourEnd(){if(!tourOn)return;tourOn=false;tbar.classList.remove('on');$('tourBtn').classList.remove('on');$('tourBtn').querySelector('span').textContent='Start tour';if(!tw&&tourHome)tween(new T.Vector3(0,innerWidth<innerHeight?FD*.14:3.0,FD),new T.Vector3(0,.95,0),1.6)}
 $('tourBtn').onclick=()=>tourOn?tourEnd():tourStart();$('tNext').onclick=()=>tourOn&&tourFocus(tourI+1);$('tPrev').onclick=()=>tourOn&&tourFocus(tourI-1);$('tMore').onclick=()=>{if(tourOn&&mode==='main'&&!busy)openA(A[tourI])};$('tExit').onclick=tourEnd;
 addEventListener('keydown',e=>{if(!tourOn||mode!=='main'||lb.classList.contains('on')||$('vb').classList.contains('on'))return;if(e.key==='ArrowRight')tourFocus(tourI+1);else if(e.key==='ArrowLeft')tourFocus(tourI-1);else if(e.key==='Enter')$('tMore').onclick();else if(e.key==='Escape')tourEnd()});
 
