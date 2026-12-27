@@ -62,7 +62,7 @@ const B={
  milkcap:()=>{if(!MT.mcap){const t=new T.TextureLoader().load('milkcap-front.webp');t.encoding=T.sRGBEncoding;t.anisotropy=4;MT.mcap=new T.MeshStandardMaterial({map:t,alphaTest:.5,side:T.DoubleSide,roughness:.9,metalness:.15,color:0x9a9a9a,envMapIntensity:.1})}
   const w=.35,p=new T.Mesh(new T.PlaneGeometry(w,w*1190/1157),MT.mcap);p.castShadow=true;return grp(p)},
  spoon:()=>{if(!MT.spoon){const t=new T.TextureLoader().load('spoon-front.webp');t.encoding=T.sRGBEncoding;t.anisotropy=4;MT.spoon=new T.MeshStandardMaterial({map:t,alphaTest:.5,side:T.DoubleSide,roughness:.8,metalness:.3,color:0x9a9a9a,envMapIntensity:.15})}
-  const h=1.2,p=new T.Mesh(new T.PlaneGeometry(h*610/1600,h),MT.spoon);p.castShadow=true;p.rotation.x=-PI/2;return grp(p)},
+  const h=1.2,p=new T.Mesh(new T.PlaneGeometry(h*610/1600,h),MT.spoon);p.castShadow=true;return grp(p)},
  pencil:()=>{if(!MT.penOK){MT.penOK=1;const t=new T.TextureLoader().load('wahl-pencil-full.webp');t.encoding=T.sRGBEncoding;t.anisotropy=8;t.repeat.set(.1,.877);t.offset.set(.45,.0613);MT.pen=new T.MeshStandardMaterial({map:t,roughness:.5,metalness:.25,color:0xa89c7c,envMapIntensity:.25})}
   const L=1.05,p=[];for(let i=0;i<=60;i++){const u=i/60;let r=u<.12?.004+.022*u/.12:.026;if(u>.8&&u<.86)r=.026+.003*Math.sin((u-.8)/.06*Math.PI);if(u>=.86&&u<.92)r=.027;if(u>=.92)r=.027+.011*Math.min(1,(u-.92)/.04)-(u>.985?.004:0);if(u>.995)r=.0;p.push([r,u*L])}
   const m=mesh(lathe(p,40),MT.pen,.002);m.rotation.z=-Math.PI/2;m.position.set(-.525,.04,0);return grp(m)},
@@ -146,7 +146,7 @@ const CSM=(()=>{const c=document.createElement('canvas');c.width=c.height=128;co
 function place(g,a){g.position.set(a.x,0,a.z);g.rotation.set(a.tilt||0,a.ry||0,0);g.updateMatrixWorld(true);
  const b=new T.Box3().setFromObject(g);g.position.y+=a.lv+(a.st?.06:0)-b.min.y+.004;
  /* contact shadow: a soft dark patch where the object meets the shelf, so nothing looks like it floats */
- if(a.lift===undefined){g.updateMatrixWorld(true);const bb=new T.Box3().setFromObject(g),c=bb.getCenter(new T.Vector3()),sz=bb.getSize(new T.Vector3());if(!a.cs){a.cs=new T.Mesh(new T.PlaneGeometry(1,1),CSM);a.cs.rotation.x=-Math.PI/2;a.cs.renderOrder=1;scene.add(a.cs)}a.cs.position.set(c.x,bb.min.y+.003,c.z);a.cs.scale.set(sz.x*1.45+.04,sz.z*1.45+.04,1)}}
+ if(a.lift===undefined){g.updateMatrixWorld(true);const bb=new T.Box3().setFromObject(g),c=bb.getCenter(new T.Vector3()),sz=bb.getSize(new T.Vector3());if(!a.cs){a.cs=new T.Mesh(new T.PlaneGeometry(1,1),CSM);a.cs.rotation.x=-Math.PI/2;a.cs.renderOrder=1;scene.add(a.cs)}a.cs.position.set(c.x,bb.min.y+.003,c.z);a.cs.scale.set(sz.x*1.45*(a.csk||1)+.04,sz.z*1.45*(a.csk||1)+.04,1)}}
 function plaque(a){const c=document.createElement('canvas');c.width=704;c.height=256;const x=c.getContext('2d');x.scale(2,2);
  x.fillStyle='#1d1812';x.fillRect(0,0,352,128);x.strokeStyle='#b8964e';x.lineWidth=3;x.strokeRect(7,7,338,114);x.fillStyle='#f3ead4';x.textAlign='center';
  x.font='700 34px Georgia';x.fillText(String(a.no).padStart(2,'0'),176,48);let fs=30;do{x.font=`italic 600 ${fs--}px Georgia`}while(x.measureText(a.s||a.n).width>310&&fs>10);x.fillText(a.s||a.n,176,94);
@@ -169,7 +169,7 @@ function loadBar(){if(!NM)return;let t=0;prog.forEach(v=>t+=v);const p=Math.min(
     Inside each row they are grouped by "type" (plate, container, other) and then by size. Give an entry its own "x" (and "z") to place it by hand. */
  const FL=A.filter(a=>!a.tray&&!a.back&&a.x===undefined),n=FL.length;
  if(n){const TY={plate:0,container:1},ty=a=>TY[a.type]??2,sz=a=>a.sortSize||a.inches||a.size*5||2;
-  const rows=[{z:PF+.55,lv:MH},{z:PF+1.5,lv:MH},{z:.7,lv:0},{z:1.65,lv:0}],nr=n<=5?1:4,SP=7.8;
+  const rows=[{z:-.75-DZ,lv:.45},{z:PF+.55,lv:MH},{z:PF+1.5,lv:MH},{z:.7,lv:0},{z:1.65,lv:0}],nr=n<=5?1:5,SP=7.8;
   const srt=FL.slice().sort((p,q)=>sz(q)-sz(p));let k=0;
   const R=[];for(let r=0;r<nr;r++){const cnt=nr===1?n:Math.round(n*(r+1)/nr)-Math.round(n*r/nr);R.push(srt.slice(k,k+cnt).sort((p,q)=>sz(q)-sz(p)));k+=cnt}
   /* rows come in pairs (back, front); the front row of each pair is staggered so every item sits in a gap of the row behind it */

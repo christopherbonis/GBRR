@@ -1367,7 +1367,8 @@ window.CATALOGUE = [
    }
   ],
   "env": 0.12,
-  "type": "plate"
+  "type": "plate",
+  "sortSize": 1.8
  },
  {
   "n": "H.H. Saggahew Sporting Goods Emblem",
@@ -1541,6 +1542,7 @@ window.CATALOGUE = [
   "inches": 5,
   "real": 5,
   "tilt": 0,
+  "csk": 0.6,
   "ry": 0.3,
   "exp": 0.6,
   "gal": [
@@ -1625,7 +1627,8 @@ window.CATALOGUE = [
     "credit": "Nichols Cap Guns"
    }
   ],
-  "type": "other"
+  "type": "other",
+  "csk": 0.5
  },
  {
   "n": "Park Sherman Silent Butler",
@@ -2124,7 +2127,8 @@ window.CATALOGUE = [
   ],
   "gal": [{"src": "spoon-ref-4.webp", "cap": "An R. Wallace & Sons advertisement for its \"1835 R. Wallace\" silver plate, from the Wallingford, Connecticut factory", "credit": "Period Papers"}, {"src": "spoon-ref-2.webp", "cap": "An R. Wallace catalogue page of silver plated flatware, noting plating on 18 per cent nickel silver", "credit": "Palmetto Picker on Pinterest"}, {"src": "spoon-ref-3.webp", "cap": "An advertisement for a competing silver plate brand, \"1847 Rogers Bros.\"", "credit": "Period Papers"}, {"src": "spoon-ref-1.webp", "cap": "Another \"1847 Rogers Bros.\" advertisement, from the Meriden Britannia Company of Connecticut", "credit": "Motor City Magazines on eBay"}],
   "placeholder": "spoon",
-  "tilt": -0.9,
+  "tilt": -0.3,
+ "csk": 0.35,
   "ry": 0,
   "type": "other",
   "inches": 6,
