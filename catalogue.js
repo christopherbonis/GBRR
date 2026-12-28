@@ -2171,9 +2171,9 @@ window.CATALOGUE = [
    "mat": "Metal, plated finish; base alloy unconfirmed; original cotton packing survives",
    "f": "Brookline, Massachusetts · Found March 18, 2026",
    "d": [
-     "Made by the Art Metal Works of Newark, New Jersey, the Ronson De-Light belongs to an early generation of automatic pocket lighters, sold on the promise “A flip, and it’s lit! Release, and it’s out!” Its compact case held a fuel reservoir and wick, with a flint mechanism to strike the spark. The sparkwheel is now missing, but the original cotton packing remains inside, a remarkable survivor of its working life.",
-     "The base still reads “PAT’D. OTHER PATS. PDG.” The absence of coin slots in the base screws is an important dating clue: early De-Light models had unslotted screws, while later versions added slots for easier opening and refilling. With advertisements documenting the lighter in 1928 and 1929, this example sits among Ronson’s earliest models. Though its sparkwheel is gone, the surviving cotton offers a rare glimpse of the lighter as it was used nearly a century ago."
-   ],
+   "Made by the Art Metal Works of Newark, New Jersey, the Ronson De-Light belongs to an early generation of automatic pocket lighters, sold on the promise “A flip, and it’s lit! Release, and it’s out!” Its compact case held a fuel reservoir and wick, with a flint mechanism to strike the spark. The sparkwheel is now missing, but the original cotton packing remains inside.",
+   "The base still reads “PAT’D. OTHER PATS. PDG.” The absence of coin slots in the base screws is an important dating clue: early De-Light models had unslotted screws, while later versions added slots for easier refilling. With advertisements documenting the lighter in 1928 and 1929, this example sits among Ronson’s earliest models. Though its sparkwheel is gone, the cotton offers a rare glimpse of the lighter as it was used nearly a century ago."
+  ],
    "photos": [
      {
        "src": "lighter-found.jpg",
@@ -2240,9 +2240,9 @@ window.CATALOGUE = [
    "mat": "Brass; shackle missing",
    "f": "Wellesley, Massachusetts · Found December 3, 2026",
    "d": [
-     "Stamped “BOWSER,” this small brass warded padlock was made for S. F. Bowser & Co. of Fort Wayne, Indiana, according to a collector’s reference that lists a lock of the same name. Its banner-style lettering matches a complete example shown in the references. Unlike modern pin-tumbler locks, a warded lock relies on internal obstructions that let only a properly shaped key turn the mechanism. Its shackle is missing, but the keyhole and the two shackle holes at the top remain.",
-     "Bowser began with a self-measuring kerosene pump in 1885, helping merchants dispense lamp fuel more safely and accurately, and adapted it for gasoline by 1905 as automobiles spread. Whether this lock secured an oil cabinet, a pump enclosure, or other Bowser equipment, it connects us to the early days of commercial fuel dispensing. Found in the woods of Wellesley, it is a small survivor of an industry that transformed everyday life."
-   ],
+   "Stamped “BOWSER,” this small brass warded padlock was made for S. F. Bowser & Co. of Fort Wayne, Indiana, according to a collector’s reference, and its banner-style lettering matches a complete example shown in the references. Unlike modern pin-tumbler locks, a warded lock relies on internal obstructions that let only a properly shaped key turn it. The shackle is missing, but the keyhole and shackle holes remain.",
+   "Bowser began with a self-measuring kerosene pump in 1885, helping merchants dispense lamp fuel more safely, and adapted it for gasoline by 1905 as automobiles spread. Whether this lock secured an oil cabinet, a pump enclosure, or other Bowser equipment, it connects us to the early days of commercial fuel dispensing. Found in the woods of Wellesley, it is a small survivor of an industry that transformed everyday life."
+  ],
    "photos": [
      {
        "src": "bowser-found.jpg",
@@ -2268,8 +2268,10 @@ window.CATALOGUE = [
   "model": "bowser-lite.glb",
    "modelHi": "bowser.glb",
    "inches": 1.5,
-   "exp": 0.5,
+   "exp": 0.35,
+   "env": 0.1,
    "ry": -1.5708,
+   "iry": -1.5708,
    "type": "other",
    "sortSize": 1.26
  }

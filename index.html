@@ -98,7 +98,7 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 #intro ul{list-style:none;margin:16px 0 18px;padding:14px 0 0;border-top:1px solid var(--line);display:grid;gap:10px}
 #intro li{display:grid;grid-template-columns:70px 1fr;gap:14px;font:13px/1.5 var(--sans);color:#cfc3ac}
 #intro li b{font:500 10px/1.9 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-#introLoad{min-height:150px;display:flex;align-items:center;justify-content:center;margin:0 0 6px;font:11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);text-align:center}#introLoad.rdy{min-height:0;margin:0 0 14px;color:var(--gold)}#introLoad #lw{margin:0 auto}#intro .ft{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--line)}
+#intro.on~#loading{visibility:hidden}#intro .ft{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--line)}
 #intro label{display:flex;align-items:center;gap:9px;font:12px var(--sans);color:var(--mute);cursor:pointer;user-select:none}
 #intro input{accent-color:var(--gold);width:15px;height:15px;margin:0;cursor:pointer}
 #intro button{all:unset;cursor:pointer;border:1px solid var(--gold);color:var(--gold);font:11px var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:11px 20px;transition:background .2s}
@@ -125,7 +125,6 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 <li><b>Explore</b><span>Click any relic to see it up close and read its story.</span></li>
 <li><b>Tour</b><span>Press Start tour, top right, to be guided through them all.</span></li>
 </ul>
-<div id="introLoad" aria-live="polite"></div>
 <div class="ft"><label><input type="checkbox" id="introNo"> Don&rsquo;t show this again</label><button id="introGo" type="button">Enter the display</button></div>
 </div></div>
 <script>
@@ -139,10 +138,6 @@ document.getElementById('introGo').onclick=close;
 el.addEventListener('click',function(e){if(e.target===el)close()});
 addEventListener('keydown',function(e){if(el.classList.contains('on')){if(e.key==='Escape'||e.key==='Enter'){e.preventDefault();e.stopPropagation();close()}}else if(e.key==='?'&&!/input|textarea/i.test((e.target.tagName||''))){open()}},true);
 if(/[?&]intro\b/.test(location.search)||!seen())open();
-var st=document.getElementById('introLoad');
-function park(){var lw=document.getElementById('lw');if(lw&&st&&lw.parentNode!==st&&!st.classList.contains('rdy'))st.appendChild(lw)}
-function unpark(){var lw=document.getElementById('lw'),L=document.getElementById('loading');if(lw&&L&&lw.parentNode===st)L.appendChild(lw)}
-if(el.classList.contains('on')||/[?&]intro\b/.test(location.search)||!seen()){var tm=setInterval(function(){var L=document.getElementById('loading');if(!L&&document.readyState==='loading')return;park();if(!L){st.textContent='The display is ready';st.className='rdy';clearInterval(tm)}if(!el.classList.contains('on')){clearInterval(tm);unpark()}},200)}
 })();
 </script>
 <div id="loading"><div class="lw" id="lw"><div>Loading the collection…</div><div id="dig"><svg id="digMan" viewBox="0 0 60 60" aria-hidden="true"><ellipse cx="22" cy="12" rx="9" ry="2.2" fill="#cdb98a"/><path d="M15 12a7 7 0 0 1 14 0z" fill="#cdb98a"/><circle cx="22" cy="17" r="4.2" fill="#cdb98a"/><path d="M19 22h7l3 14-3 .5-1 18h-3.5l-1.5-12-2 12H15l2-19z" fill="#cdb98a"/><path class="wv" d="M44 40q4-4 8 0"/><path class="wv" d="M42 35q6-7 12 0"/><g class="sh"><path d="M27 28L27 31" stroke="#cdb98a" stroke-width="3" stroke-linecap="round"/><path d="M27 30L46 51" stroke="#a08a5a" stroke-width="2" stroke-linecap="round"/><path d="M22 31l9-2" stroke="#a08a5a" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="47" cy="53" rx="7" ry="2.6" fill="#cdb98a"/></g></svg></div><div id="loadBar"><i id="loadFill"></i></div><div id="buried"><i id="gold"></i></div><div id="loadPct">0%</div></div></div>
