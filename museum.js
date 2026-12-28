@@ -247,7 +247,7 @@ const MA=[[-73.49,42.05],[-72.76,42.03],[-71.80,42.02],[-71.38,42.02],[-71.34,41
 function mapSet(a){const m=$('pMap');m.textContent='';const tn=((a.f||'').split('·')[0]||'').split(',')[0].trim(),p=TOWNS[tn];if(!p){m.style.display='none';return}m.style.display='';
  const K=46,X=v=>((v+73.6)*.743*K).toFixed(1),Y=v=>((42.95-v)*K).toFixed(1),path=P=>'M'+P.map(q=>X(q[0])+' '+Y(q[1])).join('L')+'Z',bo=TOWNS.Wellesley&&[-71.06,42.36];
  m.innerHTML='<svg viewBox="0 0 132 82" role="img" aria-label="Map of Massachusetts with '+tn+' marked"><g fill="rgba(201,164,95,.07)" stroke="rgba(201,164,95,.5)" stroke-width=".8" stroke-linejoin="round"><path d="'+path(MA)+'"/>'+MAI.map(q=>'<path d="'+path(q)+'"/>').join('')+'</g><circle cx="'+X(bo[0])+'" cy="'+Y(bo[1])+'" r="1.3" fill="#8d816c"/><text x="'+(+X(bo[0])+3.5)+'" y="'+(+Y(bo[1])+9)+'" fill="#8d816c" font-size="6" font-family="Inter,sans-serif" letter-spacing=".6">BOSTON</text><circle class="ring" cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="3" fill="none" stroke="#c9a45f" stroke-width=".8"/><circle cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="2.4" fill="#c9a45f"/></svg>'}
-function openA(a){if(busy)return;if(tourOn)tourI=Math.max(0,TO.indexOf(a));swap(()=>{tb.classList.remove('on');curA=a;navSet(a);$('spin').style.opacity=a.flat?0:1;
+function openA(a){if(busy)return;if(tourOn)setPlay(false);if(tourOn)tourI=Math.max(0,TO.indexOf(a));swap(()=>{tb.classList.remove('on');curA=a;navSet(a);$('spin').style.opacity=a.flat?0:1;
  if(cur)iS.remove(cur);const g=a.g.clone(true);g.position.set(0,0,0);g.rotation.set(a.itilt||0,a.iry||0,0);g.updateMatrixWorld(true);
  const b=new T.Box3().setFromObject(g),c=b.getCenter(new T.Vector3()),s=b.getSize(new T.Vector3()).length();
  g.position.sub(c);cur=a.flat?grp():grp(g);cur.scale.setScalar(1.6/s);iS.add(cur);if(a.modelHi&&loader&&!a.flat)loadHi(a,g);
@@ -307,7 +307,7 @@ function enterTray(){if(tw||trayView||busy)return;saved={p:cam.position.clone(),
 function exitTray(){if(tw||!trayView||!saved)return;trayView=false;tb.classList.remove('on');$('title').style.opacity=1;tween(saved.p,saved.t,1.6)}
 tb.onclick=exitTray;
 /* ---------- guided tour: steps through the display in catalogue order (back to front, left to right), centring each relic without opening it ---------- */
-let tourOn=false,tourI=0,tourMode=0;const tbar=$('tbar');
+let tourOn=false,tourI=0,tourMode=0,tourPlay=false,tourTimer=0;const TDWELL=7000;function setPlay(v){tourPlay=!!v;clearTimeout(tourTimer);const b=$('tPlay');if(b){b.textContent=v?'\u275A\u275A Pause':'\u25B6 Auto-play';b.classList.toggle('on',!!v)}if(v&&tourOn)tourTimer=setTimeout(()=>{if(tourOn&&tourPlay&&mode==='main'&&!busy)tourFocus(tourI+1)},TDWELL)}const tbar=$('tbar');
 const yrOf=a=>{if(a.yr)return a.yr;const m=(a.per||'').match(/(?<!\d)1[5-9]\d\d(?!\d)/g);if(m)return Math.min(...m.map(Number));return /civil war/i.test(a.per||'')?1861:1900};
 const ERA=[...A].sort((p,q)=>yrOf(p)-yrOf(q)||A.indexOf(p)-A.indexOf(q));let TO=A;
 function setTM(m){const cur=TO[tourI];tourMode=m;TO=m?ERA:A;tourI=Math.max(0,TO.indexOf(cur));$('tOrd').classList.toggle('on',!m);$('tEra').classList.toggle('on',!!m);if(tourOn)tourFocus(tourI,true)}
@@ -316,15 +316,17 @@ function tourFocus(i,quiet){tourI=(i+TO.length)%TO.length;const a=TO[tourI],bx=r
  const d=Math.min(asp<1?7:5.2,Math.max(1.5,w/((asp<1?.6:.3)*.689*asp)));
  const t=new T.Vector3(c.x,c.y-Math.min(.16,sz.y*.3)-.04,c.z),p=new T.Vector3(c.x,t.y+.28*d,c.z+d);
  hovA=a;$('tLab').textContent=String(tourI+1).padStart(2,'0')+' / '+String(TO.length).padStart(2,'0')+(tourMode?'  ·  c. '+yrOf(a):'');$('tName').textContent=a.s||a.n;
+ $('tSub').textContent=a.sub||'';clearTimeout(tourTimer);if(tourPlay)tourTimer=setTimeout(()=>{if(tourOn&&tourPlay&&mode==='main'&&!busy&&!lb.classList.contains('on'))tourFocus(tourI+1)},TDWELL);
  if(tw)return;tween(p,t,1.0)}
-function tourStart(){if(mode!=='main'||busy||tw||trayView)return;tourOn=true;tourHome={p:cam.position.clone(),t:ctl.target.clone()};tbar.classList.add('on');$('tourBtn').classList.add('on');$('tourBtn').querySelector('span').textContent='Exit tour';tourFocus(0,true)}
+function tourStart(){if(mode!=='main'||busy||tw||trayView)return;tourOn=true;tourHome={p:cam.position.clone(),t:ctl.target.clone()};tbar.classList.add('on');$('tourBtn').classList.add('on');$('tourBtn').querySelector('span').textContent='Exit tour';setPlay(true);tourFocus(0,true)}
 let tourHome=null;
-function tourEnd(){if(!tourOn)return;tourOn=false;hovA=null;tbar.classList.remove('on');$('tourBtn').classList.remove('on');$('tourBtn').querySelector('span').textContent='Start tour';if(!tw&&tourHome)tween(new T.Vector3(0,innerWidth<innerHeight?FD*.14:3.0,FD),new T.Vector3(0,.95,0),1.6)}
-$('tourBtn').onclick=()=>tourOn?tourEnd():tourStart();$('tNext').onclick=()=>tourOn&&tourFocus(tourI+1);$('tPrev').onclick=()=>tourOn&&tourFocus(tourI-1);$('tMore').onclick=()=>{if(tourOn&&mode==='main'&&!busy)openA(TO[tourI])};$('tOrd').onclick=()=>setTM(0);$('tEra').onclick=()=>setTM(1);$('tExit').onclick=tourEnd;
-addEventListener('keydown',e=>{if(!tourOn||mode!=='main'||lb.classList.contains('on')||$('vb').classList.contains('on'))return;if(e.key==='ArrowRight')tourFocus(tourI+1);else if(e.key==='ArrowLeft')tourFocus(tourI-1);else if(e.key==='Enter')$('tMore').onclick();else if(e.key==='Escape')tourEnd()});
+function tourEnd(){if(!tourOn)return;tourOn=false;setPlay(false);hovA=null;tbar.classList.remove('on');$('tourBtn').classList.remove('on');$('tourBtn').querySelector('span').textContent='Start tour';if(!tw&&tourHome)tween(new T.Vector3(0,innerWidth<innerHeight?FD*.14:3.0,FD),new T.Vector3(0,.95,0),1.6)}
+$('tourBtn').onclick=()=>tourOn?tourEnd():tourStart();$('tNext').onclick=()=>{if(tourOn){setPlay(false);tourFocus(tourI+1)}};$('tPrev').onclick=()=>{if(tourOn){setPlay(false);tourFocus(tourI-1)}};$('tPlay').onclick=()=>{if(tourOn){setPlay(!tourPlay);if(tourPlay)tourFocus(tourI+1)}};$('tMore').onclick=()=>{if(tourOn&&mode==='main'&&!busy){setPlay(false);openA(TO[tourI])}};$('tOrd').onclick=()=>setTM(0);$('tEra').onclick=()=>setTM(1);$('tExit').onclick=tourEnd;
+addEventListener('keydown',e=>{if(!tourOn||mode!=='main'||lb.classList.contains('on')||$('vb').classList.contains('on'))return;if(e.key==='ArrowRight'){setPlay(false);tourFocus(tourI+1)}else if(e.key==='ArrowLeft'){setPlay(false);tourFocus(tourI-1)}else if(e.key===' '){e.preventDefault();$('tPlay').onclick()}else if(e.key==='Enter')$('tMore').onclick();else if(e.key==='Escape')tourEnd()});
 
 addEventListener('keydown',e=>{if(e.key==='Escape'&&mode==='main'&&trayView&&!lb.classList.contains('on'))exitTray()});
 addEventListener('pointerup',e=>{if(mode!=='main'||!down)return;const d=Math.hypot(e.clientX-down[0],e.clientY-down[1]);down=null;if(d<6&&!tw){const a=pick(e);if(a)openA(a);else if(!trayView&&trayHit(e))enterTray()}},true);
+R.domElement.addEventListener('pointerdown',()=>{if(tourPlay)setPlay(false)});
 R.domElement.addEventListener('pointerleave',()=>{if(!tourOn)hovA=null});
 R.domElement.addEventListener('pointermove',e=>{if(mode!=='main'||e.buttons)return;const a=pick(e),th=!a&&!trayView&&trayHit(e);if(!tourOn)hovA=a||null;R.domElement.style.cursor=(a||th)?'pointer':'grab';
  if(th){tip.textContent='Small relics · click to view up close';tip.style.left=e.clientX+'px';tip.style.top=e.clientY+'px';tip.style.opacity=1}else if(a){tip.textContent=a.s||a.n;tip.style.left=e.clientX+'px';tip.style.top=e.clientY+'px';tip.style.opacity=1}else tip.style.opacity=0});
