@@ -41,7 +41,7 @@ window.CATALOGUE = [
  {
   "n": "1972 Massachusetts Motorcycle License Plate",
   "s": "Motorcycle Plate",
-  "sub": "An Echo of Massachusetts Motorcycling in the 1970s",
+  "sub": "A Plate That Outlasted Its Motorcycle",
   "per": "Late 20th century, 1972",
   "mat": "Aluminum",
   "f": "Brookline, Massachusetts · Found March 18, 2026",
@@ -111,7 +111,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Ox Shoe",
-  "sub": "A Relic of Wellesley's Farming Past",
+  "sub": "An Iron Footprint from Wellesley's Farming Past",
   "per": "19th century, c. 1800–1860",
   "mat": "Iron, probably wrought",
   "f": "Wellesley, Massachusetts (then West Needham) · Found November 12, 2026",
@@ -184,8 +184,9 @@ window.CATALOGUE = [
  {
   "n": "Disston & Sons Handsaw Blade",
   "s": "Handsaw Blade",
-  "sub": "A Surviving Blade from a Famous Philadelphia Sawmaker",
+  "sub": "A Rusted Blade with a Philadelphia Pedigree",
   "per": "Late 19th century, c. 1871–1875",
+  "mfr": "H. Disston & Sons, Philadelphia, Pennsylvania",
   "mat": "Steel",
   "f": "Wellesley, Massachusetts · Found October 27, 2026",
   "d": [
@@ -251,8 +252,9 @@ window.CATALOGUE = [
  {
   "n": "Ford Model T Front Hubcap",
   "s": "Hubcap",
-  "sub": "A Small Piece of the Automobile Age",
+  "sub": "A Little Brass Cap That Still Held Its Grease",
   "per": "Early 20th century, c. 1912–1916",
+  "mfr": "Ford Motor Company, Detroit, Michigan",
   "mat": "Brass, probably",
   "f": "Weston, Massachusetts · Found June 3, 2025",
   "d": [
@@ -313,7 +315,7 @@ window.CATALOGUE = [
   "sub": "A Savings Habit Kept Under a Local Bank's Name",
   "per": "Early 20th century, c. 1920s–1930s",
   "mat": "Chrome-plated brass, probably",
-  "mfr": "Earl Service for Banks · Melrose, Massachusetts",
+  "mfr": "Earl Service for Banks, Melrose, Massachusetts",
   "f": "Wellesley, Massachusetts · Found January 23, 2026",
   "gal": [
    {
@@ -369,8 +371,9 @@ window.CATALOGUE = [
  {
   "n": "General Electric Novalux Series Transformer Plate",
   "s": "Transformer Plate",
-  "sub": "A Fragment of the Early Electric Streetlight Era",
+  "sub": "A Nameplate from When Streetlights Were New",
   "per": "Early 20th century, c. 1920–1935",
+  "mfr": "General Electric Company, Schenectady, New York",
   "mat": "Brass",
   "f": "Wellesley, Massachusetts · Found July 5, 2026",
   "d": [
@@ -447,8 +450,8 @@ window.CATALOGUE = [
   "n": "Colonial Shoe Buckle Frame",
   "tray": 1,
   "s": "Shoe Buckle",
-  "sub": "A Familiar Fastener from Colonial New England",
-  "per": "Mid-to-late 18th century, c. 1750–1800",
+  "sub": "A Colonial Fashion Statement from the Woods of Newton",
+  "per": "Mid to late 18th century, c. 1750–1800",
   "mat": "Copper alloy, probably brass",
   "f": "Newton, Massachusetts · Found March 16, 2025",
   "d": [
@@ -518,6 +521,7 @@ window.CATALOGUE = [
   "s": "Jar Lid",
   "sub": "A Glimpse into an Earlier Generation's Beauty Routine",
   "per": "Early 20th century, c. 1920s–1940s",
+  "mfr": "Leigh Chemist, New York",
   "mat": "Tinplate, probably",
   "f": "Weston, Massachusetts · Found November 25, 2026",
   "d": [
@@ -572,8 +576,9 @@ window.CATALOGUE = [
   "n": "Pond's Milk Glass Cosmetic Jar",
   "tray": 1,
   "s": "Cream Jar",
-  "sub": "A Milk Glass Cream Jar with Its Lid Still On",
-  "per": "Mid-20th century, probably c. 1940–1960",
+  "sub": "A Milk Glass Jar That Kept Its Lid",
+  "per": "Mid-20th century, c. 1940–1960",
+  "mfr": "Pond's Extract Company, New York, probably",
   "mat": "Opaque white milk glass; corroded metal lid",
   "f": "Newton, Massachusetts · Found July 30, 2026",
   "video": "https://www.youtube.com/shorts/BCo-oH9icFs",
@@ -630,8 +635,9 @@ window.CATALOGUE = [
  {
   "n": "Tootsietoy Toy Warship",
   "s": "Toy Warship",
-  "sub": "A Child's Toy Warship from Chicago's Dowst Company",
+  "sub": "A Pocket Navy from a Chicago Toymaker",
   "per": "Early to mid 20th century, c. 1930s–1940s",
+  "mfr": "Dowst Manufacturing Company (Tootsietoy), Chicago, Illinois",
   "mat": "Die-cast metal, probably zinc alloy",
   "f": "Newton, Massachusetts · Found March 16, 2025",
   "photos": [
@@ -751,8 +757,9 @@ window.CATALOGUE = [
  {
   "n": "Wilson No. 3 Wooden Golf Club Sole Plate",
   "s": "Golf Club Sole Plate",
-  "sub": "A Remnant of Mid-Century Wooden Golf Clubs",
+  "sub": "The Sole of a Three-Wood, Stamped SALVAGE",
   "per": "Mid to late 20th century, c. 1950s–1970s",
+  "mfr": "Wilson Sporting Goods Co., Chicago, Illinois",
   "mat": "Brass, probably",
   "f": "Sherborn, Massachusetts · Found November 22, 2026",
   "d": [
@@ -817,8 +824,9 @@ window.CATALOGUE = [
  {
   "n": "Eley Brothers 12-Bore Pinfire Shotgun Cartridge",
   "s": "Shotgun Shell",
-  "sub": "A Victorian Shotshell from an Earlier Age of Hunting",
-  "per": "Mid-to-late 19th century, c. 1860–1874",
+  "sub": "A Pin-Fired Shotshell from Victorian London",
+  "per": "Mid to late 19th century, c. 1860–1874",
+  "mfr": "Eley Brothers, London, England",
   "mat": "Brass, probably",
   "f": "Wellesley, Massachusetts · Found May 5, 2026",
   "d": [
@@ -893,7 +901,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Parasol Runner",
-  "sub": "A Small Part from a Fashionable Parasol",
+  "sub": "The Little Ring That Once Opened a Parasol",
   "per": "Late 19th to early 20th century, c. 1880–1925",
   "mat": "Iron or steel, probably",
   "f": "Waltham, Massachusetts · Found July 25, 2026",
@@ -966,6 +974,7 @@ window.CATALOGUE = [
   "s": "Prophylactic Tin",
   "sub": "A Pharmacy Tin from an Era of Careful Wording",
   "per": "Early to mid 20th century, c. 1920s–1940s",
+  "mfr": "Wilson-Robinson Company, Boston, Massachusetts",
   "mat": "Lithographed tinplate, probably",
   "f": "Arlington, Massachusetts · Found September 29, 2025",
   "photos": [
@@ -1025,8 +1034,9 @@ window.CATALOGUE = [
   "n": "Tower \"Scientific\" Navy Type Earphone",
   "tray": 1,
   "s": "Radio Headphones",
-  "sub": "A Boston-Made Radio Earphone from the 1920s",
+  "sub": "One Earpiece from the Dawn of Radio",
   "per": "Early 20th century, c. 1925",
+  "mfr": "Tower Manufacturing Corporation, Boston, Massachusetts",
   "mat": "Aluminum, probably",
   "f": "Newton, Massachusetts · Found November 19, 2025",
   "photos": [
@@ -1088,7 +1098,7 @@ window.CATALOGUE = [
  {
   "n": "F. W. Farley Maple Hill Farm Brass Tag",
   "s": "Farm Tag",
-  "sub": "A Brass Tag from a Waltham Dairy Farm",
+  "sub": "A Dairy Farmer's Tag, Far from Home",
   "per": "Early 20th century, c. 1900–1930",
   "mat": "Brass, probably",
   "f": "Newton, Massachusetts · Found July 5, 2026",
@@ -1153,7 +1163,7 @@ window.CATALOGUE = [
   "n": "Woodbury, Bent & Hall No. 15 Metal Tag",
   "tray": 1,
   "s": "Chop House Tag",
-  "sub": "A Numbered Tag from a Victorian Chop House",
+  "sub": "Number 15 from a Victorian Chop House",
   "per": "Late 19th to early 20th century, c. 1880–1920",
   "mat": "Brass, probably",
   "f": "Newton, Massachusetts · Found August 7, 2026",
@@ -1219,7 +1229,7 @@ window.CATALOGUE = [
   "n": "S. H. Frost Identification Tag",
   "s": "Identification Tag",
   "sub": "A Brass Tag That Points to a Natick Soldier",
-  "per": "19th century, possibly Civil War era",
+  "per": "Mid-19th century, c. 1860s, possibly Civil War era",
   "mat": "Copper alloy, probably brass",
   "f": "Natick, Massachusetts · Found May 7, 2025",
   "photos": [
@@ -1263,8 +1273,8 @@ window.CATALOGUE = [
  {
   "n": "Boston & Worcester and Boston & Albany Railroad Baggage Checks",
   "s": "Baggage Checks",
-  "sub": "Brass Claim Checks from Wellesley's Railroad Days",
-  "per": "Mid-to-late 19th century, probably c. 1860s–1880s",
+  "sub": "Three Brass Luggage Checks from Wellesley's Railroad Days",
+  "per": "Mid to late 19th century, c. 1860s–1880s",
   "mat": "Brass, probably",
   "mfr": "J. Robbins Manufacturing Company, Boston, Massachusetts",
   "f": "Wellesley, Massachusetts · Found January 10 and December 8, 2025",
@@ -1292,10 +1302,7 @@ window.CATALOGUE = [
     "credit": "Greater Boston Relic Recovery"
    }
   ],
-  "d": [
-   "These numbered brass tags identified passengers' luggage on nineteenth-century railroad journeys. Two bear the initials of the Boston & Worcester Railroad, with destinations of Wellesley and South Framingham; the third is marked for travel from New York to Wellesley by way of the Fall River Line, the Boston & Albany Railroad and South Framingham. Checks like these were typically made in pairs, one fastened to the baggage and one kept by the passenger. A scrap of leather on the Wellesley check shows how it was attached.",
-   "All three were made by J. Robbins of Boston, though they are marked differently because he changed his insignia over time. The Boston & Worcester merged with the Western Railroad in 1867 to form the Boston & Albany. Found in the woods of Wellesley, alongside coins and other railroad-related relics, these checks recall an era when railway travel was transforming how people and their belongings moved."
-  ],
+  "d": ["These numbered brass tags identified passengers' luggage on nineteenth-century railroad journeys. Two bear the initials of the Boston & Worcester Railroad, with destinations of Wellesley and South Framingham; the third is marked for travel from New York to Wellesley by way of the Fall River Line and the Boston & Albany. Checks like these were typically made in pairs, one for the bag and one for the passenger. A scrap of leather on the Wellesley check shows how it was attached.","All three were made by J. Robbins of Boston, who changed his insignia over time. The Boston & Worcester merged with the Western Railroad in 1867 to form the Boston & Albany. Found in the woods of Wellesley, alongside coins and other railroad-related relics, these checks recall an era when railway travel was transforming how people and their belongings moved."],
   "flat": [
    {
     "src": "baggage-check-3916-front.webp",
@@ -1374,8 +1381,9 @@ window.CATALOGUE = [
  {
   "n": "H.H. Saggahew Sporting Goods Emblem",
   "s": "Sporting Goods Emblem",
-  "sub": "An Emblem from a Haverhill Sporting Goods Brand",
+  "sub": "A Sporting Badge with a Tongue-Twister Name",
   "per": "Early 20th century, c. 1900–1930",
+  "mfr": "Hanscom Hardware Company, Haverhill, Massachusetts",
   "mat": "Brass, probably",
   "f": "Newton, Massachusetts · Found November 9, 2025",
   "photos": [
@@ -1438,8 +1446,9 @@ window.CATALOGUE = [
  {
   "n": "Ferd. F. French & Co. Carriage Plate",
   "s": "Carriage Plate",
-  "sub": "A Dealer's Plate from a Boston Carriage Builder",
+  "sub": "A Brass Nameplate from Boston's Carriage Days",
   "per": "Late 19th to early 20th century, c. 1890–1910",
+  "mfr": "Ferd. F. French & Co., Boston, Massachusetts",
   "mat": "Brass, probably, with an unidentified plated finish",
   "f": "Newton, Massachusetts · Found November 11, 2025",
   "photos": [
@@ -1508,7 +1517,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Riding Spur",
-  "sub": "A Brass Riding Spur Missing Its Rowel",
+  "sub": "A Riding Spur That Lost Its Spin",
   "per": "Mid-19th to early 20th century, c. 1850–1920",
   "mat": "Copper alloy, probably brass; iron rowel, missing",
   "f": "Natick, Massachusetts · Found December 24, 2025",
@@ -1568,8 +1577,9 @@ window.CATALOGUE = [
  {
   "n": "Nichols Derringer Cap Gun",
   "s": "Cap Gun",
-  "sub": "A Toy Derringer from a Texas Cap Gun Maker",
-  "per": "Early 1960s, c. 1961–1965",
+  "sub": "A Pocket-Sized Derringer for Backyard Gunslingers",
+  "per": "Mid-20th century, c. 1961–1965",
+  "mfr": "Nichols Industries, Jacksonville, Texas",
   "mat": "Die-cast metal, probably zinc alloy",
   "f": "Needham, Massachusetts · Found March 10, 2025",
   "video": "https://www.youtube.com/shorts/gBr4zv6iahs",
@@ -1637,6 +1647,7 @@ window.CATALOGUE = [
   "s": "Silent Butler",
   "sub": "A Crumb Catcher for the Mid-Century Dinner Table",
   "per": "Mid-20th century, c. 1930–1960",
+  "mfr": "Park Sherman Company, Springfield, Illinois",
   "mat": "Brass-colored metal; base metal unconfirmed",
   "f": "Needham, Massachusetts · Found October 22, 2026",
   "photos": [
@@ -1693,7 +1704,7 @@ window.CATALOGUE = [
   "n": "Vintage Stork Club Powder Compact",
   "s": "Powder Compact",
   "sub": "A Top-Hatted Stork from a Famous Manhattan Nightclub",
-  "per": "Mid-20th century, probably 1940s–1950s",
+  "per": "Mid-20th century, c. 1940s–1950s",
   "mat": "Metal, with decorative finish; base alloy unconfirmed",
   "f": "Wellesley, Massachusetts · Found July 5, 2026",
   "video": "https://www.youtube.com/shorts/Rxg3p5WKAd0",
@@ -1765,7 +1776,8 @@ window.CATALOGUE = [
   "n": "Elgin American Powder Compact",
   "s": "Powder Compact",
   "sub": "A Handbag Companion That Still Wears Its Maker's Name",
-  "per": "Mid-20th century, probably 1940s–1950s",
+  "per": "Mid-20th century, c. 1940s–1950s",
+  "mfr": "Elgin American (Illinois Watch Case Company), Elgin, Illinois",
   "mat": "Metal with decorative finish; base alloy unconfirmed",
   "f": "Wellesley, Massachusetts · Found November 11, 2025",
   "video": "https://www.youtube.com/shorts/eZcqqcyQUnc",
@@ -1832,7 +1844,7 @@ window.CATALOGUE = [
   "n": "Wahl-Eversharp Gold-Filled Mechanical Pencil",
   "s": "Mechanical Pencil",
   "sub": "A Gold-Filled Writing Tool Lost in the Woods",
-  "per": "Early 20th century, probably late 1910s to 1920s",
+  "per": "Early 20th century, c. late 1910s–1920s",
   "mat": "Gold-filled metal, with a darker metal writing tip",
   "mfr": "Wahl Company (Eversharp), Chicago, Illinois, probably",
   "f": "Wellesley, Massachusetts · Found July 22, 2026",
@@ -1899,8 +1911,8 @@ window.CATALOGUE = [
  {
   "n": "Pine Hill Poultry Farm Leg Band",
   "s": "Chicken Leg Band",
-  "sub": "A Numbered Band from a Weston Poultry Farm",
-  "per": "Probably late 1920s to 1930s",
+  "sub": "One Hen's Numbered Band from a Weston Farm",
+  "per": "Early to mid 20th century, c. late 1920s–1930s",
   "mat": "Thin metal, probably aluminum",
   "f": "Weston, Massachusetts · Found October 30, 2026",
   "photos": [
@@ -1924,10 +1936,7 @@ window.CATALOGUE = [
     "cap": "The reverse, with the number pressed through in mirror image beside the rivet"
    }
   ],
-  "d": [
-   "Stamped \"Pine Hill Poultry Farm, Weston, Mass.\" beside a boxed \"27\" and the number A318, this riveted metal strip was almost certainly a numbered leg band. Breeders used such bands to tell individual birds apart and to keep records of breeding, health and egg production, so each number pointed to one hen in the flock.",
-   "A 1931 Newton Graphic advertisement described Pine Hill, run by Francis E. Bowker, as a breeder of Single Comb Rhode Island Reds with official egg-production records. Found in a Weston field, this band may have slipped from one of his birds, a numbered trace of a hen whose name is otherwise lost."
-  ],
+  "d": ["Stamped \"Pine Hill Poultry Farm, Weston, Mass.\" beside a boxed \"27\" and the number A318, this riveted metal strip was almost certainly a numbered leg band. Breeders used such bands to tell individual birds apart and to keep records of breeding, health and egg production, so each number pointed to one hen in the flock. Light and small, it was meant to stay with the hen for life.","A 1931 Newton Graphic advertisement described Pine Hill, run by Francis E. Bowker, as a breeder of Single Comb Rhode Island Reds with official egg-production records. That breed, developed in Rhode Island and nearby Massachusetts, became a New England farmyard favorite. Found in a Weston field, this band may have slipped from one of his birds, a numbered trace of a hen whose name is otherwise lost."],
   "gal": [
    {
     "src": "pine-ref-1.webp",
@@ -1956,8 +1965,8 @@ window.CATALOGUE = [
   "n": "Needham Heights Dairy Milk Bottle Cap",
   "tray": 1,
   "s": "Milk Cap",
-  "sub": "A Vitamin D Milk Cap from Needham Heights",
-  "per": "Mid-20th century, probably 1930s–1950s",
+  "sub": "Vitamin D, Homogenized, and Sealed in Needham Heights",
+  "per": "Early to mid 20th century, c. 1930s–1950s",
   "mat": "Thin metal, probably aluminum",
   "f": "Needham, Massachusetts · Found December 5, 2025",
   "photos": [
@@ -2043,26 +2052,6 @@ window.CATALOGUE = [
     "tag": "Open",
     "cap": "The watch opened, with its hinged cover beside it",
     "credit": "Greater Boston Relic Recovery"
-   },
-   {
-    "src": "watch-cut-serial.webp",
-    "tag": "Serial number",
-    "cap": "A close view of the serial number stamped on the movement",
-    "credit": "Greater Boston Relic Recovery"
-   },
-   {
-    "src": "watch-closeup-1.jpg",
-    "tag": "Gears",
-    "cap": "A close view of the gear train",
-    "credit": "Greater Boston Relic Recovery",
-    "full": 1
-   },
-   {
-    "src": "watch-closeup-2.jpg",
-    "tag": "Balance",
-    "cap": "The balance wheel and hairspring, with the \"Made in U.S.A.\" stamp",
-    "credit": "Greater Boston Relic Recovery",
-    "full": 1
    }
   ],
   "gal": [
@@ -2097,24 +2086,22 @@ window.CATALOGUE = [
   "real": 2,
   "ry": 0,
   "tilt": -0.25,
-  "exp": 1,
+  "exp": 0.42,
+  "env": 0.2,
   "type": "plate"
  },
  {
   "n": "R. Wallace Extra Sectional Spoon",
   "s": "Spoon",
-  "sub": "A Silverplated Spoon from Wallingford, Connecticut",
+  "sub": "A Connecticut Spoon That Ended Up in Weston",
   "per": "Late 19th to early 20th century, c. 1890–1920",
   "mat": "Silver plate over base metal, probably nickel silver",
   "mfr": "R. Wallace & Sons Mfg. Co., Wallingford, Connecticut",
   "f": "Weston, Massachusetts · Found May 28, 2025",
   "video": "https://youtube.com/shorts/otbw6Px8i74",
-  "d": [
-   "The maker's mark identifies this spoon as the work of R. Wallace & Sons of Wallingford, Connecticut, one of America's important silverware manufacturers. The words \"Extra Sectional\" describe its plating: additional silver was applied to the areas most likely to wear, helping the spoon withstand years of everyday use.",
-   "By the turn of the century, mass-produced silverplate had brought the appearance of fine silver within reach of ordinary households. Wallace had grown from Robert Wallace's spoon-making workshop into a major manufacturer, producing tableware on a remarkable scale. Found in a Weston park, this worn spoon is a small reminder of the everyday objects that once filled local homes and dining tables."
-  ],
+  "d": ["The maker's mark identifies this spoon as the work of R. Wallace & Sons of Wallingford, Connecticut, one of America's important silverware manufacturers. The words \"Extra Sectional\" describe its plating: additional silver was applied to the areas most likely to wear, helping the spoon withstand years of everyday use.","By the turn of the century, mass-produced silverplate had brought the appearance of fine silver within reach of ordinary households. Wallace had grown from Robert Wallace's spoon-making workshop into a major manufacturer, producing tableware on a remarkable scale. A Wallace catalogue page among the references describes its spoons as plated on 18 percent nickel silver, a silvery alloy that contains no silver. Found in a Weston park, this worn spoon is a small reminder of the everyday objects that once filled local homes and dining tables."],
   "photos": [
-   {"src": "spoon-found.jpg","tag": "As found","full": 1,"wide": 1,"cap": "The spoon fresh from the ground, with soil still in its bowl","credit": "Greater Boston Relic Recovery"}
+   {"src": "spoon-found.jpg","tag": "As found","full": 1,"cap": "The spoon fresh from the ground, with soil still in its bowl","credit": "Greater Boston Relic Recovery"}
   ],
   "flat": [
    {
