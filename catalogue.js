@@ -2161,5 +2161,116 @@ window.CATALOGUE = [
   "inches": 6,
   "real": 6,
   "sortSize": 2.89
+ },
+ {
+   "n": "Ronson De-Light Pocket Lighter",
+   "s": "Pocket Lighter",
+   "sub": "A Flip, and It’s Lit: Ronson’s One-Finger Wonder",
+   "per": "Late 1920s, c. 1927–1928",
+   "mfr": "Art Metal Works (Ronson), Newark, New Jersey",
+   "mat": "Metal, plated finish; base alloy unconfirmed; original cotton packing survives",
+   "f": "Brookline, Massachusetts · Found March 18, 2026",
+   "d": [
+     "Made by the Art Metal Works of Newark, New Jersey, the Ronson De-Light belongs to an early generation of automatic pocket lighters, sold on the promise “A flip, and it’s lit! Release, and it’s out!” Its compact case held a fuel reservoir and wick, with a flint mechanism to strike the spark. The sparkwheel is now missing, but the original cotton packing remains inside, a remarkable survivor of its working life.",
+     "The base still reads “PAT’D. OTHER PATS. PDG.” The absence of coin slots in the base screws is an important dating clue: early De-Light models had unslotted screws, while later versions added slots for easier opening and refilling. With advertisements documenting the lighter in 1928 and 1929, this example sits among Ronson’s earliest models. Though its sparkwheel is gone, the surviving cotton offers a rare glimpse of the lighter as it was used nearly a century ago."
+   ],
+   "photos": [
+     {
+       "src": "lighter-found.jpg",
+       "tag": "As found",
+       "full": 1,
+       "cap": "The lighter as found, held in the hand before cleaning",
+       "credit": "Greater Boston Relic Recovery"
+     }
+   ],
+   "video": "https://www.youtube.com/shorts/VJcM41gl_xA",
+  "placeholder": "lighter",
+   "inches": 1.55,
+   "real": 1.55,
+   "gal": [
+     {
+       "src": "lighter-ref-1.webp",
+       "cap": "A similar flip-top lighter lit, with its wick flame burning",
+       "credit": "kevin_vintagepa on eBay"
+     },
+     {
+       "src": "lighter-ref-2.webp",
+       "cap": "A Ronson De-Light advertisement from Collier’s showing the Standard and Junior models with their oval shields",
+       "credit": "American Century Shop on Etsy"
+     },
+     {
+       "src": "lighter-ref-3.webp",
+       "cap": "A Ronson De-Light holiday advertisement, “The Gift of Gifts”",
+       "credit": "Table Lighters Collectors Guide"
+     },
+     {
+       "src": "lighter-ref-4.webp",
+       "cap": "A Ronson De-Light advertisement from The American Magazine, November 1929, comparing the lighter’s movement to a fine watch",
+       "credit": "Save a Bundle Books & More on eBay"
+     }
+   ],
+   "flat": [
+     {
+       "src": "lighter-front.webp",
+       "tag": "Front",
+       "cap": "The front, scratched and worn after its long burial",
+       "credit": "Greater Boston Relic Recovery"
+     },
+     {
+       "src": "lighter-back.webp",
+       "tag": "Back",
+       "cap": "The back, with the oval shield Ronson used on its Standard and Junior models",
+       "credit": "Greater Boston Relic Recovery"
+     },
+     {
+       "src": "lighter-base.webp",
+       "tag": "Base",
+       "cap": "The base, with its “PAT’D. OTHER PATS. PDG.” stamping and round disc",
+       "credit": "Greater Boston Relic Recovery"
+     }
+   ],
+   "type": "other",
+   "sortSize": 1.27
+ },
+ {
+   "n": "S. F. Bowser & Co. Brass Padlock",
+   "s": "Brass Padlock",
+   "sub": "Securing the Early Days of the Petroleum Age",
+   "per": "Late 19th to early 20th century, c. 1890–1929",
+   "mat": "Brass; shackle missing",
+   "f": "Wellesley, Massachusetts · Found December 3, 2026",
+   "d": [
+     "Stamped “BOWSER,” this small brass warded padlock was made for S. F. Bowser & Co. of Fort Wayne, Indiana, according to a collector’s reference that lists a lock of the same name. Its banner-style lettering matches a complete example shown in the references. Unlike modern pin-tumbler locks, a warded lock relies on internal obstructions that let only a properly shaped key turn the mechanism. Its shackle is missing, but the keyhole and the two shackle holes at the top remain.",
+     "Bowser began with a self-measuring kerosene pump in 1885, helping merchants dispense lamp fuel more safely and accurately, and adapted it for gasoline by 1905 as automobiles spread. Whether this lock secured an oil cabinet, a pump enclosure, or other Bowser equipment, it connects us to the early days of commercial fuel dispensing. Found in the woods of Wellesley, it is a small survivor of an industry that transformed everyday life."
+   ],
+   "photos": [
+     {
+       "src": "bowser-found.jpg",
+       "tag": "As found",
+       "full": 1,
+       "cap": "The lock as found, still caked in soil",
+       "credit": "Greater Boston Relic Recovery"
+     },
+     {
+       "src": "bowser-cleaned-front.webp",
+       "tag": "Cleaned · front",
+       "cap": "The front after cleaning, with the BOWSER stamping and a few rootlets still clinging to its side",
+       "credit": "Greater Boston Relic Recovery"
+     }
+   ],
+   "gal": [
+   {"src": "bowser-ref-5.webp", "cap": "A complete Bowser padlock with its shackle and key, stamped in the same lettering", "credit": "Antique Price Guide"},
+   {"src": "bowser-ref-1.webp", "cap": "A Bowser Chief Sentry pump in an advertisement, \u201cI like my oil and gasoline from a Bowser\u201d", "credit": "Wikimedia Commons"},
+   {"src": "bowser-ref-3.webp", "cap": "A Bowser advertisement for its Chief Sentry pump, \u201cEverywhere! Why?\u201d", "credit": "LiveJournal"},
+   {"src": "bowser-ref-2.webp", "cap": "A Saturday Evening Post advertisement, \u201cIf It\u2019s a Bowser, It\u2019s Accurate,\u201d showing the company\u2019s visible pumps", "credit": "OldGas.com"},
+   {"src": "bowser-ref-4.webp", "cap": "A Saturday Evening Post advertisement from April 8, 1922, showing Bowser\u2019s Fort Wayne plant", "credit": "Indiana Landmarks"}
+  ],
+  "model": "bowser-lite.glb",
+   "modelHi": "bowser.glb",
+   "inches": 1.5,
+   "exp": 0.5,
+   "ry": -1.5708,
+   "type": "other",
+   "sortSize": 1.26
  }
 ];

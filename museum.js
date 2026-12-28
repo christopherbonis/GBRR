@@ -86,6 +86,26 @@ const B={
   const fl=new T.Mesh(new T.CylinderGeometry(.095,.095,.035,64,1,true),MT.capFlange);fl.position.y=.2715;fl.castShadow=true;
   const top=new T.Mesh(new T.CircleGeometry(.089,64),MT.capTop);top.rotation.x=-PI/2;top.position.y=.345;
   const jg=grp(body,cap,fl,top);jg.scale.set(1.18,1,1.18);return jg},
+ lighter:()=>{if(!MT.ltOK){MT.ltOK=1;const L=new T.TextureLoader(),tx=(u,r,o)=>{const t=L.load(u);t.encoding=T.sRGBEncoding;t.anisotropy=8;if(r){t.repeat.set(r[0],r[1]);t.offset.set(o[0],o[1])}return t},fm=(u,r,o)=>new T.MeshStandardMaterial({map:tx(u,r,o),roughness:.5,metalness:.4,color:0xd6d6d6,envMapIntensity:.3,side:T.DoubleSide,alphaTest:.5});
+   MT.ltF=fm('lighter-front.webp');MT.ltB=fm('lighter-back.webp');MT.ltLF=fm('lighter-front.webp',[249/1343,250/1400],[611/1343,1-335/1400]);MT.ltLB=fm('lighter-back.webp',[249/1358,257/1400],[466/1358,1-345/1400]);
+   MT.ltS=new T.MeshStandardMaterial({color:0x8f8c84,roughness:.55,metalness:.5,envMapIntensity:.3});MT.ltR=new T.MeshStandardMaterial({color:0x56402f,roughness:.9,metalness:.15,envMapIntensity:.1});MT.ltM=new T.MeshStandardMaterial({color:0xbdbab0,roughness:.45,metalness:.6,envMapIntensity:.3})}
+  /* Ronson-style flat lighter, 1.5 in wide (1 unit = 5 in). Body is lofted from the silhouette of the real front photo; the front and back faces carry the real cutout photos; the posts on top are simple solids. */
+  const PF=[[127,1225],[89,1253],[99,1241],[111,1223],[120,1219],[119,1217],[123,1217],[127,1217],[132,1213],[134,1206],[137,1204],[141,1200],[143,1199],[147,1192],[152,1188],[155,1185],[160,1178],[165,1177],[170,1169],[175,1165],[172,1160],[172,1170],[194,1170],[298,1149],[530,974]],PB=[[92,1265],[91,1264],[120,1243],[124,1242],[129,1239],[133,1238],[137,1237],[143,1235],[146,1233],[151,1230],[155,1229],[159,1229],[167,1221],[170,1221],[176,1215],[186,1217],[194,1206],[203,1198],[210,1194],[218,1190],[218,1188],[211,1191],[224,1182],[274,1110],[476,864]],U=.000258,N=24,nn=3,K=.331,M=56,J=28,WF=1343,HF=1400,WB=1358,HB=1400,RF0=350,RF1=1296,RB0=392,RB1=1296,Hb=(RF1-RF0)*U;
+  const sg=v=>v<0?-1:1,A=i=>(PF[i][1]-PF[i][0])/2*U,Y=i=>Hb*(1-i/N),ring=(i,th)=>{const c=Math.cos(th),s=Math.sin(th);return[A(i)*sg(c)*Math.pow(Math.abs(c),2/nn),A(i)*K*sg(s)*Math.pow(Math.abs(s),2/nn)]};
+  const gridIdx=(rows,cols)=>{const id=[];for(let i=0;i<rows;i++)for(let j=0;j<cols;j++){const a=i*(cols+1)+j,b=a+cols+1;id.push(a,b,a+1,b,b+1,a+1)}return id};
+  const bp=[];for(let i=0;i<=N;i++)for(let k=0;k<=M;k++){const q=ring(i,k/M*PI*2);bp.push(q[0],Y(i),q[1])}
+  const bg=new T.BufferGeometry();bg.setAttribute('position',new T.Float32BufferAttribute(bp,3));bg.setIndex(gridIdx(N,M));bg.computeVertexNormals();
+  const body=new T.Mesh(bg,MT.ltS);body.castShadow=true;
+  const face=(P,sgn,W,H,R0,R1)=>{const p=[],uv=[];for(let i=0;i<=N;i++)for(let j=0;j<=J;j++){const t=j/J,s=2*t-1,a=A(i),b=a*K;p.push(sgn*s*a,Y(i),sgn*(b*Math.pow(1-Math.pow(Math.abs(s),nn),1/nn)+.0007));uv.push((P[i][0]+t*(P[i][1]-P[i][0]))/W,1-(R0+(R1-R0)*i/N)/H)}
+   const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setAttribute('uv',new T.Float32BufferAttribute(uv,2));g.setIndex(gridIdx(N,J));g.computeVertexNormals();return g};
+  const fF=new T.Mesh(face(PF,1,WF,HF,RF0,RF1),MT.ltF),fB=new T.Mesh(face(PB,-1,WB,HB,RB0,RB1),MT.ltB);
+  const cap=(i,y,m,up)=>{const sh=new T.Shape();for(let k=0;k<=M;k++){const q=ring(i,k/M*PI*2);k?sh.lineTo(q[0],q[1]):sh.moveTo(q[0],q[1])}const g=new T.ShapeGeometry(sh);g.rotateX(up?-PI/2:PI/2);const c=new T.Mesh(g,m);c.position.y=y;return c};
+  const top=cap(0,Hb+.0006,MT.ltM,true),bot=cap(N,-.0004,MT.ltR,false);
+  const yt=Hb+.0006,pc=new T.Mesh(new T.CylinderGeometry(.021,.024,.02,24),MT.ltM);pc.position.set(-.067,yt+.01,0);
+  const pl=new T.Mesh(new T.IcosahedronGeometry(.03,1),MT.ltR);pl.scale.set(1,.8,.95);pl.position.set(-.067,yt+.033,0);
+  const lid=new T.Mesh(new T.BoxGeometry(.064,.0645,.012),[MT.ltS,MT.ltS,MT.ltS,MT.ltS,MT.ltLF,MT.ltLB]);lid.position.set(.0165,yt+.032,0);
+  const tb=new T.Mesh(new T.CylinderGeometry(.0217,.0217,.044,24),MT.ltM);tb.position.set(.098,yt+.022,0);const tt=new T.Mesh(new T.CylinderGeometry(.0185,.0185,.005,24),MT.ltR);tt.position.set(.098,yt+.0465,0);
+  const g=grp(body,fF,fB,top,bot,pc,pl,lid,tb,tt);g.children.forEach(c=>c.castShadow=true);return g},
  compact:()=>{if(!MT.stork){const t=new T.TextureLoader().load('stork-cleaned-front.webp');t.encoding=T.sRGBEncoding;t.anisotropy=4;t.repeat.set(1073/1223,1075/1225);t.offset.set(75/1223,1-1150/1225);
    MT.stork=new T.MeshStandardMaterial({map:t,color:0x55554c,roughness:.95,metalness:.1,envMapIntensity:.08});MT.storkSide=new T.MeshStandardMaterial({color:0x4a4636,roughness:.9,metalness:.2,envMapIntensity:.12})}
   /* 2.5 in wide round powder compact, about 0.45 in thick; top is the real cleaned photo (1 unit = 5 in) */
