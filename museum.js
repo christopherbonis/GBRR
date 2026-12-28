@@ -390,7 +390,7 @@ const SND=(()=>{let ac,master,wet,on=false,iv,flag=1,beat=0,nextT=0,held=0;try{f
   if(Math.random()<.6){const m=1+Math.floor(Math.random()*3);for(let i=0;i<m;i++)vibes(t+SPB*(1+Math.random()*2.4),B.s[Math.floor(Math.random()*B.s.length)]+12,.028)}};
  const tick=()=>{while(nextT<ac.currentTime+1.2){bar(nextT,beat++);nextT+=SPB*4}};
  const tone=(f0,f1,dur,vol)=>{const t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f1,t+dur);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g);send(g,.6);o.start(t);o.stop(t+dur+.1)};
-const trk=(()=>{try{const a=new Audio('ambient-jazz.mp3');a.loop=true;a.preload='none';a.volume=0;a.addEventListener('error',()=>{trkBad=1;if(on)synthOn()});return a}catch(e){return null}})();let trkBad=0,fto;
+const trk=(()=>{try{const a=new Audio('ambient-jazz.mp3');a.loop=true;a.preload='none';a.volume=0;let seeked=0;a.addEventListener('loadedmetadata',()=>{if(!seeked&&isFinite(a.duration)&&a.duration>60){seeked=1;a.currentTime=a.duration*Math.floor(Math.random()*10)/10}});/* start at one of ten evenly spaced points, chosen at random each visit */a.addEventListener('error',()=>{trkBad=1;if(on)synthOn()});return a}catch(e){return null}})();let trkBad=0,fto;
  const fade=(to,cb)=>{clearInterval(fto);fto=setInterval(()=>{const d=to-trk.volume;if(Math.abs(d)<.02){trk.volume=to;clearInterval(fto);cb&&cb()}else trk.volume=Math.max(0,Math.min(1,trk.volume+Math.sign(d)*.02))},60)};
  const synthOn=()=>{if(!iv&&ac){nextT=ac.currentTime+.2;iv=setInterval(tick,250);tick()}};
  const api={
