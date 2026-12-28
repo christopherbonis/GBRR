@@ -200,7 +200,7 @@ function plaque(a){const c=document.createElement('canvas');c.width=704;c.height
 function fixPl(a){if(!a.pm||a.lift!==undefined||!a.g)return;const b=new T.Box3(),t=new T.Box3();a.g.updateMatrixWorld(true);a.g.traverse(o=>{if(!o.isMesh)return;for(let p=o;p&&p!==a.g.parent;p=p.parent)if(!p.visible)return;b.union(t.setFromObject(o))});if(b.isEmpty())return;a.pm.position.z=Math.max(a.pz,b.max.z+.1)}
 const place0=place;place=function(g,a){place0(g,a);fixPl(a)};
 const loader=T.GLTFLoader?new T.GLTFLoader():null;let pend=0;const prog=new Map(),NM=A.filter(a=>a.model).length;
-function loadBar(){if(!NM)return;let t=0;prog.forEach(v=>t+=v);const p=Math.min(100,Math.round(t/NM*100));const f=$('loadFill'),n=$('loadPct');if(f)f.style.width=p+'%';const L=$('loading');if(L)L.style.setProperty('--p',p/100);if(n)n.textContent=p+'%'}
+function loadBar(){if(!NM)return;let t=0;prog.forEach(v=>t+=v);const p=Math.min(100,Math.round(t/NM*100));const f=$('loadFill'),n=$('loadPct');if(f)f.style.width=p+'%';const L=$('lw');if(L)L.style.setProperty('--p',p/100);if(n)n.textContent=p+'%'}
 /* ---------- automatic layout ----------
    Any entry WITHOUT an "x" is placed for you, so the display stays balanced as relics are added:
    - plinth relics ("back":1, not suspended) are spread across the plinth with equal gaps between them
@@ -229,7 +229,7 @@ A.forEach((a,i)=>{a.no=i+1;
  const g=grp((B[a.placeholder]||B.balls)());if(a.model)g.children[0].visible=false;Object.defineProperty(g.userData,'a',{value:a,enumerable:false});a.g=g;place(g,a);scene.add(g);groups.push(g);plaque(a);loadModel(a)});
 
 function load1(u,ok,_,err){prog.set(u,0);loader.load(u,g=>{prog.set(u,1);loadBar();ok(g)},x=>{if(x.lengthComputable&&x.total){prog.set(u,Math.min(.99,x.loaded/x.total));loadBar()}},e=>{prog.set(u,1);loadBar();err&&err(e)})}
-function loadModel(a){if(!a.model||!loader)return;pend++;const done=()=>{if(--pend===0){loadBar();const l=$('loading');if(l){l.classList.add('strike');setTimeout(()=>{l.style.opacity=0;setTimeout(()=>l.remove(),700)},1100)}}};load1(a.model,gl=>{const m=gl.scene,s=new T.Box3().setFromObject(m).getSize(new T.Vector3());
+function loadModel(a){if(!a.model||!loader)return;pend++;const done=()=>{if(--pend===0){loadBar();const l=$('loading'),w=$('lw');if(w)w.classList.add('strike');if(l){setTimeout(()=>{l.style.opacity=0;setTimeout(()=>l.remove(),700)},1100)}}};load1(a.model,gl=>{const m=gl.scene,s=new T.Box3().setFromObject(m).getSize(new T.Vector3());
  m.scale.multiplyScalar(a.native?1:(a.inches?a.inches/5:(a.size||.5))/Math.max(s.x,s.y,s.z));m.position.sub(new T.Box3().setFromObject(m).getCenter(new T.Vector3()));
  m.traverse(o=>{if(o.isMesh){o.castShadow=o.receiveShadow=true;/* scans are photos with light already baked in: tone them down so the museum lights don't double-expose them */const q=o.material;q.color.multiplyScalar(a.exp||.55);q.envMapIntensity=a.env??.35;q.roughness=1}});const pv=grp(m);a.g.remove(a.g.children[0]);a.g.add(pv);place(a.g,a);done()},undefined,e=>{console.warn('Model failed',a.model,e);done()})}
 
