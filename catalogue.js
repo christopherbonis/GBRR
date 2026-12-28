@@ -107,7 +107,8 @@ window.CATALOGUE = [
     "cap": "The plate as found, held in the hand just after recovery",
     "credit": "Greater Boston Relic Recovery"
    }
-  ]
+  ],
+  "sortSize": 4.17
  },
  {
   "n": "Ox Shoe",
@@ -179,7 +180,8 @@ window.CATALOGUE = [
   "modelHi": "ox-shoe-hi.glb",
   "inches": 4.5,
   "exp": 0.42,
-  "ry": 0
+  "ry": 0,
+  "sortSize": 3.15
  },
  {
   "n": "Disston & Sons Handsaw Blade",
@@ -247,7 +249,8 @@ window.CATALOGUE = [
   "x": 1.24,
   "back": 1,
   "lift": 1.05,
-  "pdy": 0.36
+  "pdy": 0.36,
+  "sortSize": 7.59
  },
  {
   "n": "Ford Model T Front Hubcap",
@@ -308,7 +311,8 @@ window.CATALOGUE = [
   "modelHi": "model-t-hubcap-hi.glb",
   "native": 1,
   "exp": 0.45,
-  "ry": 0
+  "ry": 0,
+  "sortSize": 2.75
  },
  {
   "n": "Traveling Teller Coin Bank",
@@ -366,7 +370,8 @@ window.CATALOGUE = [
   "inches": 3.5,
   "exp": 0.3,
   "ry": 0,
-  "s": "Coin Bank"
+  "s": "Coin Bank",
+  "sortSize": 2.6
  },
  {
   "n": "General Electric Novalux Series Transformer Plate",
@@ -444,11 +449,11 @@ window.CATALOGUE = [
   "exp": 0.45,
   "ry": 0,
   "tilt": -0.9,
-  "type": "plate"
+  "type": "plate",
+  "sortSize": 1.9
  },
  {
   "n": "Colonial Shoe Buckle Frame",
-  "tray": 1,
   "s": "Shoe Buckle",
   "sub": "A Colonial Fashion Statement from the Woods of Newton",
   "per": "Mid to late 18th century, c. 1750–1800",
@@ -514,7 +519,8 @@ window.CATALOGUE = [
   "exp": 0.22,
   "ry": 0.2,
   "tilt": 1,
-  "type": "other"
+  "type": "other",
+  "sortSize": 1.25
  },
  {
   "n": "Leigh Chemist Milk Glass Jar Lid",
@@ -570,11 +576,11 @@ window.CATALOGUE = [
   "exp": 0.45,
   "ry": 0.1,
   "tilt": -0.9,
-  "type": "container"
+  "type": "container",
+  "sortSize": 1.69
  },
  {
   "n": "Pond's Milk Glass Cosmetic Jar",
-  "tray": 1,
   "s": "Cream Jar",
   "sub": "A Milk Glass Jar That Kept Its Lid",
   "per": "Mid-20th century, c. 1940–1960",
@@ -630,7 +636,8 @@ window.CATALOGUE = [
     "credit": "Greater Boston Relic Recovery"
    }
   ],
-  "type": "container"
+  "type": "container",
+  "sortSize": 1.75
  },
  {
   "n": "Tootsietoy Toy Warship",
@@ -684,11 +691,13 @@ window.CATALOGUE = [
    "This miniature warship was made by Tootsietoy, the American toy brand of Chicago's Dowst Manufacturing Company. Dowst began making small metal toys in the early twentieth century, and the Tootsietoy name was registered as a trademark in 1924, apparently after a granddaughter nicknamed \"Toots.\" By the 1930s the company was die-casting its toys in Zamak, a durable zinc alloy that allowed fine detail to be produced efficiently.",
    "During World War II, Dowst turned to military work, making grenade and mine detonators as well as belt and parachute buckles. Found in the woods of Newton, this six-inch ship has lost most of its finish, though flecks of red paint survive among the corroded fittings. Its exact class is uncertain, but it preserves a small piece of American toy-making and childhood history."
   ],
-  "model": "boat.glb",
+  "model": "boat-lite.glb",
+  "modelHi": "boat.glb",
   "inches": 6,
   "exp": 0.5,
   "ry": 1.5708,
-  "iry": 1.5708
+  "iry": 1.5708,
+  "sortSize": 2.76
  },
  {
   "n": "Conestoga-Style Harness Bell",
@@ -752,7 +761,8 @@ window.CATALOGUE = [
   "exp": 0.38,
   "placeholder": "bell",
   "ry": 0,
-  "type": "other"
+  "type": "other",
+  "sortSize": 1.84
  },
  {
   "n": "Wilson No. 3 Wooden Golf Club Sole Plate",
@@ -819,7 +829,8 @@ window.CATALOGUE = [
   "exp": 0.45,
   "ry": 0.1,
   "tilt": -0.9,
-  "type": "plate"
+  "type": "plate",
+  "sortSize": 1.87
  },
  {
   "n": "Eley Brothers 12-Bore Pinfire Shotgun Cartridge",
@@ -897,6 +908,7 @@ window.CATALOGUE = [
   "exp": 0.45,
   "ry": 0.1,
   "tilt": -0.9,
+  "sortSize": 0.8,
   "tray": 1
  },
  {
@@ -967,6 +979,7 @@ window.CATALOGUE = [
   "exp": 0.45,
   "ry": 0.1,
   "tilt": -0.9,
+  "sortSize": 0.58,
   "tray": 1
  },
  {
@@ -1028,11 +1041,11 @@ window.CATALOGUE = [
     "credit": "ruthu-4813 (eBay)"
    }
   ],
-  "type": "container"
+  "type": "container",
+  "sortSize": 1.39
  },
  {
   "n": "Tower \"Scientific\" Navy Type Earphone",
-  "tray": 1,
   "s": "Radio Headphones",
   "sub": "One Earpiece from the Dawn of Radio",
   "per": "Early 20th century, c. 1925",
@@ -1058,7 +1071,8 @@ window.CATALOGUE = [
    "This is the metal back of a single earphone from a pair of Tower \"Scientific\" headphones, made by the Tower Manufacturing Corporation of Boston and stamped \"Navy Type.\" Inside the complete earphone, a magnet and coil of fine wire vibrated a thin metal diaphragm, converting radio signals into sound without a separate power supply, which made headphones an essential part of early radio equipment.",
    "In the 1920s, listening to the radio was often solitary, with broadcasts heard through headphones rather than loudspeakers. A period advertisement priced Tower's Scientific model at $2.95, roughly $56 in today's money. Despite its \"Navy Type\" marking, the designation appears to identify a model rather than establish military use. Recovered in the woods of Newton, this surviving earphone case is a small remnant of early radio."
   ],
-  "model": "earphone.glb",
+  "model": "earphone-lite.glb",
+  "modelHi": "earphone.glb",
   "inches": 1.8,
   "real": 1.75,
   "tilt": 0.9,
@@ -1093,7 +1107,8 @@ window.CATALOGUE = [
     "credit": "Radiomuseum"
    }
   ],
-  "type": "other"
+  "type": "other",
+  "sortSize": 1.58
  },
  {
   "n": "F. W. Farley Maple Hill Farm Brass Tag",
@@ -1157,11 +1172,11 @@ window.CATALOGUE = [
     "credit": "Google Maps"
    }
   ],
-  "type": "plate"
+  "type": "plate",
+  "sortSize": 1.26
  },
  {
   "n": "Woodbury, Bent & Hall No. 15 Metal Tag",
-  "tray": 1,
   "s": "Chop House Tag",
   "sub": "Number 15 from a Victorian Chop House",
   "per": "Late 19th to early 20th century, c. 1880–1920",
@@ -1223,7 +1238,9 @@ window.CATALOGUE = [
     "credit": "Restaurant-ing through History"
    }
   ],
-  "type": "plate"
+  "type": "plate",
+  "sortSize": 1.03,
+  "tray": 1
  },
  {
   "n": "S. H. Frost Identification Tag",
@@ -1268,7 +1285,7 @@ window.CATALOGUE = [
   "video": "https://www.youtube.com/watch?v=Iq_9HuL0UXI",
   "env": 0.06,
   "type": "plate",
-  "sortSize": 1.1
+  "sortSize": 1.38
  },
  {
   "n": "Boston & Worcester and Boston & Albany Railroad Baggage Checks",
@@ -1376,7 +1393,7 @@ window.CATALOGUE = [
   ],
   "env": 0.12,
   "type": "plate",
-  "sortSize": 1.8
+  "sortSize": 1.5
  },
  {
   "n": "H.H. Saggahew Sporting Goods Emblem",
@@ -1441,7 +1458,9 @@ window.CATALOGUE = [
     "credit": "Vintage Winter"
    }
   ],
-  "type": "plate"
+  "type": "plate",
+  "sortSize": 0.92,
+  "tray": 1
  },
  {
   "n": "Ferd. F. French & Co. Carriage Plate",
@@ -1513,7 +1532,8 @@ window.CATALOGUE = [
    }
   ],
   "type": "plate",
-  "sortSize": 1.1
+  "sortSize": 1.1,
+  "tray": 1
  },
  {
   "n": "Riding Spur",
@@ -1549,7 +1569,8 @@ window.CATALOGUE = [
    "This riding spur was made to be strapped to the heel of a rider's boot. Its curved band ends in two broad terminals, each pierced with two slots for the leather straps. A short shank once carried a rowel, the toothed wheel that urged a horse onward, but the iron rowel has long since corroded away, leaving only rust at the end of the shank.",
    "Before the automobile, horses powered transportation, farming, and military life, and spurs were everyday equipment. The plain, flat-banded form and slotted strap plates suggest a nineteenth- or early twentieth-century date, though plain spurs like this were made over a long period. Found near a pond in Natick, it is a small surviving piece of the gear riders once carried across the New England landscape."
   ],
-  "model": "spur.glb",
+  "model": "spur-lite.glb",
+  "modelHi": "spur.glb",
   "inches": 5,
   "real": 5,
   "tilt": 0,
@@ -1572,7 +1593,8 @@ window.CATALOGUE = [
     "cap": "A pair of brass spurs with broad slotted strap plates, for comparison",
     "credit": "Virginia Relics"
    }
-  ]
+  ],
+  "sortSize": 3.66
  },
  {
   "n": "Nichols Derringer Cap Gun",
@@ -1616,7 +1638,8 @@ window.CATALOGUE = [
     "credit": "Greater Boston Relic Recovery"
    }
   ],
-  "model": "nichols-scan.glb",
+  "model": "nichols-scan-lite.glb",
+  "modelHi": "nichols-scan.glb",
   "inches": 3.75,
   "real": 3.75,
   "tilt": 0,
@@ -1640,7 +1663,8 @@ window.CATALOGUE = [
    }
   ],
   "type": "other",
-  "csk": 0.5
+  "csk": 0.5,
+  "sortSize": 2.53
  },
  {
   "n": "Park Sherman Silent Butler",
@@ -1677,7 +1701,8 @@ window.CATALOGUE = [
   ],
   "iry": 1.5708,
   "itilt": 0.6,
-  "model": "butler.glb",
+  "model": "butler-lite.glb",
+  "modelHi": "butler.glb",
   "inches": 3.5,
   "real": 3.5,
   "ry": 1.5708,
@@ -1698,7 +1723,8 @@ window.CATALOGUE = [
     "cap": "A silent butler with its lid closed and its turned wooden handle attached",
     "credit": "TheNewLifeEdit on Etsy"
    }
-  ]
+  ],
+  "sortSize": 2.52
  },
  {
   "n": "Vintage Stork Club Powder Compact",
@@ -1770,7 +1796,8 @@ window.CATALOGUE = [
     "cap": "The compact opened: the lid that held the mirror above, the pan that held the makeup below"
    }
   ],
-  "type": "container"
+  "type": "container",
+  "sortSize": 1.98
  },
  {
   "n": "Elgin American Powder Compact",
@@ -1806,7 +1833,8 @@ window.CATALOGUE = [
    "Bearing the Elgin American name, this rectangular powder compact is a reminder of a time when even everyday accessories were made with an eye for style. Compacts like this rode in handbags for quick touch-ups. When first opened after its long burial, this one still carried the faint scent of makeup, a remarkable trace of the person who once used it.",
    "Elgin American was a subsidiary of the Illinois Watch Case Company of Elgin, Illinois, and entered the compact business in 1923. Its compacts were made through the 1940s and 1950s until the company closed in the early 1960s. Found in a mowed field in Wellesley, this well-worn compact has lost much of its polish, but it still connects us to the fashions and rituals of mid-century life."
   ],
-  "model": "elgin.glb",
+  "model": "elgin-lite.glb",
+  "modelHi": "elgin.glb",
   "row": 0,
   "inches": 3,
   "real": 3,
@@ -1838,7 +1866,8 @@ window.CATALOGUE = [
     "credit": "mirluck on eBay"
    }
   ],
-  "type": "container"
+  "type": "container",
+  "sortSize": 2.78
  },
  {
   "n": "Wahl-Eversharp Gold-Filled Mechanical Pencil",
@@ -1906,7 +1935,8 @@ window.CATALOGUE = [
     "credit": "PenHero.com"
    }
   ],
-  "real": 5.25
+  "real": 5.25,
+  "sortSize": 1.25
  },
  {
   "n": "Pine Hill Poultry Farm Leg Band",
@@ -1959,11 +1989,12 @@ window.CATALOGUE = [
   "ry": 0,
   "type": "other",
   "inches": 2,
-  "real": 2
+  "real": 2,
+  "sortSize": 0.69,
+  "tray": 1
  },
  {
   "n": "Needham Heights Dairy Milk Bottle Cap",
-  "tray": 1,
   "s": "Milk Cap",
   "sub": "Vitamin D, Homogenized, and Sealed in Needham Heights",
   "per": "Early to mid 20th century, c. 1930s–1950s",
@@ -2011,7 +2042,9 @@ window.CATALOGUE = [
   "ry": 0,
   "type": "plate",
   "inches": 1.5,
-  "real": 1.5
+  "real": 1.5,
+  "sortSize": 1.15,
+  "tray": 1
  },
  {
   "n": "Ingersoll Pocket Watch",
@@ -2082,13 +2115,15 @@ window.CATALOGUE = [
    }
   ],
   "model": "watch.glb",
+  "modelHi": "watch-hi.glb",
   "inches": 2.25,
   "real": 2,
   "ry": 0,
   "tilt": -0.25,
   "exp": 0.42,
   "env": 0.2,
-  "type": "plate"
+  "type": "plate",
+  "sortSize": 1.74
  },
  {
   "n": "R. Wallace Extra Sectional Spoon",
@@ -2122,6 +2157,7 @@ window.CATALOGUE = [
   "ry": 0,
   "type": "other",
   "inches": 6,
-  "real": 6
+  "real": 6,
+  "sortSize": 2.89
  }
 ];

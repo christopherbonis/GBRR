@@ -55,8 +55,15 @@ const B={
  balls:()=>grp(...[[-.1,.05,.095],[.1,.03,.09],[0,-.12,.092]].map(([x,z,r],i)=>{const s=mesh(new T.SphereGeometry(r,28,18),MT.lead,.006,10+i*2);s.position.set(x,r,z);return s})),
  oxshoe:()=>{const sh=new T.Shape();sh.moveTo(-.06,-.25);sh.bezierCurveTo(-.16,-.1,-.12,.15,.02,.27);sh.lineTo(.08,.25);sh.bezierCurveTo(-.02,.12,0,-.02,.1,-.1);sh.bezierCurveTo(.16,-.15,.17,-.22,.15,-.25);sh.lineTo(-.06,-.25);
   const mk=sx=>{const m=mesh(new T.ExtrudeGeometry(sh,{depth:.02,bevelEnabled:true,bevelSize:.006,bevelThickness:.005,curveSegments:28}),MT.iron,.004,9);m.rotation.x=-PI/2;m.scale.x=sx;m.position.x=sx*.12;return m};return grp(mk(1),mk(-1))},
- bell:()=>{const p=[[.17,0],[.165,.03],[.15,.1],[.12,.2],[.09,.29],[.06,.35],[.04,.38],[0,.39],[0,.375],[.035,.365],[.055,.335],[.085,.27],[.115,.18],[.14,.1],[.153,.03],[.158,0]];
-  const b=mesh(lathe(p,48),MT.brass,.004,12);const l=mesh(new T.TorusGeometry(.04,.012,8,16),MT.brass,.002);l.position.y=.43;return grp(b,l)},
+ bell:()=>{/* profile traced from the cleaned side photo: squat flared body, a conical lip ring below the incised line, a small shoulder lip, a flat crown and a square cast lug with its hole (1.85 in tall, 1 unit = 5 in) */
+  const K=.925,O=[[.187,0],[.1965,.0095],[.194,.0426],[.1775,.0852],[.1755,.0885],[.156,.1278],[.1278,.175],[.1065,.2225],[.1004,.27],[.097,.3077],[.0975,.315],[.1018,.322],[.09,.3335],[.0663,.338],[.0473,.34],[0,.341]],
+   I=[[0,.325],[.04,.322],[.075,.318],[.08,.3],[.083,.27],[.095,.2225],[.12,.175],[.148,.1278],[.168,.0852],[.185,.0426],[.188,.012],[.18,0]],
+   p=O.concat(I).map(q=>[q[0]*K,q[1]*K]);
+  if(!MT.bellM)MT.bellM=mat('#6a645a',['#4b463e','#7a766a','#58503f','#8a8472'],{roughness:.5,metalness:.75});
+  const b=mesh(lathe(p,56),MT.bellM,.004,12);
+  const lug=mesh(new T.BoxGeometry(.088*K,.06*K,.07*K),MT.bellM,.003,10);lug.position.y=(.341+.03)*K-.002;
+  const hole=new T.Mesh(new T.CylinderGeometry(.013*K,.013*K,.08*K,16),new T.MeshBasicMaterial({color:0x0a0806}));hole.rotation.x=PI/2;hole.position.y=lug.position.y;
+  return grp(b,lug,hole)},
  band:()=>{if(!MT.band){const t=new T.TextureLoader().load('pine-band-front.webp');t.encoding=T.sRGBEncoding;t.anisotropy=4;MT.band=new T.MeshStandardMaterial({map:t,alphaTest:.5,side:T.DoubleSide,roughness:.9,metalness:.15,color:0x9a9a9a,envMapIntensity:.1})}
   const w=.43,h=w*477/1528,p=new T.Mesh(new T.PlaneGeometry(w,h),MT.band);p.castShadow=true;return grp(p)},
  milkcap:()=>{if(!MT.mcap){const t=new T.TextureLoader().load('milkcap-front.webp');t.encoding=T.sRGBEncoding;t.anisotropy=4;MT.mcap=new T.MeshStandardMaterial({map:t,alphaTest:.5,side:T.DoubleSide,roughness:.9,metalness:.15,color:0x9a9a9a,envMapIntensity:.1})}
@@ -69,13 +76,16 @@ const B={
  jar:()=>{if(!MT.jarOK){MT.jarOK=1;const L=new T.TextureLoader(),tx=(u,r,o,m)=>{const t=L.load(u);t.encoding=T.sRGBEncoding;t.anisotropy=4;t.repeat.set(r[0],r[1]);t.offset.set(o[0],o[1]);if(m){t.wrapS=T.MirroredRepeatWrapping}return t};
    /* real photo textures: cap top from ponds-cleaned-top, cap band from ponds-cleaned-side (alpha bbox crops) */
    MT.capTop=new T.MeshStandardMaterial({map:tx('ponds-cleaned-top.webp',[925/1124,939/1077],[130/1124,1-1008/1077]),roughness:.8,metalness:.25,color:0xd8d8d8,envMapIntensity:.3});
-   MT.capSide=new T.MeshStandardMaterial({map:tx('ponds-cleaned-side.webp',[.33,.2],[.17,.5],1),roughness:.8,metalness:.25,color:0xd8d8d8,envMapIntensity:.3});
+   const cs=(o,r)=>{const t=L.load('jar-cap-side.jpg');t.encoding=T.sRGBEncoding;t.anisotropy=4;t.repeat.set(1,r);t.offset.set(0,o);return new T.MeshStandardMaterial({map:t,roughness:.85,metalness:.2,color:0xe0e0e0,envMapIntensity:.25})};
+   MT.capSide=cs(.381,.619);MT.capFlange=cs(0,.381);
    MT.glass=new T.MeshPhysicalMaterial({color:0xe9e6dc,roughness:.34,metalness:0,clearcoat:.5,clearcoatRoughness:.3,envMapIntensity:.5,side:T.DoubleSide})}
   /* 1.75 in tall milk-glass cream jar (longest edge), body about 1.2 in wide, cap nearly as wide as the body, as in the photos (1 unit = 5 in) */
   const body=mesh(lathe([[0,0],[.112,0],[.12,.01],[.12,.232],[.116,.246],[.1,.252],[.092,.254],[0,.254]],64),MT.glass,0);
-  const cap=mesh(lathe([[.092,.246],[.1,.25],[.1,.266],[.106,.27],[.108,.275],[.108,.347],[.104,.35]],64),MT.capSide,0);
-  const top=new T.Mesh(new T.CircleGeometry(.104,64),MT.capTop);top.rotation.x=-PI/2;top.position.y=.3503;
-  const jg=grp(body,cap,top);jg.scale.set(1.3,1,1.3);return jg},
+  /* proportions taken from the side photo: the cap is about three quarters of the jar's width and sits on a slightly wider ring (the flange) */
+  const cap=new T.Mesh(new T.CylinderGeometry(.089,.089,.056,64,1,true),MT.capSide);cap.position.y=.317;cap.castShadow=true;
+  const fl=new T.Mesh(new T.CylinderGeometry(.095,.095,.035,64,1,true),MT.capFlange);fl.position.y=.2715;fl.castShadow=true;
+  const top=new T.Mesh(new T.CircleGeometry(.089,64),MT.capTop);top.rotation.x=-PI/2;top.position.y=.345;
+  const jg=grp(body,cap,fl,top);jg.scale.set(1.18,1,1.18);return jg},
  compact:()=>{if(!MT.stork){const t=new T.TextureLoader().load('stork-cleaned-front.webp');t.encoding=T.sRGBEncoding;t.anisotropy=4;t.repeat.set(1073/1223,1075/1225);t.offset.set(75/1223,1-1150/1225);
    MT.stork=new T.MeshStandardMaterial({map:t,color:0x55554c,roughness:.95,metalness:.1,envMapIntensity:.08});MT.storkSide=new T.MeshStandardMaterial({color:0x4a4636,roughness:.9,metalness:.2,envMapIntensity:.12})}
   /* 2.5 in wide round powder compact, about 0.45 in thick; top is the real cleaned photo (1 unit = 5 in) */
