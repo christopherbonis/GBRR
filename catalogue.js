@@ -181,6 +181,7 @@ window.CATALOGUE = [
   "inches": 4.5,
   "exp": 0.42,
   "ry": 0,
+   "tilt": 0.4,
   "sortSize": 3.15
  },
  {
@@ -1642,7 +1643,7 @@ window.CATALOGUE = [
   "modelHi": "nichols-scan.glb",
   "inches": 3.75,
   "real": 3.75,
-  "tilt": 0,
+  "tilt": 0.3,
   "ry": 0,
   "exp": 0.6,
   "gal": [
@@ -1748,6 +1749,7 @@ window.CATALOGUE = [
    "Founded in 1929 by Sherman Billingsley, the Stork Club became a gathering place for movie stars, politicians, writers, and New York society. Billingsley was known for his extravagant hospitality and for presenting favored patrons with gifts, including perfume and gold compacts. Found along the Crosstown Trail in Wellesley, Massachusetts, this small compact carries the name of a Manhattan institution whose world of celebrity and nightlife has long since disappeared."
   ],
   "placeholder": "compact",
+  "tilt": 0.75,
   "row": 1,
   "inches": 2.5,
   "real": 2.5,

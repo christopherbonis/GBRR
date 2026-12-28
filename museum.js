@@ -162,7 +162,7 @@ function hlTick(){if(!hlBase){hlBase=[];scene.traverse(o=>{if(o.isLight&&o!==HL)
 /* ---------- place artifacts, plinths, plaques ---------- */
 const groups=[];
 /* small-relics tray: front and centre. Any catalogue entry with "tray":1 sits on it automatically, evenly spaced, in catalogue order */
-const TR=A.filter(a=>a.tray).sort((p,q)=>(q.sortSize||q.inches||q.size*5||2)-(p.sortSize||p.inches||p.size*5||2)),TZ=1.08+DZ,TH=.07,TSP=.88,TW=Math.max(1.5,TR.length*TSP+.4),TD=.5,trayPick=[];
+const TR=A.filter(a=>a.tray).sort((p,q)=>(q.sortSize||q.inches||q.size*5||2)-(p.sortSize||p.inches||p.size*5||2)),TZ=.88+DZ,TH=.07,TSP=.88,TW=Math.max(1.5,TR.length*TSP+.4),TD=.5,trayPick=[];
 if(TR.length){const gold=new T.MeshStandardMaterial({color:0xb8964e,roughness:.35,metalness:.7});
  trayPick.push(box(TW,TH,TD,walnut,0,TH/2,TZ),box(TW-.1,.012,TD-.1,velvet,0,TH+.004,TZ));trayPick[1].castShadow=false;
  [[TW,.014,.018,0,TZ-TD/2+.012],[TW,.014,.018,0,TZ+TD/2-.012],[.018,.014,TD,-TW/2+.012,TZ],[.018,.014,TD,TW/2-.012,TZ]].forEach(([w,h,d,x,z])=>box(w,h,d,gold,x,TH+.008,z,false))}
