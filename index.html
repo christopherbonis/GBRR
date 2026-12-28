@@ -88,7 +88,7 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 @media(max-width:800px){#panel{top:auto;width:100%;height:46%;max-height:none;background:rgba(8,6,4,.94);padding-top:92px;overflow:hidden;border-radius:16px 16px 0 0;transition:.5s,height .35s}#panel.full{height:94%;overflow:auto;background:rgba(8,6,4,.98)}#grab{display:block;position:fixed;left:0;right:0;bottom:calc(46% - 28px);z-index:4;height:28px;margin:0;background:rgba(8,6,4,.98);border-radius:16px 16px 0 0;cursor:pointer;touch-action:none;transition:bottom .35s}#panel.full #grab{bottom:calc(94% - 28px)}#grab i{position:absolute;left:50%;top:10px;width:44px;height:5px;margin-left:-22px;border-radius:3px;background:var(--mute);opacity:.7}#flat{right:0;bottom:46%;padding:84px 4vw 2vh;gap:4vw}#flat img{max-height:30vh}#flat.pairs img{max-height:19vh}#close,#navN{top:calc(40px + env(safe-area-inset-top))}#panel h2{font-size:28px}#title h1{font-size:23px}}
 
 /* first-visit welcome */
-#intro{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;padding:18px;box-sizing:border-box;background:rgba(5,4,3,.78);backdrop-filter:blur(5px);opacity:0;transition:opacity .35s}
+#intro{position:fixed;inset:0;z-index:40;display:none;align-items:flex-end;justify-content:center;padding:18px 18px max(18px,4vh);box-sizing:border-box;background:rgba(5,4,3,.2);opacity:0;transition:opacity .35s}#intro.on~#loading .lw{transform:translateY(-19vh)}#loading .lw{transition:transform .5s}
 #intro.on{display:flex}#intro.vis{opacity:1}
 #intro .card{position:relative;width:min(460px,100%);max-height:calc(100vh - 36px);overflow:auto;background:linear-gradient(180deg,#14100c,#0c0a08);border:1px solid var(--line);box-shadow:0 20px 70px rgba(0,0,0,.65);padding:30px 36px 24px;box-sizing:border-box}
 #intro .card::before{content:"";position:absolute;inset:7px;border:1px solid rgba(201,164,95,.14);pointer-events:none}
@@ -98,7 +98,7 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 #intro ul{list-style:none;margin:16px 0 18px;padding:14px 0 0;border-top:1px solid var(--line);display:grid;gap:10px}
 #intro li{display:grid;grid-template-columns:70px 1fr;gap:14px;font:13px/1.5 var(--sans);color:#cfc3ac}
 #intro li b{font:500 10px/1.9 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-#intro .ft{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--line)}
+#introLoad{font:11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);text-align:center;margin:0 0 12px}#introLoad.rdy{color:var(--gold)}#intro .ft{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--line)}
 #intro label{display:flex;align-items:center;gap:9px;font:12px var(--sans);color:var(--mute);cursor:pointer;user-select:none}
 #intro input{accent-color:var(--gold);width:15px;height:15px;margin:0;cursor:pointer}
 #intro button{all:unset;cursor:pointer;border:1px solid var(--gold);color:var(--gold);font:11px var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:11px 20px;transition:background .2s}
@@ -125,16 +125,9 @@ canvas{position:fixed;inset:0;display:block;outline:0}
 <li><b>Explore</b><span>Click any relic to see it up close and read its story.</span></li>
 <li><b>Tour</b><span>Press Start tour, top right, to be guided through them all.</span></li>
 </ul>
+<div id="introLoad" aria-live="polite"></div>
 <div class="ft"><label><input type="checkbox" id="introNo"> Don&rsquo;t show this again</label><button id="introGo" type="button">Enter the display</button></div>
 </div></div>
-<div id="loading"><div class="lw"><div>Loading the collection…</div><div id="dig"><svg id="digMan" viewBox="0 0 60 60" aria-hidden="true"><ellipse cx="22" cy="12" rx="9" ry="2.2" fill="#cdb98a"/><path d="M15 12a7 7 0 0 1 14 0z" fill="#cdb98a"/><circle cx="22" cy="17" r="4.2" fill="#cdb98a"/><path d="M19 22h7l3 14-3 .5-1 18h-3.5l-1.5-12-2 12H15l2-19z" fill="#cdb98a"/><path class="wv" d="M44 40q4-4 8 0"/><path class="wv" d="M42 35q6-7 12 0"/><g class="sh"><path d="M27 28L27 31" stroke="#cdb98a" stroke-width="3" stroke-linecap="round"/><path d="M27 30L46 51" stroke="#a08a5a" stroke-width="2" stroke-linecap="round"/><path d="M22 31l9-2" stroke="#a08a5a" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="47" cy="53" rx="7" ry="2.6" fill="#cdb98a"/></g></svg></div><div id="loadBar"><i id="loadFill"></i></div><div id="buried"><i id="gold"></i></div><div id="loadPct">0%</div></div></div>
-<div id="spin">↻ &nbsp;Drag to rotate this relic · Scroll to zoom</div><div id="flat"></div><div id="detail">Loading full detail…</div>
-<div id="fade"></div>
-<script src="three.min.js"></script>
-<script src="OrbitControls.js"></script>
-<script src="GLTFLoader.js"></script>
-<script src="catalogue.js"></script>
-<script src="museum.js"></script>
 <script>
 (function(){var K='gbrrIntro',el=document.getElementById('intro');if(!el)return;
 function seen(){try{if(document.cookie.split('; ').indexOf(K+'=1')>-1)return true}catch(e){}try{return localStorage.getItem(K)==='1'}catch(e){}return false}
@@ -146,6 +139,16 @@ document.getElementById('introGo').onclick=close;
 el.addEventListener('click',function(e){if(e.target===el)close()});
 addEventListener('keydown',function(e){if(el.classList.contains('on')){if(e.key==='Escape'||e.key==='Enter'){e.preventDefault();e.stopPropagation();close()}}else if(e.key==='?'&&!/input|textarea/i.test((e.target.tagName||''))){open()}},true);
 if(/[?&]intro\b/.test(location.search)||!seen())open();
+var st=document.getElementById('introLoad');if(st){var tm=setInterval(function(){var L=document.getElementById('loading'),p=document.getElementById('loadPct');if(!L&&document.readyState==='loading')return;if(!L){st.textContent='The display is ready';st.className='rdy';clearInterval(tm)}else st.textContent='Loading the collection in the background'+(p&&p.textContent?' \u00B7 '+p.textContent:'\u2026')},250)}
 })();
 </script>
+<div id="loading"><div class="lw"><div>Loading the collection…</div><div id="dig"><svg id="digMan" viewBox="0 0 60 60" aria-hidden="true"><ellipse cx="22" cy="12" rx="9" ry="2.2" fill="#cdb98a"/><path d="M15 12a7 7 0 0 1 14 0z" fill="#cdb98a"/><circle cx="22" cy="17" r="4.2" fill="#cdb98a"/><path d="M19 22h7l3 14-3 .5-1 18h-3.5l-1.5-12-2 12H15l2-19z" fill="#cdb98a"/><path class="wv" d="M44 40q4-4 8 0"/><path class="wv" d="M42 35q6-7 12 0"/><g class="sh"><path d="M27 28L27 31" stroke="#cdb98a" stroke-width="3" stroke-linecap="round"/><path d="M27 30L46 51" stroke="#a08a5a" stroke-width="2" stroke-linecap="round"/><path d="M22 31l9-2" stroke="#a08a5a" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="47" cy="53" rx="7" ry="2.6" fill="#cdb98a"/></g></svg></div><div id="loadBar"><i id="loadFill"></i></div><div id="buried"><i id="gold"></i></div><div id="loadPct">0%</div></div></div>
+<div id="spin">↻ &nbsp;Drag to rotate this relic · Scroll to zoom</div><div id="flat"></div><div id="detail">Loading full detail…</div>
+<div id="fade"></div>
+<script src="three.min.js"></script>
+<script src="OrbitControls.js"></script>
+<script src="GLTFLoader.js"></script>
+<script src="catalogue.js"></script>
+<script src="museum.js"></script>
+
 </body></html>
