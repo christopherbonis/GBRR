@@ -229,7 +229,7 @@ A.forEach((a,i)=>{a.no=i+1;
  const g=grp((B[a.placeholder]||B.balls)());if(a.model)g.children[0].visible=false;Object.defineProperty(g.userData,'a',{value:a,enumerable:false});a.g=g;place(g,a);scene.add(g);groups.push(g);plaque(a);loadModel(a)});
 
 function load1(u,ok,_,err){prog.set(u,0);loader.load(u,g=>{prog.set(u,1);loadBar();ok(g)},x=>{if(x.lengthComputable&&x.total){prog.set(u,Math.min(.99,x.loaded/x.total));loadBar()}},e=>{prog.set(u,1);loadBar();err&&err(e)})}
-function loadModel(a){if(!a.model||!loader)return;pend++;const done=()=>{if(--pend===0){loadBar();const l=$('loading'),w=$('lw');if(w)w.classList.add('strike');if(l){setTimeout(()=>{l.style.opacity=0;setTimeout(()=>l.remove(),700)},1100)}}};load1(a.model,gl=>{const m=gl.scene,s=new T.Box3().setFromObject(m).getSize(new T.Vector3());
+function loadModel(a){if(!a.model||!loader)return;pend++;const done=()=>{if(--pend===0){loadBar();document.documentElement.classList.add('rdy');const l=$('loading'),w=$('lw');if(w)w.classList.add('strike');if(l){setTimeout(()=>{l.style.opacity=0;setTimeout(()=>l.remove(),700)},1100)}}};load1(a.model,gl=>{const m=gl.scene,s=new T.Box3().setFromObject(m).getSize(new T.Vector3());
  m.scale.multiplyScalar(a.native?1:(a.inches?a.inches/5:(a.size||.5))/Math.max(s.x,s.y,s.z));m.position.sub(new T.Box3().setFromObject(m).getCenter(new T.Vector3()));
  m.traverse(o=>{if(o.isMesh){o.castShadow=o.receiveShadow=true;/* scans are photos with light already baked in: tone them down so the museum lights don't double-expose them */const q=o.material;q.color.multiplyScalar(a.exp||.55);q.envMapIntensity=a.env??.35;q.roughness=1}});const pv=grp(m);a.g.remove(a.g.children[0]);a.g.add(pv);place(a.g,a);done()},undefined,e=>{console.warn('Model failed',a.model,e);done()})}
 

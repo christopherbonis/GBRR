@@ -2045,8 +2045,7 @@ window.CATALOGUE = [
   "type": "plate",
   "inches": 1.5,
   "real": 1.5,
-  "sortSize": 1.15,
-  "tray": 1
+  "sortSize": 1.15
  },
  {
   "n": "Ingersoll Pocket Watch",
@@ -2274,5 +2273,62 @@ window.CATALOGUE = [
    "iry": -1.5708,
    "type": "other",
    "sortSize": 1.26
+ },
+ {
+   "n": "Wellesley Dog License Tag",
+   "s": "Dog License Tag",
+   "sub": "Dog No. 406 Reports for Duty",
+   "per": "Early to mid 20th century, 1936",
+   "mat": "Brass, presumed; iron ring and buckle attached",
+   "f": "Wellesley, Massachusetts · Found March 22, 2025",
+   "d": [
+     "Stamped MASS. DOG LIC. 406 WELLESLEY 1936, this small tag was proof that a Wellesley dog had been licensed by the town for the year. It was found still hanging by a rusty iron ring from a square buckle and hook, which look like the remains of the dog’s collar. The back is blank.",
+     "Massachusetts has licensed dogs since 1797, and by 1934 state law required a licensed dog to wear a collar or harness tag showing the license number, the issuing town and the year, just as this one does. Found along an aqueduct in Wellesley, it suggests the spot was a popular place to walk a dog back then, just as it is today. Perhaps dog No. 406 lost its collar mid-stroll, leaving a small trace of a walk taken long ago."
+   ],
+   "photos": [
+     {
+       "src": "dogtag-found.jpg",
+       "tag": "As found",
+       "full": 1,
+       "cap": "The tag and buckle as found, held in the hand just after recovery",
+       "credit": "Greater Boston Relic Recovery"
+     }
+   ],
+   "flat": [
+     {
+       "src": "dogtag-assembly-front.webp",
+       "tag": "Front",
+       "cap": "The front, with the buckle, hook and iron ring still attached",
+       "credit": "Greater Boston Relic Recovery"
+     },
+     {
+       "src": "dogtag-assembly-back.webp",
+       "tag": "Back",
+       "cap": "The blank back of the tag, with the buckle and hook",
+       "credit": "Greater Boston Relic Recovery"
+     },
+     {
+       "src": "dogtag-cleaned-front.webp",
+       "tag": "Tag close-up",
+       "cap": "The stamped tag: MASS. DOG LIC. 406 WELLESLEY 1936",
+       "credit": "Greater Boston Relic Recovery"
+     }
+   ],
+    "gal": [
+  {"src": "dogtag-ref-1.webp", "cap": "A Massachusetts dog license tag from Middleboro, number 755, dated in the 1940s, recovered on another hunt", "credit": "Greater Boston Relic Recovery"},
+  {"src": "dogtag-ref-2.webp", "cap": "A Newton dog license tag dated 1951, stamped in the same MASS. DOG LIC. style, recovered on another hunt", "credit": "Greater Boston Relic Recovery"},
+  {"src": "dogtag-ref-3.webp", "cap": "Newton dog license tags in changing shapes, including a doghouse, a triangle and paw-shaped examples from the 2000s and 2010s", "credit": "Greater Boston Relic Recovery"},
+  {"src": "dogtag-ref-4.webp", "cap": "More recent dog, cat and rabies tags from several hunts, including an octagonal Wellesley dog license", "credit": "Greater Boston Relic Recovery"},
+  {"src": "dogtag-ref-5.webp", "cap": "Modern pet tags, a bone-shaped tag and a heart-shaped 2012 rabies tag from a Natick animal clinic", "credit": "Greater Boston Relic Recovery"}
+ ],
+ "model": "dogtag.glb",
+   "inches": 1.75,
+   "real": 1.75,
+   "tilt": -0.9,
+   "ry": 0,
+   "exp": 0.3,
+   "type": "other",
+   "sortSize": 0.96,
+   "tray": 1
  }
 ];
