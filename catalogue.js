@@ -2045,7 +2045,8 @@ window.CATALOGUE = [
   "type": "plate",
   "inches": 1.5,
   "real": 1.5,
-  "sortSize": 1.15
+  "sortSize": 1.15,
+   "tray": 1
  },
  {
   "n": "Ingersoll Pocket Watch",
@@ -2277,7 +2278,7 @@ window.CATALOGUE = [
  {
    "n": "Wellesley Dog License Tag",
    "s": "Dog License Tag",
-   "sub": "Dog No. 406 Reports for Duty",
+   "sub": "A Wellesley Dog’s License, Lost on a Walk",
    "per": "Early to mid 20th century, 1936",
    "mat": "Brass, presumed; iron ring and buckle attached",
    "f": "Wellesley, Massachusetts · Found March 22, 2025",
@@ -2322,13 +2323,12 @@ window.CATALOGUE = [
   {"src": "dogtag-ref-5.webp", "cap": "Modern pet tags, a bone-shaped tag and a heart-shaped 2012 rabies tag from a Natick animal clinic", "credit": "Greater Boston Relic Recovery"}
  ],
  "model": "dogtag.glb",
-   "inches": 1.75,
-   "real": 1.75,
+   "inches": 2.75,
+   "real": 2.75,
    "tilt": -0.9,
    "ry": 0,
    "exp": 0.3,
    "type": "other",
-   "sortSize": 0.96,
-   "tray": 1
+   "sortSize": 1.5
  }
 ];
