@@ -2401,5 +2401,82 @@ window.CATALOGUE = [
    "exp": 0.35,
    "type": "other",
    "sortSize": 2.1
- }
+ },
+ {
+ "n": "Esquire “Pony Boy” Cap Gun",
+ "s": "Pony Boy Cap Gun",
+ "sub": "A Backyard Gunslinger’s Six-Shooter, 250 Shots Deep",
+ "per": "Mid-20th century, probably 1950s–1960s",
+ "yrs": [
+  1950,
+  1969
+ ],
+ "mfr": "Esquire Novelty Corp., Amsterdam, New York, probably",
+ "mat": "Zinc alloy, probably; die-cast, with plastic grips",
+ "f": "Wellesley, Massachusetts · Found April 5, 2026",
+ "video": "https://www.youtube.com/shorts/cNxDKjMBVLI",
+ "d": [
+  "Stamped PONY BOY on its engraved frame, this die-cast cap pistol was made to look like a Western hero’s revolver. Scrollwork covers the barrel and frame, and the curved cream grips imitate stag horn. A period card for the same model calls it a “250 Shot Cap Pistol,” loaded with a roll of paper caps that cracked with a sharp report. Though worn by burial, much of its decoration remains visible.",
+  "That card names Esquire Novelty Corp. of Amsterdam, New York, which trademarked PONY BOY in 1945, though Esquire sets sometimes paired with Actoy-made guns, so the maker is unconfirmed. At about ten and a half inches, it belongs to the era when Roy Rogers and Gene Autry made cowboys childhood heroes. Found along Wellesley’s aqueduct trail, it recalls children bringing the Old West into their own backyards."
+ ],
+ "photos": [
+  {
+   "src": "ponyboy-found.jpg",
+   "tag": "As found",
+   "full": 1,
+   "cap": "The cap gun as found, held in the hand just after recovery",
+   "credit": "Greater Boston Relic Recovery"
+  }
+ ],
+ "flat": [
+  {
+   "src": "ponyboy-marked.webp",
+   "tag": "Marked side",
+   "cap": "The side stamped PONY BOY on the frame",
+   "credit": "Greater Boston Relic Recovery"
+  },
+  {
+   "src": "ponyboy-reverse.webp",
+   "tag": "Reverse side",
+   "cap": "The reverse side, with engraved barrel and frame",
+   "credit": "Greater Boston Relic Recovery"
+  }
+ ],
+ "gal": [
+  {
+   "src": "ponyboy-ref-1.webp",
+   "cap": "A Pony Boy 250 Shot Cap Pistol on its original card from Esquire Novelty Corp., Amsterdam, N.Y., dated c. 1961",
+   "credit": "Pioneer Millworks"
+  },
+  {
+   "src": "ponyboy-ref-2.webp",
+   "cap": "A pair of Pony Boy revolvers with a matching gun belt and holster",
+   "credit": "lashucar (eBay)"
+  },
+  {
+   "src": "ponyboy-ref-3.webp",
+   "cap": "A Pony Boy revolver with PONY BOY on the frame and cream stag-pattern grips",
+   "credit": "justicesparkes (eBay)"
+  },
+  {
+   "src": "ponyboy-ref-4.webp",
+   "cap": "A mid-century Hubley advertisement showing the toy pistols of the day, for context",
+   "credit": "advertisingshop (eBay)"
+  },
+  {
+   "src": "ponyboy-ref-5.webp",
+   "cap": "Hubley cap pistols in Toys and Novelties, March 1956, for context",
+   "credit": "gdawg (eBay)"
+  }
+ ],
+ "model": "ponyboy-lite.glb",
+ "modelHi": "ponyboy.glb",
+ "inches": 10.5,
+ "real": 10.5,
+ "tilt": -0.9,
+ "ry": 0,
+ "exp": 0.5,
+ "type": "other",
+ "sortSize": 5.4
+}
 ];
