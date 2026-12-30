@@ -68,7 +68,7 @@ const B={
   const w=.43,h=w*477/1528,p=new T.Mesh(new T.PlaneGeometry(w,h),MT.band);p.castShadow=true;return grp(p)},
  milkcap:()=>{if(!MT.mcap){const t=new T.TextureLoader().load('milkcap-front.webp');t.encoding=T.sRGBEncoding;t.anisotropy=4;MT.mcap=new T.MeshStandardMaterial({map:t,alphaTest:.5,side:T.DoubleSide,roughness:.9,metalness:.15,color:0x9a9a9a,envMapIntensity:.1})}
   const w=.35,p=new T.Mesh(new T.PlaneGeometry(w,w*1190/1157),MT.mcap);p.castShadow=true;return grp(p)},
- spoon:()=>{if(!MT.spoon){const t=new T.TextureLoader().load('spoon-front.webp');t.encoding=T.sRGBEncoding;t.anisotropy=4;MT.spoon=new T.MeshStandardMaterial({map:t,alphaTest:.5,side:T.DoubleSide,roughness:.8,metalness:.3,color:0x9a9a9a,envMapIntensity:.15})}
+ spoon:()=>{if(!MT.spoon){const t=new T.TextureLoader().load('spoon-front.webp');t.encoding=T.sRGBEncoding;t.anisotropy=4;MT.spoon=new T.MeshStandardMaterial({map:t,alphaTest:.5,side:T.DoubleSide,roughness:.8,metalness:.3,color:0x7a7a7a,envMapIntensity:.08})}
   const h=1.2,p=new T.Mesh(new T.PlaneGeometry(h*610/1600,h),MT.spoon);p.castShadow=true;return grp(p)},
  pencil:()=>{if(!MT.penOK){MT.penOK=1;const t=new T.TextureLoader().load('wahl-pencil-full.webp');t.encoding=T.sRGBEncoding;t.anisotropy=8;t.repeat.set(.1,.877);t.offset.set(.45,.0613);MT.pen=new T.MeshStandardMaterial({map:t,roughness:.5,metalness:.25,color:0xa89c7c,envMapIntensity:.25})}
   const L=1.05,p=[];for(let i=0;i<=60;i++){const u=i/60;let r=u<.12?.004+.022*u/.12:.026;if(u>.8&&u<.86)r=.026+.003*Math.sin((u-.8)/.06*Math.PI);if(u>=.86&&u<.92)r=.027;if(u>=.92)r=.027+.011*Math.min(1,(u-.92)/.04)-(u>.985?.004:0);if(u>.995)r=.0;p.push([r,u*L])}
@@ -423,14 +423,14 @@ const SND=(()=>{let ac,master,wet,on=false,iv,flag=1,beat=0,nextT=0,held=0;try{f
   if(Math.random()<.6){const m=1+Math.floor(Math.random()*3);for(let i=0;i<m;i++)vibes(t+SPB*(1+Math.random()*2.4),B.s[Math.floor(Math.random()*B.s.length)]+12,.028)}};
  const tick=()=>{while(nextT<ac.currentTime+1.2){bar(nextT,beat++);nextT+=SPB*4}};
  const tone=(f0,f1,dur,vol)=>{const t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f1,t+dur);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g);send(g,.6);o.start(t);o.stop(t+dur+.1)};
-const trk=(()=>{try{const a=new Audio('ambient-jazz.mp3');a.loop=true;a.preload='none';a.volume=0;let seeked=0;a.addEventListener('loadedmetadata',()=>{if(!seeked&&isFinite(a.duration)&&a.duration>60){seeked=1;a.currentTime=a.duration*Math.floor(Math.random()*30)/30}});/* start at one of thirty points, one per minute of the 30-minute track, chosen at random each visit */a.addEventListener('error',()=>{trkBad=1;if(on)synthOn()});return a}catch(e){return null}})();let trkBad=0,fto;
+const trk=(()=>{try{const a=new Audio('ambient-jazz.mp3');a.loop=true;a.preload='none';a.volume=0;let seeked=0;a.addEventListener('loadedmetadata',()=>{if(!seeked&&isFinite(a.duration)&&a.duration>60){seeked=1;a.currentTime=a.duration*Math.floor(Math.random()*30)/30}});/* start at one of thirty points, one per minute of the 30-minute track, chosen at random each visit */a.addEventListener('error',()=>{const c=a.error&&a.error.code;if(c===1)return;trkBad=1;if(on)synthOn()});return a}catch(e){return null}})();let trkBad=0,fto;
  const fade=(to,cb)=>{clearInterval(fto);fto=setInterval(()=>{const d=to-trk.volume;if(Math.abs(d)<.02){trk.volume=to;clearInterval(fto);cb&&cb()}else trk.volume=Math.max(0,Math.min(1,trk.volume+Math.sign(d)*.02))},60)};
  const synthOn=()=>{if(!iv&&ac){nextT=ac.currentTime+.2;iv=setInterval(tick,250);tick()}};
  const api={
   get on(){return on},
   set(v){on=v;try{localStorage.setItem('gbrrSound',v?'1':'0')}catch(e){}
    if(v){init();ac.resume();master.gain.cancelScheduledValues(ac.currentTime);master.gain.linearRampToValueAtTime(.8,ac.currentTime+1.5);
-    if(trk&&!trkBad){trk.play().then(()=>fade(.4)).catch(e=>{if(!(e&&e.name==='NotAllowedError')){trkBad=1;synthOn()}})}else synthOn()}
+    if(trk&&!trkBad){trk.play().then(()=>fade(.4)).catch(e=>{const nm=e&&e.name;if(nm==='NotAllowedError')return;if(nm==='AbortError'){setTimeout(()=>{if(on&&!held&&!trkBad)trk.play().then(()=>fade(.4)).catch(()=>{})},400);return}trkBad=1;synthOn()})}else synthOn()}
    else if(ac){master.gain.cancelScheduledValues(ac.currentTime);master.gain.linearRampToValueAtTime(0,ac.currentTime+.9);if(trk){fade(0,()=>{if(!on)trk.pause()})}const x=iv;setTimeout(()=>{if(!on&&iv===x){clearInterval(iv);iv=0}},1200)}
    const b=document.getElementById('snd');if(b){b.classList.toggle('on',v);b.setAttribute('aria-pressed',v);b.querySelector('span').textContent=v?'Music on':'Music off'}},
   hold(v){held=v;if(!on)return;if(v){if(trk)fade(0,()=>{if(held)trk.pause()});if(ac){master.gain.cancelScheduledValues(ac.currentTime);master.gain.linearRampToValueAtTime(0,ac.currentTime+.4)}}else{if(ac){master.gain.cancelScheduledValues(ac.currentTime);master.gain.linearRampToValueAtTime(.8,ac.currentTime+.8)}if(trk&&!trkBad)trk.play().then(()=>fade(.4)).catch(()=>{})}},

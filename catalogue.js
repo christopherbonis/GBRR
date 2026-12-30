@@ -95,7 +95,7 @@ window.CATALOGUE = [
   "model": "plate.glb",
   "inches": 7,
   "exp": 0.4,
-  "x": -2.33,
+  "x": -2.9,
   "lift": 0.85,
   "ry": 0.18,
   "tilt": -0.12,
@@ -125,29 +125,17 @@ window.CATALOGUE = [
   "video": "https://youtube.com/shorts/YiCC6mjXuG8",
   "photos": [
    {
-    "src": "ox-shoe-found-1.jpg",
-    "tag": "As found",
-    "full": 1,
-    "cap": "The ox shoe fresh from the ground, front face, before cleaning",
+    "src": "ox-shoe-clean-1.jpg",
+    "before": "ox-shoe-found-1.jpg",
+    "tag": "Before / after",
+    "cap": "The front face, as found and after cleaning. Drag to compare",
     "credit": "Greater Boston Relic Recovery"
    },
    {
-    "src": "ox-shoe-cleaned-1.webp",
-    "tag": "Cleaned",
-    "cap": "The ox shoe after cleaning, front face",
-    "credit": "Greater Boston Relic Recovery"
-   },
-   {
-    "src": "ox-shoe-found-2.jpg",
-    "tag": "As found",
-    "full": 1,
-    "cap": "The ox shoe fresh from the ground, reverse face, before cleaning",
-    "credit": "Greater Boston Relic Recovery"
-   },
-   {
-    "src": "ox-shoe-cleaned-2.webp",
-    "tag": "Cleaned",
-    "cap": "The ox shoe after cleaning, reverse face, showing the raised rim and curved profile",
+    "src": "ox-shoe-clean-2.jpg",
+    "before": "ox-shoe-found-2.jpg",
+    "tag": "Before / after",
+    "cap": "The reverse face, as found and after cleaning, showing the raised rim and curved profile. Drag to compare",
     "credit": "Greater Boston Relic Recovery"
    }
   ],
@@ -250,7 +238,7 @@ window.CATALOGUE = [
   "real": 18,
   "inches": 18,
   "exp": 0.45,
-  "x": 1.24,
+  "x": 2.0,
   "back": 1,
   "lift": 1.05,
   "pdy": 0.36,
@@ -1555,8 +1543,7 @@ window.CATALOGUE = [
    }
   ],
   "type": "plate",
-  "sortSize": 1.1,
-  "tray": 1
+  "sortSize": 1.1
  },
  {
   "n": "Riding Spur",
@@ -1622,7 +1609,7 @@ window.CATALOGUE = [
  },
  {
   "n": "Nichols Derringer Cap Gun",
-  "s": "Cap Gun",
+  "s": "Derringer Cap Gun",
   "sub": "A Pocket-Sized Derringer for Backyard Gunslingers",
   "per": "Mid-20th century, c. 1961–1965",
   "yrs": [1961, 1965],
@@ -1732,7 +1719,7 @@ window.CATALOGUE = [
   "inches": 3.5,
   "real": 3.5,
   "ry": 1.5708,
-  "exp": 0.6,
+  "exp": 0.38,
   "gal": [
    {
     "src": "butler-ref-1.webp",
@@ -2075,8 +2062,7 @@ window.CATALOGUE = [
   "type": "plate",
   "inches": 1.5,
   "real": 1.5,
-  "sortSize": 1.15,
-   "tray": 1
+  "sortSize": 1.15
  },
  {
   "n": "Ingersoll Pocket Watch",
@@ -2404,7 +2390,7 @@ window.CATALOGUE = [
  },
  {
  "n": "Esquire “Pony Boy” Cap Gun",
- "s": "Pony Boy Cap Gun",
+ "s": "Revolver Cap Gun",
  "sub": "A Backyard Gunslinger’s Six-Shooter, 250 Shots Deep",
  "per": "Mid-20th century, probably 1950s–1960s",
  "yrs": [
@@ -2473,10 +2459,136 @@ window.CATALOGUE = [
  "modelHi": "ponyboy.glb",
  "inches": 10.5,
  "real": 10.5,
- "tilt": -0.9,
+ "tilt": -0.08,
  "ry": 0,
  "exp": 0.5,
  "type": "other",
- "sortSize": 5.4
-}
+ "sortSize": 5.4,
+  "back": 1,
+  "lift": 1.2,
+  "x": -1.0
+},
+ {
+  "n": "Wilson Bohannan Padlock",
+  "s": "Bohannan Padlock",
+  "sub": "A Brooklyn Lock Small Enough for a Keepsake Box",
+  "per": "Late 19th to early 20th century, c. 1886–1926",
+  "yrs": [
+   1886,
+   1926
+  ],
+  "mfr": "Wilson Bohannan Co., Brooklyn, New York",
+  "mat": "Bronze or brass, probably; catalog locks of this size are listed as bronze",
+  "f": "Wellesley, Massachusetts · Found December 21, 2025",
+  "video": "https://www.youtube.com/shorts/iwxMrVKINbI",
+  "d": [
+   "The shackle is stamped “W. BOHANNAN” on its front and “BROOKLYN N.Y.” on its back, followed by a worn character that may be a size number. The maker’s catalogs listed a small three-quarter-inch lock of nearly this size, with the same stamping, from 1886, so this is probably one of the company’s smallest models. The round post inside its keyhole shows it opened with a barrel key. Its size suggests a keepsake box, small trunk or cabinet, though what it guarded is unknown.",
+   "Wilson Bohannan began making padlocks in Brooklyn in 1860 and later supplied railroads as well as everyday customers. The company moved to Marion, Ohio, in 1926, so a “BROOKLYN” stamp places this lock before then. Found along the banks of the Charles River, it is a small reminder that even modest possessions once had their own measure of security."
+  ],
+  "photos": [
+   {
+    "src": "lock-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The padlock as found, held in the hand just after recovery",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "flat": [
+   {
+    "src": "lock-front.webp",
+    "tag": "Front",
+    "cap": "The front, with W. BOHANNAN stamped on the shackle above the keyhole",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "lock-back.webp",
+    "tag": "Back",
+    "cap": "The back, with BROOKLYN N.Y. stamped on the shackle",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "gal": [
+   {
+    "src": "lock-ref-1.webp",
+    "cap": "A Wilson Bohannan padlock of the same rounded shape, opened, with its barrel key",
+    "credit": "Online auction listing"
+   },
+   {
+    "src": "lock-ref-2.webp",
+    "cap": "A larger Bohannan padlock stamped W. BOHANNAN BROOKLYN N.Y. on the shackle, beside its key",
+    "credit": "Online auction listing"
+   },
+   {
+    "src": "lock-ref-3.webp",
+    "cap": "Wilson Bohannan No. 70 series padlocks, a larger size in the same arc-top family",
+    "credit": "antique-padlocks.com"
+   }
+  ],
+  "model": "lock.glb",
+  "inches": 0.97,
+  "real": 0.97,
+  "tilt": -0.08,
+  "ry": 0,
+  "exp": 0.45,
+  "type": "other",
+  "sortSize": 0.7,
+  "tray": 1
+ },
+ {
+  "n": "“PARIS” Two-Prong Buckle",
+  "s": "Paris Buckle",
+  "sub": "A Clothing Buckle with Three Stamps and No Known Maker",
+  "per": "Mid-19th to early 20th century, date uncertain",
+  "yrs": [
+   1850,
+   1920
+  ],
+  "mat": "Iron or steel, probably; heavily corroded, with brass-colored flecks at the prong pivots",
+  "f": "Wellesley, Massachusetts · Found December 21, 2025",
+  "video": "https://www.youtube.com/shorts/iwxMrVKINbI",
+  "d": [
+   "One face of this buckle is stamped “SOLITUDE” across its middle bar, with what looks like “G. & Co.” beneath a small crown along the top. The other face carries “PARIS” on its central bar and a worn number along the lower edge that may read “1859,” though it could just as easily be a pattern number. Two pointed prongs were meant to grip fabric or a strap, which suggests an adjuster on clothing such as trousers or a waistcoat, but its exact use is uncertain.",
+   "A similar “PARIS” buckle with its own stamped number shows this was probably a standard hardware pattern, though the initials behind it remain untraced. Corrosion has taken most of the surface, leaving only a few brassy flecks near the prongs. Found along the banks of the Charles River, it is a reminder of the small hardware that once held everyday clothing together."
+  ],
+  "photos": [
+   {
+    "src": "paris-buckle-found.jpg",
+    "tag": "As found",
+    "full": 1,
+    "cap": "The buckle as found, held in the hand just after recovery",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "flat": [
+   {
+    "src": "paris-buckle-front.webp",
+    "tag": "SOLITUDE side",
+    "cap": "The face stamped SOLITUDE, with a crowned G. & Co. mark along the top",
+    "credit": "Greater Boston Relic Recovery"
+   },
+   {
+    "src": "paris-buckle-back.webp",
+    "tag": "PARIS side",
+    "cap": "The face stamped PARIS, with a worn number along the lower edge",
+    "credit": "Greater Boston Relic Recovery"
+   }
+  ],
+  "gal": [
+   {
+    "src": "paris-buckle-ref-1.webp",
+    "cap": "A similar buckle stamped PARIS, with a number along its lower edge",
+    "credit": "East Coast Relics (Worthpoint)"
+   }
+  ],
+  "model": "paris-buckle.glb",
+  "inches": 1.125,
+  "real": 1.125,
+  "tilt": -0.9,
+  "ry": 0,
+  "exp": 0.45,
+  "type": "other",
+  "sortSize": 0.74,
+  "tray": 1
+ }
 ];
