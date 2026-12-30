@@ -180,12 +180,12 @@ function hlTick(){if(!hlBase){hlBase=[];scene.traverse(o=>{if(o.isLight&&o!==HL)
  HL.intensity=hlV*2.4;hlBase.forEach(([l,b])=>{l.intensity=b*(1-.5*hlV)});if(!want&&hlV===0)hlA=null}
 
 /* ---------- place artifacts, plinths, plaques ---------- */
-const groups=[];
+const groups=[],vg=()=>groups.filter(g=>g.visible);
 /* small-relics tray: front and centre. Any catalogue entry with "tray":1 sits on it automatically, evenly spaced, in catalogue order */
-const TR=A.filter(a=>a.tray).sort((p,q)=>(q.sortSize||q.inches||q.size*5||2)-(p.sortSize||p.inches||p.size*5||2)),TZ=.88+DZ,TH=.07,TSP=.88,TW=Math.max(1.5,TR.length*TSP+.4),TD=.5,trayPick=[];
+const TR=A.filter(a=>a.tray).sort((p,q)=>(q.sortSize||q.inches||q.size*5||2)-(p.sortSize||p.inches||p.size*5||2)),TZ=.88+DZ,TH=.07,TSP=.88,TW=Math.max(1.5,TR.length*TSP+.4),TD=.5,trayPick=[],trayX=[];
 if(TR.length){const gold=new T.MeshStandardMaterial({color:0xb8964e,roughness:.35,metalness:.7});
  trayPick.push(box(TW,TH,TD,walnut,0,TH/2,TZ),box(TW-.1,.012,TD-.1,velvet,0,TH+.004,TZ));trayPick[1].castShadow=false;
- [[TW,.014,.018,0,TZ-TD/2+.012],[TW,.014,.018,0,TZ+TD/2-.012],[.018,.014,TD,-TW/2+.012,TZ],[.018,.014,TD,TW/2-.012,TZ]].forEach(([w,h,d,x,z])=>box(w,h,d,gold,x,TH+.008,z,false))}
+ [[TW,.014,.018,0,TZ-TD/2+.012],[TW,.014,.018,0,TZ+TD/2-.012],[.018,.014,TD,-TW/2+.012,TZ],[.018,.014,TD,TW/2-.012,TZ]].forEach(([w,h,d,x,z])=>trayX.push(box(w,h,d,gold,x,TH+.008,z,false)))}
 const CSM=(()=>{const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d'),r=x.createRadialGradient(64,64,0,64,64,64);r.addColorStop(0,'rgba(0,0,0,.95)');r.addColorStop(.5,'rgba(0,0,0,.55)');r.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=r;x.fillRect(0,0,128,128);return new T.MeshBasicMaterial({map:new T.CanvasTexture(c),transparent:true,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2})})();
 function place(g,a){g.position.set(a.x,0,a.z);g.rotation.set(a.tilt||0,a.ry||0,0);g.updateMatrixWorld(true);
  const b=new T.Box3().setFromObject(g);g.position.y+=a.lv+(a.st?.06:0)-b.min.y+.004;
@@ -241,7 +241,7 @@ iS.add(new T.HemisphereLight(0xffe6c0,0x5a4a3a,.6));
 const key=new T.DirectionalLight(0xffd8a0,1.5);key.position.set(1.5,2,1);const fil=new T.DirectionalLight(0xffe2bc,.9);fil.position.set(-2,-1,1);iC.add(key,fil);iS.add(iC); /* lights ride on the camera, so whichever side you turn toward you stays evenly lit */
 const rim=new T.DirectionalLight(0xcdb690,.8);rim.position.set(-3,1.5,-2.5);iS.add(rim);
 let cur=null,curA=null,mode='main',busy=false;
-const fd=$('fade'),pn=$('panel'),ui=[$('title'),$('hint'),$('snd'),$('rnd'),$('tourBtn'),$('tbar')];
+const fd=$('fade'),pn=$('panel'),ui=[$('title'),$('hint'),$('snd'),$('rnd'),$('tourBtn'),$('tbar'),$('eraBtn')];
 const swap=fn=>{busy=true;fd.style.opacity=1;setTimeout(()=>{try{fn()}catch(err){console.error(err)}fd.style.opacity=0;setTimeout(()=>busy=false,320)},330)};
 /* close-up only: swap the light model for the full-detail scan once it has downloaded */
 function loadHi(a,g){const tag=$('detail');
@@ -261,7 +261,7 @@ function speakToggle(a){if(!TTS)return;if(speaking){stopSpeak();return}
  const b=$('pListen');b.classList.add('on');b.querySelector('span').textContent='Stop';
  parts.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t);if(vo){u.voice=vo;u.lang=vo.lang}else u.lang='en-US';u.rate=.94;u.pitch=1;if(i===parts.length-1)u.onend=()=>{if(speaking===id)stopSpeak()};u.onerror=()=>{if(speaking===id&&i===parts.length-1)stopSpeak()};TTS.speak(u)})}
 /* read-aloud is switched off for now (browser voices aren't good enough); to re-enable, un-hide #pListen: $('pListen').style.display='' */
-function openA(a){if(busy)return;if(tourOn)setPlay(false);if(tourOn)tourI=Math.max(0,TO.indexOf(a));swap(()=>{tb.classList.remove('on');curA=a;navSet(a);$('spin').style.opacity=a.flat?0:1;
+function openA(a){if(busy)return;$('eraPanel').classList.remove('on');if(tourOn)setPlay(false);if(tourOn)tourI=Math.max(0,TO.indexOf(a));swap(()=>{tb.classList.remove('on');curA=a;navSet(a);$('spin').style.opacity=a.flat?0:1;
  if(cur)iS.remove(cur);const g=a.g.clone(true);g.position.set(0,0,0);g.rotation.set(a.itilt||0,a.iry||0,0);g.updateMatrixWorld(true);
  const b=new T.Box3().setFromObject(g),c=b.getCenter(new T.Vector3()),s=b.getSize(new T.Vector3()).length();
  g.position.sub(c);cur=a.flat?grp():grp(g);cur.scale.setScalar(1.6/s);iS.add(cur);if(a.modelHi&&loader&&!a.flat)loadHi(a,g);
@@ -275,9 +275,9 @@ function openA(a){if(busy)return;if(tourOn)setPlay(false);if(tourOn)tourI=Math.m
  pn.classList.add('on');ui.forEach(e=>e.style.opacity=0);ctl.enabled=false;iCtl.enabled=true;mode='inspect';tip.style.opacity=0})}
 function closeA(){if(busy||mode!=='inspect')return;stopSpeak();swap(()=>{curA=null;$('spin').style.opacity=0;$('flat').classList.remove('on');setFull(false);pn.classList.remove('on');ui.forEach(e=>e.style.opacity=1);iCtl.enabled=false;ctl.enabled=true;mode='main';if(trayView){$('title').style.opacity=0;tb.classList.add('on')}const bk=window.GBRR.back;if(bk){window.GBRR.back=null;bk()}if(tourOn)setTimeout(()=>tourFocus(tourI,true),60)})}
 /* previous / next relic while inspecting (wraps around) */
-let lastR=-1;$('rnd').onclick=()=>{if(mode!=='main'||busy||A.length<2)return;let i;do{i=Math.floor(Math.random()*A.length)}while(i===lastR);lastR=i;openA(A[i])};
-const navStep=d=>{if(mode!=='inspect'||busy||!curA)return;openA(A[(A.indexOf(curA)+d+A.length)%A.length])};
-function navSet(a){const n=A[(A.indexOf(a)+1)%A.length];$('navN').title='Next: '+(n.s||n.n)}
+let lastR=-1;$('rnd').onclick=()=>{const L=A.filter(efOk);if(mode!=='main'||busy||!L.length)return;let i;do{i=Math.floor(Math.random()*L.length)}while(L.length>1&&L[i]===lastR);lastR=L[i];openA(L[i])};
+const navStep=d=>{if(mode!=='inspect'||busy||!curA)return;const L=A.filter(efOk);if(L.length<2)return;openA(L[(L.indexOf(curA)+d+L.length)%L.length])};
+function navSet(a){const L=A.filter(efOk),n=L[(L.indexOf(a)+1)%L.length]||a;$('navN').title='Next: '+(n.s||n.n)}
 $('navN').onclick=()=>navStep(1);
 addEventListener('keydown',e=>{if(mode!=='inspect'||$('lb').classList.contains('on'))return;if(e.key==='ArrowRight'){e.preventDefault();navStep(1)}});
 const lb=$('lb');
@@ -305,12 +305,12 @@ $('close').onclick=closeA;addEventListener('keydown',e=>{if(lb.classList.contain
 const ray=new T.Raycaster(),mv=new T.Vector2(),tip=$('tip');let down=null;
 const bx=new T.Box3(),v3=new T.Vector3();
 function pick(e){const r=R.domElement.getBoundingClientRect();mv.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);cam.updateMatrixWorld();ray.setFromCamera(mv,cam);
- const h=ray.intersectObjects(groups,true)[0];if(h){let o=h.object;while(o&&!o.userData.a)o=o.parent;if(o)return o.userData.a}
+ const h=ray.intersectObjects(vg(),true)[0];if(h){let o=h.object;while(o&&!o.userData.a)o=o.parent;if(o)return o.userData.a}
  /* forgiving fallback: nearest artifact centre within 34px, so thin or tiny objects are easy to hit */
- let best=null,bd=34;groups.forEach(g=>{g.updateMatrixWorld(true);bx.setFromObject(g).getCenter(v3).project(cam);const d=Math.hypot((v3.x-mv.x)*r.width/2,(v3.y-mv.y)*r.height/2);if(v3.z<1&&d<bd){bd=d;best=g.userData.a}});return best}
+ let best=null,bd=34;vg().forEach(g=>{g.updateMatrixWorld(true);bx.setFromObject(g).getCenter(v3).project(cam);const d=Math.hypot((v3.x-mv.x)*r.width/2,(v3.y-mv.y)*r.height/2);if(v3.z<1&&d<bd){bd=d;best=g.userData.a}});return best}
 /* window + capture phase so OrbitControls can never swallow the click */
 addEventListener('pointerdown',e=>{if(e.target===R.domElement)down=[e.clientX,e.clientY]},true);
-function trayHit(e){if(!trayPick.length)return false;const r=R.domElement.getBoundingClientRect();mv.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);cam.updateMatrixWorld();ray.setFromCamera(mv,cam);return ray.intersectObjects(trayPick,true).length>0}
+function trayHit(e){if(!trayPick.length||!trayPick[0].visible)return false;const r=R.domElement.getBoundingClientRect();mv.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);cam.updateMatrixWorld();ray.setFromCamera(mv,cam);return ray.intersectObjects(trayPick,true).length>0}
 let trayView=false,saved=null,tw=false,trayT=null,trayD=1,trayMin=1.6;const tb=$('trayBack');
 function trayWatch(){if(trayView&&!tw&&mode==='main'&&trayT&&cam.position.distanceTo(trayT)>trayD*1.4){trayView=false;tb.classList.remove('on');$('title').style.opacity=1;ctl.minDistance=trayMin}}
 function tween(p1,t1,minD,done){const p0=cam.position.clone(),t0=ctl.target.clone(),st=performance.now();tw=true;ctl.enabled=false;ctl.minDistance=Math.min(ctl.minDistance,minD);
@@ -324,7 +324,24 @@ tb.onclick=exitTray;
 let tourOn=false,tourI=0,tourMode=0,tourPlay=false,tourTimer=0;const TDWELL=7000;function setPlay(v){tourPlay=!!v;clearTimeout(tourTimer);const b=$('tPlay');if(b){b.textContent=v?'\u275A\u275A Pause':'\u25B6 Auto-play';b.classList.toggle('on',!!v)}if(v&&tourOn)tourTimer=setTimeout(()=>{if(tourOn&&tourPlay&&mode==='main'&&!busy)tourFocus(tourI+1)},TDWELL)}const tbar=$('tbar');
 const yrOf=a=>{if(a.yr)return a.yr;const m=(a.per||'').match(/(?<!\d)1[5-9]\d\d(?!\d)/g);if(m)return Math.min(...m.map(Number));return /civil war/i.test(a.per||'')?1861:1900};
 const ERA=[...A].sort((p,q)=>yrOf(p)-yrOf(q)||A.indexOf(p)-A.indexOf(q));let TO=A;
-function setTM(m){const cur=TO[tourI];tourMode=m;TO=m?ERA:A;tourI=Math.max(0,TO.indexOf(cur));$('tOrd').classList.toggle('on',!m);$('tEra').classList.toggle('on',!!m);if(tourOn)tourFocus(tourI,true)}
+function setTM(m){const cur=TO[tourI];tourMode=m;TO=(m?ERA:A).filter(efOk);tourI=Math.max(0,TO.indexOf(cur));$('tOrd').classList.toggle('on',!m);$('tEra').classList.toggle('on',!!m);if(tourOn)tourFocus(tourI,true)}
+
+/* ---------- period filter: show only the relics that fall in one period; the rest disappear until it matches again ---------- */
+const EF=[{k:'all',t:'All periods',s:'Everything in the case',n:'All'},{k:'col',t:'Colonial & Early Republic',s:'Before 1800',n:'Colonial',a:0,b:1800},{k:'e19',t:'Early 19th century',s:'1800 to 1850',n:'Early 19th',a:1800,b:1850},{k:'l19',t:'Late 19th century',s:'1850 to 1900',n:'Late 19th',a:1850,b:1900},{k:'e20',t:'Early 20th century',s:'1900 to 1925',n:'Early 20th',a:1900,b:1925},{k:'i20',t:'Interwar & Wartime',s:'1925 to 1945',n:'Interwar',a:1925,b:1945},{k:'m20',t:'Mid to late 20th century',s:'1945 to 2000',n:'Mid\u2013late 20th',a:1945,b:2000}];
+let efK='all';
+const efOk=a=>{if(efK==='all')return true;const r=EF.find(e=>e.k===efK),y=a.yrs||[yrOf(a),yrOf(a)];return y[0]<r.b&&y[1]>r.a};
+const eraBtn=$('eraBtn'),eraP=$('eraPanel');
+EF.forEach(e=>{e.c=e.k==='all'?A.length:A.filter(a=>{const y=a.yrs||[yrOf(a),yrOf(a)];return y[0]<e.b&&y[1]>e.a}).length;const b=document.createElement('button');b.type='button';b.dataset.k=e.k;b.innerHTML='<b>'+e.t+'</b><small>'+e.s+'</small><i>'+e.c+'</i>';b.onclick=()=>efSet(e.k);eraP.appendChild(b)});
+function efApply(){A.forEach(a=>{const v=efOk(a);if(a.g)a.g.visible=v;if(a.pm)a.pm.visible=v;if(a.cs)a.cs.visible=v});
+ const tv=A.some(a=>a.tray&&efOk(a));trayPick.concat(trayX).forEach(o=>o.visible=tv);
+ TO=(tourMode?ERA:A).filter(efOk);hovA=null;
+ const e=EF.find(e=>e.k===efK);eraBtn.querySelector('span').textContent='Period: '+e.n;eraBtn.classList.toggle('on',efK!=='all');
+ [...eraP.children].forEach(b=>b.classList.toggle('on',b.dataset.k===efK))}
+function efSet(k){if(tourOn)tourEnd();efK=k;efApply();eraP.classList.remove('on');eraBtn.setAttribute('aria-expanded','false')}
+eraBtn.onclick=e=>{e.stopPropagation();if(mode!=='main'||busy)return;const o=!eraP.classList.contains('on');eraP.classList.toggle('on',o);eraBtn.setAttribute('aria-expanded',o)};
+addEventListener('pointerdown',e=>{if(eraP.classList.contains('on')&&!eraP.contains(e.target)&&e.target!==eraBtn&&!eraBtn.contains(e.target)){eraP.classList.remove('on');eraBtn.setAttribute('aria-expanded','false')}},true);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&eraP.classList.contains('on')){eraP.classList.remove('on');e.stopPropagation()}},true);
+efApply();
 function relicBox(a){const b=new T.Box3(),t=new T.Box3();a.g.updateMatrixWorld(true);a.g.traverse(o=>{if(!o.isMesh)return;for(let p=o;p&&p!==a.g.parent;p=p.parent)if(!p.visible)return;b.union(t.setFromObject(o))});if(b.isEmpty())b.setFromObject(a.g);return b}
 function tourFocus(i,quiet){tourI=(i+TO.length)%TO.length;const a=TO[tourI],bx=relicBox(a),c=bx.getCenter(new T.Vector3()),sz=bx.getSize(new T.Vector3()),w=Math.max(sz.x,sz.y*.8,.25),asp=innerWidth/innerHeight;
  const d=Math.min(asp<1?7:5.2,Math.max(1.5,w/((asp<1?.6:.3)*.689*asp)));
@@ -366,7 +383,7 @@ function zoomAt(e,C,K,objs,lo,hi){
  if(lo){const c=K.target.clone().clamp(lo,hi);C.position.add(c.clone().sub(K.target));K.target.copy(c)}
  K.update()}
 addEventListener('wheel',e=>{if(e.target!==R.domElement)return;e.preventDefault();e.stopPropagation();
- if(mode==='main')zoomAt(e,cam,ctl,groups,lo,hi);else if(cur)zoomAt(e,iC,iCtl,[cur],null)},{capture:true,passive:false});
+ if(mode==='main')zoomAt(e,cam,ctl,vg(),lo,hi);else if(cur)zoomAt(e,iC,iCtl,[cur],null)},{capture:true,passive:false});
 
 function rs(){const w=innerWidth,h=innerHeight;R.setSize(w,h);cam.aspect=iC.aspect=w/h;cam.updateProjectionMatrix();
  if(w>800)iC.setViewOffset(w,h,w*.16,0,w,h);else iC.setViewOffset(w,h,0,h*.14,w,h);iC.updateProjectionMatrix()}
