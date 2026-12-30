@@ -2482,8 +2482,8 @@ window.CATALOGUE = [
   "f": "Wellesley, Massachusetts · Found December 21, 2025",
   "video": "https://www.youtube.com/shorts/iwxMrVKINbI",
   "d": [
-   "The shackle is stamped “W. BOHANNAN” on its front and “BROOKLYN N.Y.” on its back, followed by a worn character that may be a size number. The maker’s catalogs listed a small three-quarter-inch lock of nearly this size, with the same stamping, from 1886, so this is probably one of the company’s smallest models. The round post inside its keyhole shows it opened with a barrel key. Its size suggests a keepsake box, small trunk or cabinet, though what it guarded is unknown.",
-   "Wilson Bohannan began making padlocks in Brooklyn in 1860 and later supplied railroads as well as everyday customers. The company moved to Marion, Ohio, in 1926, so a “BROOKLYN” stamp places this lock before then. Found along the banks of the Charles River, it is a small reminder that even modest possessions once had their own measure of security."
+   "The shackle is stamped “W. BOHANNAN” on its front and “BROOKLYN N.Y.” on its back, followed by a worn character that may be a size number. The maker’s 1886 catalog listed a small three-quarter-inch lock with the same stamping, so this is probably among the company’s smallest models. The round post inside its keyhole shows it opened with a barrel key. A lock this small suggests a keepsake box, a small trunk or a cabinet, though what it guarded is unknown.",
+   "Wilson Bohannan began making padlocks in Brooklyn in 1860 and supplied railroads as well as everyday customers. The company moved to Marion, Ohio, in 1926, so a “BROOKLYN” stamp places this lock before then. Found along the banks of the Charles River, it is a small reminder that even modest possessions once had their own measure of security."
   ],
   "photos": [
    {
@@ -2548,8 +2548,8 @@ window.CATALOGUE = [
   "f": "Wellesley, Massachusetts · Found December 21, 2025",
   "video": "https://www.youtube.com/shorts/iwxMrVKINbI",
   "d": [
-   "One face of this buckle is stamped “SOLITUDE” across its middle bar, with what looks like “G. & Co.” beneath a small crown along the top. The other face carries “PARIS” on its central bar and a worn number along the lower edge that may read “1859,” though it could just as easily be a pattern number. Two pointed prongs were meant to grip fabric or a strap, which suggests an adjuster on clothing such as trousers or a waistcoat, but its exact use is uncertain.",
-   "A similar “PARIS” buckle with its own stamped number shows this was probably a standard hardware pattern, though the initials behind it remain untraced. Corrosion has taken most of the surface, leaving only a few brassy flecks near the prongs. Found along the banks of the Charles River, it is a reminder of the small hardware that once held everyday clothing together."
+   "One face of this buckle is stamped “SOLITUDE” across its middle bar, with what looks like “G. & Co.” beneath a small crown along the top. The other face carries “PARIS” on its central bar and a worn number along the lower edge that may read “1859,” though its meaning is unclear. Two pointed prongs were meant to grip fabric or a strap, which suggests a clothing adjuster, though its exact use is uncertain.",
+   "A similar “PARIS” buckle, also numbered, points to a commercial pattern whose maker remains untraced. Corrosion has taken most of the surface, leaving only a few brassy flecks near the prongs. Found along the banks of the Charles River, it is a reminder of the small hardware that once held everyday clothing together."
   ],
   "photos": [
    {
@@ -2579,6 +2579,11 @@ window.CATALOGUE = [
     "src": "paris-buckle-ref-1.webp",
     "cap": "A similar buckle stamped PARIS, with a number along its lower edge",
     "credit": "East Coast Relics (Worthpoint)"
+   },
+   {
+    "src": "paris-buckle-ref-2.webp",
+    "cap": "Another PARIS buckle with the same two-prong layout, its stamp worn but still legible",
+    "credit": "East Coast Relics"
    }
   ],
   "model": "paris-buckle.glb",
