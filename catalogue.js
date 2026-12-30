@@ -2400,6 +2400,6 @@ window.CATALOGUE = [
    "ry": 0,
    "exp": 0.35,
    "type": "other",
-   "sortSize": 2.3
+   "sortSize": 2.1
  }
 ];
