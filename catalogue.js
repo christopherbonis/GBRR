@@ -44,7 +44,7 @@ window.CATALOGUE = [
   "sub": "A Plate That Outlasted Its Motorcycle",
   "per": "Late 20th century, 1972",
   "yrs": [1972, 1972],
-  "mat": "Aluminum",
+  "mat": "Painted sheet metal, probably aluminum; embossed characters",
   "f": "Brookline, Massachusetts · Found March 18, 2026",
   "d": [
    "Issued by the Commonwealth of Massachusetts in 1972, this motorcycle registration plate carries raised red characters on a light background. The stacked W and X prefix, with an X as its second letter, fits the state's motorcycle series, while \"MASS 72\" marks the year of issue. Its embossed construction and four mounting slots reflect a practical design, and the red lettering remains clearly visible beneath the weathered finish.",
@@ -116,7 +116,7 @@ window.CATALOGUE = [
   "sub": "An Iron Footprint from Wellesley's Farming Past",
   "per": "19th century, c. 1800–1860",
   "yrs": [1800, 1860],
-  "mat": "Iron, probably wrought",
+  "mat": "Wrought iron, probably; heavily corroded",
   "f": "Wellesley, Massachusetts (then West Needham) · Found November 12, 2026",
   "d": [
    "Found just off a trail in what is now woodland, this heavily corroded ox shoe offers a glimpse of Wellesley's agricultural past. Before the landscape became familiar as today's patchwork of neighborhoods and forests, much of the area was working farmland. Oxen were indispensable to New England farmers, hauling timber, moving heavy loads, and dragging stones cleared from fields to build the stone walls that still cross the countryside.",
@@ -193,7 +193,7 @@ window.CATALOGUE = [
   "per": "Late 19th century, c. 1871–1875",
   "yrs": [1871, 1875],
   "mfr": "H. Disston & Sons, Philadelphia, Pennsylvania",
-  "mat": "Steel",
+  "mat": "Steel, probably crucible steel, which Disston made at its Philadelphia works",
   "f": "Wellesley, Massachusetts · Found October 27, 2026",
   "d": [
    "This heavily worn blade belonged to a handsaw made by H. Disston & Sons, one of America's leading sawmakers. Its medallion and brass screws identify it as a product of approximately 1871 to 1875, when the Philadelphia firm was expanding under the Disston family. The blade was filed with about five points per inch in a coarse rip pattern, designed for cutting along the grain of wood.",
@@ -263,7 +263,7 @@ window.CATALOGUE = [
   "per": "Early 20th century, c. 1912–1916",
   "yrs": [1912, 1916],
   "mfr": "Ford Motor Company, Detroit, Michigan",
-  "mat": "Brass, probably",
+  "mat": "Brass, probably; stamped lettering and worn finish",
   "f": "Weston, Massachusetts · Found June 3, 2025",
   "d": [
    "Bearing the familiar Ford script and the words \"Made in U.S.A.,\" this hubcap is characteristic of the early Model T era, in a style introduced around 1912. Screwed onto the wheel hub, it kept dirt out and grease in, and when discovered it still held its old grease, a remarkable trace of its original purpose. Cleaning has since revealed the stamped lettering and worn surface beneath.",
@@ -386,7 +386,7 @@ window.CATALOGUE = [
   "per": "Early 20th century, c. 1920–1935",
   "yrs": [1920, 1935],
   "mfr": "General Electric Company, Schenectady, New York",
-  "mat": "Brass",
+  "mat": "Brass, probably",
   "f": "Wellesley, Massachusetts · Found July 5, 2026",
   "d": [
    "This identification plate belonged to a General Electric Novalux series transformer, equipment used in early ornamental street-lighting systems. In the early twentieth century, many municipal streetlights ran on high-voltage series circuits, which required transformers to isolate each fixture and adapt the current for its lamp. The plate records a 10,500-volt series circuit and a lamp rated at 6,000 to 10,000 lumens.",
@@ -465,7 +465,7 @@ window.CATALOGUE = [
   "sub": "A Colonial Fashion Statement from the Woods of Newton",
   "per": "Mid to late 18th century, c. 1750–1800",
   "yrs": [1750, 1800],
-  "mat": "Copper alloy, probably brass",
+  "mat": "Copper alloy, probably brass; iron or steel fittings missing",
   "f": "Newton, Massachusetts · Found March 16, 2025",
   "d": [
    "Recovered from the woods of Newton, this curved metal frame once formed the decorative centerpiece of an eighteenth-century shoe buckle. Long before sewn-in laces became commonplace, detachable buckles secured the leather straps, or latchets, of everyday footwear. Worn by men, women, and children, they were both practical fasteners and expressions of personal fashion, ranging from simple everyday fittings to elaborate displays of wealth and status.",
@@ -537,7 +537,7 @@ window.CATALOGUE = [
   "per": "Early 20th century, c. 1920s–1940s",
   "yrs": [1920, 1949],
   "mfr": "Leigh Chemist, New York",
-  "mat": "Tinplate, probably",
+  "mat": "Tinplate, probably (tin-coated steel)",
   "f": "Weston, Massachusetts · Found November 25, 2026",
   "d": [
    "This embossed lid belonged to a milk glass cosmetic jar made for Leigh Chemist, a New York perfumer and toiletries company. Incorporated in 1915, the firm later operated a Fifth Avenue store, and its products included preparations for everyday skincare and grooming, likely including cold cream or vanishing cream, staples of early twentieth-century beauty routines. The lid still carries the company's name and flourished script logo.",
@@ -595,7 +595,7 @@ window.CATALOGUE = [
   "per": "Mid-20th century, c. 1940–1960",
   "yrs": [1940, 1960],
   "mfr": "Pond's Extract Company, New York, probably",
-  "mat": "Opaque white milk glass; corroded metal lid",
+  "mat": "Opaque white milk glass; corroded metal lid of unconfirmed composition",
   "f": "Newton, Massachusetts · Found July 30, 2026",
   "video": "https://www.youtube.com/shorts/BCo-oH9icFs",
   "photos": [
@@ -656,7 +656,7 @@ window.CATALOGUE = [
   "per": "Early to mid 20th century, c. 1930s–1940s",
   "yrs": [1930, 1949],
   "mfr": "Dowst Manufacturing Company (Tootsietoy), Chicago, Illinois",
-  "mat": "Die-cast metal, probably zinc alloy",
+  "mat": "Zinc alloy, probably; die-cast",
   "f": "Newton, Massachusetts · Found March 16, 2025",
   "photos": [
    {
@@ -716,7 +716,7 @@ window.CATALOGUE = [
   "sub": "The Sound of an Earlier Rural Landscape",
   "per": "19th century, c. 1800–1900",
   "yrs": [1800, 1900],
-  "mat": "Copper alloy, probably tombac",
+  "mat": "Copper alloy, probably tombac; iron clapper missing",
   "f": "Middleborough, Massachusetts · Found November 4, 2025",
   "photos": [
    {
@@ -852,7 +852,7 @@ window.CATALOGUE = [
   "per": "Mid to late 19th century, c. 1860–1874",
   "yrs": [1860, 1874],
   "mfr": "Eley Brothers, London, England",
-  "mat": "Brass, probably",
+  "mat": "Brass head, probably; paper body missing",
   "f": "Wellesley, Massachusetts · Found May 5, 2026",
   "d": [
    "This 12-bore pinfire shotgun cartridge was manufactured by Eley Brothers, one of Britain's leading ammunition makers. Pinfire cartridges were an important advance in firearms technology, allowing hunters to load self-contained ammunition into breech-loading shotguns. Eley was making pinfire shotshells by 1860, and this example's ELEY BROS LONDON head stamp is consistent with cartridges made between 1860 and 1874, before the firm became a limited company.",
@@ -1491,7 +1491,7 @@ window.CATALOGUE = [
   "per": "Late 19th to early 20th century, c. 1890–1910",
   "yrs": [1890, 1910],
   "mfr": "Ferd. F. French & Co., Boston, Massachusetts",
-  "mat": "Brass, probably, with an unidentified plated finish",
+  "mat": "Brass, probably; plated finish, unidentified",
   "f": "Newton, Massachusetts · Found November 11, 2025",
   "photos": [
    {
@@ -1563,7 +1563,7 @@ window.CATALOGUE = [
   "sub": "A Riding Spur That Lost Its Spin",
   "per": "Mid-19th to early 20th century, c. 1850–1920",
   "yrs": [1850, 1920],
-  "mat": "Copper alloy, probably brass; iron rowel, missing",
+  "mat": "Copper alloy, probably brass; iron rowel missing",
   "f": "Natick, Massachusetts · Found December 24, 2025",
   "video": "https://www.youtube.com/shorts/H-ax4Mrvuw0",
   "photos": [
@@ -1627,7 +1627,7 @@ window.CATALOGUE = [
   "per": "Mid-20th century, c. 1961–1965",
   "yrs": [1961, 1965],
   "mfr": "Nichols Industries, Jacksonville, Texas",
-  "mat": "Die-cast metal, probably zinc alloy",
+  "mat": "Zinc alloy, probably; die-cast",
   "f": "Needham, Massachusetts · Found March 10, 2025",
   "video": "https://www.youtube.com/shorts/gBr4zv6iahs",
   "photos": [
@@ -1698,7 +1698,7 @@ window.CATALOGUE = [
   "per": "Mid-20th century, c. 1930–1960",
   "yrs": [1930, 1960],
   "mfr": "Park Sherman Company, Springfield, Illinois",
-  "mat": "Brass-colored metal; base metal unconfirmed",
+  "mat": "Brass-colored metal, probably brass or brass-plated; lid and handle missing",
   "f": "Needham, Massachusetts · Found October 22, 2026",
   "photos": [
    {
@@ -1758,7 +1758,7 @@ window.CATALOGUE = [
   "sub": "A Top-Hatted Stork from a Famous Manhattan Nightclub",
   "per": "Mid-20th century, c. 1940s–1950s",
   "yrs": [1940, 1959],
-  "mat": "Metal, with decorative finish; base alloy unconfirmed",
+  "mat": "Plated base metal, probably brass; decorative finish",
   "f": "Wellesley, Massachusetts · Found July 5, 2026",
   "video": "https://www.youtube.com/shorts/Rxg3p5WKAd0",
   "photos": [
@@ -1834,7 +1834,7 @@ window.CATALOGUE = [
   "per": "Mid-20th century, c. 1940s–1950s",
   "yrs": [1940, 1959],
   "mfr": "Elgin American (Illinois Watch Case Company), Elgin, Illinois",
-  "mat": "Metal with decorative finish; base alloy unconfirmed",
+  "mat": "Plated base metal, probably brass; decorative finish",
   "f": "Wellesley, Massachusetts · Found November 11, 2025",
   "video": "https://www.youtube.com/shorts/eZcqqcyQUnc",
   "photos": [
@@ -1904,7 +1904,7 @@ window.CATALOGUE = [
   "sub": "A Gold-Filled Writing Tool Lost in the Woods",
   "per": "Early 20th century, c. late 1910s–1920s",
   "yrs": [1917, 1929],
-  "mat": "Gold-filled metal, with a darker metal writing tip",
+  "mat": "Gold-filled (gold layer over a brass core, probably); darker metal writing tip",
   "mfr": "Wahl Company (Eversharp), Chicago, Illinois, probably",
   "f": "Wellesley, Massachusetts · Found July 22, 2026",
   "video": "https://www.youtube.com/shorts/87TPLeFPODw",
@@ -1974,7 +1974,7 @@ window.CATALOGUE = [
   "sub": "One Hen's Numbered Band from a Weston Farm",
   "per": "Early to mid 20th century, c. late 1920s–1930s",
   "yrs": [1927, 1939],
-  "mat": "Thin metal, probably aluminum",
+  "mat": "Aluminum, probably; thin sheet",
   "f": "Weston, Massachusetts · Found October 30, 2026",
   "photos": [
    {
@@ -2030,7 +2030,7 @@ window.CATALOGUE = [
   "sub": "Vitamin D, Homogenized, and Sealed in Needham Heights",
   "per": "Early to mid 20th century, c. 1930s–1950s",
   "yrs": [1930, 1959],
-  "mat": "Thin metal, probably aluminum",
+  "mat": "Aluminum, probably; thin sheet",
   "f": "Needham, Massachusetts · Found December 5, 2025",
   "photos": [
    {
@@ -2084,7 +2084,7 @@ window.CATALOGUE = [
   "sub": "The Watch That Made the Dollar Famous",
   "per": "Late 19th century, c. 1899",
   "yrs": [1899, 1899],
-  "mat": "Metal case, composition unconfirmed",
+  "mat": "Nickel-plated brass, probably; case only",
   "mfr": "Robt. H. Ingersoll & Bro., New York",
   "f": "Wellesley, Massachusetts · Found November 12, 2026",
   "d": [
@@ -2164,7 +2164,7 @@ window.CATALOGUE = [
   "sub": "A Connecticut Spoon That Ended Up in Weston",
   "per": "Late 19th to early 20th century, c. 1890–1920",
   "yrs": [1890, 1920],
-  "mat": "Silver plate over base metal, probably nickel silver",
+  "mat": "Silver plate over nickel silver, probably",
   "mfr": "R. Wallace & Sons Mfg. Co., Wallingford, Connecticut",
   "f": "Weston, Massachusetts · Found May 28, 2025",
   "video": "https://youtube.com/shorts/otbw6Px8i74",
@@ -2201,7 +2201,7 @@ window.CATALOGUE = [
    "per": "Late 1920s, c. 1927–1928",
    "yrs": [1927, 1928],
    "mfr": "Art Metal Works (Ronson), Newark, New Jersey",
-   "mat": "Metal, plated finish; base alloy unconfirmed; original cotton packing survives",
+   "mat": "Plated brass, probably; original cotton packing survives",
    "f": "Brookline, Massachusetts · Found March 18, 2026",
    "d": [
    "Made by the Art Metal Works of Newark, New Jersey, the Ronson De-Light belongs to an early generation of automatic pocket lighters, sold on the promise “A flip, and it’s lit! Release, and it’s out!” Its compact case held a fuel reservoir and wick, with a flint mechanism to strike the spark. The sparkwheel is now missing, but the original cotton packing remains inside.",
@@ -2315,7 +2315,7 @@ window.CATALOGUE = [
    "sub": "A Wellesley Dog’s License, Lost on a Walk",
    "per": "Early to mid 20th century, 1936",
    "yrs": [1936, 1936],
-   "mat": "Brass, presumed; iron ring and buckle attached",
+   "mat": "Brass, probably; iron ring and buckle attached",
    "f": "Wellesley, Massachusetts · Found March 22, 2025",
    "d": [
      "Stamped MASS. DOG LIC. 406 WELLESLEY 1936, this small tag was proof that a Wellesley dog had been licensed by the town for the year. It was found still hanging by a rusty iron ring from a square buckle and hook, which look like the remains of the dog’s collar. The back is blank.",
@@ -2365,5 +2365,41 @@ window.CATALOGUE = [
    "exp": 0.3,
    "type": "other",
    "sortSize": 1.75
+ },
+ {
+   "n": "Boatswain\u2019s Call (Bosun\u2019s Pipe)",
+   "s": "Boatswain\u2019s Call",
+   "sub": "A Ship\u2019s Shrill Voice, Far from the Sea",
+   "per": "Mid-20th century, date uncertain",
+   "yrs": [1940, 1969],
+   "mat": "Plated brass, probably; brass shows through the worn silver-colored finish",
+   "f": "Wellesley, Massachusetts \u00b7 Found November 25, 2025",
+   "d": [
+     "Also called a bosun\u2019s pipe, this call was made to carry orders across noisy decks. Air blown through the curved tube, or gun, passes over a hollow ball, the buoy, and sounds a piercing note. Opening and closing the hand over the buoy changed the pitch, so a trained sailor could pipe a whole vocabulary of signals. The flat keel beneath holds the call together and carries a ring for a chain or lanyard. Its silver-colored plating has worn through to brass along the keel, collars and buoy.",
+     "Naval tradition traces the call on English ships to the Crusades, and by 1485 England\u2019s Lord High Admiral wore one as a badge of rank. Modern communications retired its working role, but it still sounds for ceremonial honors. Found in the woods of Wellesley, this small instrument carries a centuries-old maritime tradition."
+   ],
+   "photos": [
+     {"src": "bosun-found.jpg", "tag": "As found", "full": 1, "cap": "The call as found, held in the hand just after recovery", "credit": "Greater Boston Relic Recovery"}
+   ],
+   "flat": [
+     {"src": "bosun-face.webp", "tag": "Face", "cap": "The keel side, with the gun, collars, buoy and key ring", "credit": "Greater Boston Relic Recovery"},
+     {"src": "bosun-side.webp", "tag": "Side", "cap": "Edge-on, showing the tube, buoy and keel", "credit": "Greater Boston Relic Recovery"}
+   ],
+   "video": "https://www.youtube.com/shorts/SFVDMo2-UVY",
+   "gal": [
+     {"src": "bosun-ref-1.webp", "cap": "A modern nickel-plated boatswain\u2019s call for comparison", "credit": "Brook Mays Music"},
+     {"src": "bosun-ref-2.webp", "cap": "Diagram of how the call is held to sound a low note and a high note", "credit": "Friends of HMCS Haida"},
+     {"src": "bosun-ref-3.webp", "cap": "Diagram of the parts: hole, gun, buoy, keel and shackle", "credit": "Friends of HMCS Haida"},
+     {"src": "bosun-ref-4.webp", "cap": "A brass and copper boatswain\u2019s call on its chain", "credit": "Wikipedia (ThoKay)"},
+     {"src": "bosun-ref-5.webp", "cap": "A sailor piping with a boatswain\u2019s call", "credit": "Wikipedia (Evelyn P. Haywood)"}
+   ],
+   "model": "bosun.glb",
+   "inches": 4.75,
+   "real": 4.75,
+   "tilt": -0.9,
+   "ry": 0,
+   "exp": 0.35,
+   "type": "other",
+   "sortSize": 2.3
  }
 ];
